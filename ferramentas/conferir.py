@@ -55,6 +55,13 @@ def check():
         for rel in ["modelo/jato.bin","lib/three.module.min.js","render.cjs","index.html"]:
             need((scene/rel).is_file(),rel)
     print("OK • 18 símbolos, 50 capas, modelo 3D e renderizadores de 008 e 011",flush=True)
+    for index in range(250):
+        image = ROOT / "001-ZAK/piloto/quadros" / f"{index:03d}.jpg"
+        need(image.is_file() and image.stat().st_size > 0, image)
+    for archive in ["001-ZAK/Kit-Motion-01.zip","002-NISTAL/Kit-Motion-02.zip","002-NISTAL/revisao03/Orla-03-editavel.zip"]:
+        with zipfile.ZipFile(ROOT/archive) as kit:
+            need(kit.testzip() is None, archive)
+    print("OK • 250 quadros de comparação e três kits de estudo",flush=True)
     if args.testes:
         for kit in (SKILL,PLUGIN):
             run([kit/"scripts/testar.py"])

@@ -1,12 +1,14 @@
 # O que foi preservado
 
+A fonte para recuperação é a [branch principal](https://github.com/99phx/AD-Motion-3D/tree/main) com os arquivos da [release privada](https://github.com/99phx/AD-Motion-3D/releases/tag/acervo-v1).
+
 O inventário de 16 de dezembro de 2026 cobriu 28.145 arquivos e 12,76 GB na pasta de produção antes da preparação deste backup. As quantidades abaixo se referem a arquivos de origem. O Git reaproveita conteúdos iguais e inclui a documentação e as ferramentas novas separadamente.
 
 | Destino | Arquivos de origem | Conteúdo |
 |---|---:|---|
-| Git | 1.841 | Skill, plugin, instruções, pacote da aula, capa, projetos editáveis, fontes, modelos, análises e testes. 1.809 cópias são idênticas e 32 passaram por ajustes de portabilidade e privacidade. |
+| Git | 2.094 | Skill, plugin, instruções, pacote da aula, capa, projetos editáveis, fontes, modelos, análises e testes. 2.059 cópias são idênticas e 35 passaram por ajustes de portabilidade e privacidade. |
 | Release privada | 7.313 | 14 filmes e 7.299 arquivos dentro de quatro ZIPs. Há som, mapas, visuais de estudo e imagens de revisão. |
-| Fora do backup | 18.991 | Sequências intermediárias, pacotes antigos, rascunhos, ambientes de teste e caches. |
+| Fora do backup | 18.738 | Sequências intermediárias, pacotes antigos, rascunhos, ambientes de teste e caches. |
 
 [Inventário por pasta](inventario.csv) · [Índice de restauração](acervo.json) · [Downloads privados](https://github.com/99phx/AD-Motion-3D/releases/tag/acervo-v1)
 
@@ -17,8 +19,8 @@ A criação com a skill e a restauração das sessões preservadas usam o clone 
 | Fora do backup | Volume aproximado | Consequência |
 |---|---:|---|
 | 15.699 quadros intermediários | 7,86 GB | Os projetos mantidos permitem renderizar de novo. Quadros de tentativas descartadas podem ter diferenças ou não ser reproduzíveis. |
-| 14 ZIPs de versões anteriores | 1,57 GB | Os editáveis selecionados foram preservados em pastas. O ZIP entregue aos alunos está intacto. Os outros pacotes antigos não são recuperáveis byte por byte. |
-| 2.536 prévias, ensaios e mídias de trabalho | 1,06 GB | Rascunhos, tentativas de mixagem, capturas e etapas intermediárias ficam fora. |
+| 11 ZIPs de versões anteriores | 1,54 GB | Os editáveis selecionados foram preservados em pastas. O ZIP entregue aos alunos está intacto. Três kits de estudo foram reempacotados com caminhos portáteis e versões de dependências definidas. Os outros pacotes antigos não são recuperáveis byte por byte. |
+| 2.286 prévias, ensaios e mídias de trabalho | 1,06 GB | Rascunhos, tentativas de mixagem, capturas e etapas intermediárias ficam fora. |
 | 418 outros itens históricos e 324 arquivos de ambiente | 57 MB | Incluem ensaios técnicos, arquivos auxiliares, perfis de teste e dependências que se reinstalam. |
 
 A revisão técnica verifica as versões, a instalação e a integridade dos arquivos. A escolha visual continua sendo de Paulo. Diferenças de GPU, navegador ou codificador podem alterar um novo render. Use os filmes preservados para comparação.
