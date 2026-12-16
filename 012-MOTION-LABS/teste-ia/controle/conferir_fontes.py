@@ -3,7 +3,7 @@ import hashlib,json,zipfile,sys
 aqui=Path(__file__).resolve().parents[1]
 raiz=aqui.parents[1]
 proj=raiz/'013-IA/Arco'
-instalado=Path.home()/'.codex/plugins/cache/labs-local/motion-labs/1.0.1/skills/pulso'
+instalado=aqui.parent/'catalogo/plugins/motion-labs/skills/pulso'
 def resumo(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 def ler(arvore):

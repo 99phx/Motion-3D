@@ -1,0 +1,91 @@
+{
+  "tecnica": "sem bloqueio automático",
+  "estetica": "aguarda revisão visual",
+  "veredito_do_autor": "pendente",
+  "falhas": [],
+  "rever": [
+    "Pouca variação. Verificar pausa, direção e reflexos"
+  ],
+  "fora_total": 0,
+  "fora": [],
+  "maior_desvio": null,
+  "congelamentos": [],
+  "movimento_baixo": [
+    [
+      832,
+      839
+    ],
+    [
+      864,
+      871
+    ],
+    [
+      872,
+      899
+    ]
+  ],
+  "cortes_ou_saltos": [],
+  "amostras": [
+    0,
+    23,
+    47,
+    60,
+    83,
+    110,
+    120,
+    129,
+    130,
+    134,
+    157,
+    180,
+    185,
+    201,
+    239,
+    240,
+    271,
+    300,
+    305,
+    355,
+    360,
+    395,
+    420,
+    427,
+    437,
+    447,
+    467,
+    479,
+    491,
+    528,
+    539,
+    565,
+    591,
+    599,
+    625,
+    659,
+    678,
+    709,
+    719,
+    746,
+    763,
+    779,
+    802,
+    837,
+    839,
+    872,
+    899
+  ],
+  "referencia_esquerda": false,
+  "video": "Arco/saidas/Arco-IA.mp4",
+  "sha256": "50ba701b7f07e23d0d2da9b1dc00790a922f17ddad8540f20cbbf6744cb2fc06",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": "60",
+    "quadros": 900,
+    "audio": 0,
+    "tempos_irregulares": [],
+    "inicio": 0.0
+  },
+  "contrato": "ca0b1c6091e88bbeef2b6e6a52f04edd656f3897e70db851dda714ac533fb30d",
+  "id": "Arco-IA"
+}

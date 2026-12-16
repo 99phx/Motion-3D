@@ -1,0 +1,21 @@
+{
+  "mov": {
+    "duracao": 8,
+    "quadros": 480,
+    "descartes": 10
+  },
+  "duas_telas": [
+    [
+      482,
+      1
+    ],
+    [
+      476,
+      1
+    ]
+  ],
+  "passagens": 18,
+  "meia_velocidade": 0.5,
+  "celular": 390,
+  "erros": []
+}

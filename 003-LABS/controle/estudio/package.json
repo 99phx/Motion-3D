@@ -1,0 +1,26 @@
+{
+  "name": "motion-estudio",
+  "version": "1.12.0",
+  "private": true,
+  "description": "Estúdio de motion em código da skill motion: prévia no navegador e render com fundo transparente.",
+  "type": "commonjs",
+  "scripts": {
+    "previa": "echo \"abra previa.html no Chrome\"",
+    "render": "node render.js",
+    "test": "node --test testes/*.test.js",
+    "banco": "node empacotar.js",
+    "acervo": "node acervo/montar.js",
+    "render:acervo": "node acervo/render.js",
+    "sequencia": "node montar-sequencia.js",
+    "render:sequencia": "node render-sequencia.js",
+    "conferir": "node conferir.js",
+    "estudos": "node montar-estudos.js",
+    "galerias": "npm run estudos && npm run banco && npm run acervo && npm run sequencia"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

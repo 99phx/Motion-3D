@@ -1,0 +1,7 @@
+Poses 008 0 alertas
+Poses 009 8 alertas
+Poses 010 8 alertas
+Poses 011 0 alertas
+Fora do trecho 010 498
+Fora do trecho 011 0
+OK • versões, geometria, recortes, escopo, travada, duplicação, histórico e troca do arquivo

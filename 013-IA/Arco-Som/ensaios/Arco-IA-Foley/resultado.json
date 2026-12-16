@@ -1,0 +1,60 @@
+{
+  "tecnica": "sem bloqueio automático",
+  "estetica": "aguarda revisão visual",
+  "veredito_do_autor": "pendente",
+  "falhas": [],
+  "rever": [
+    "Pouca variação. Verificar pausa, direção e reflexos"
+  ],
+  "fora_total": 0,
+  "fora": [],
+  "maior_desvio": null,
+  "congelamentos": [],
+  "movimento_baixo": [
+    [
+      832,
+      839
+    ],
+    [
+      864,
+      871
+    ],
+    [
+      872,
+      899
+    ]
+  ],
+  "cortes_ou_saltos": [],
+  "amostras": [
+    0,
+    60,
+    120,
+    180,
+    240,
+    300,
+    360,
+    420,
+    479,
+    539,
+    599,
+    659,
+    719,
+    779,
+    839,
+    899
+  ],
+  "referencia_esquerda": true,
+  "video": "Arco-Som/saidas/Arco-IA-Foley.mp4",
+  "sha256": "23b567901e7477d3a2b2d96c718167f0606721cb85f954dc4aba4561360ccdce",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": "60",
+    "quadros": 900,
+    "audio": 1,
+    "tempos_irregulares": [],
+    "inicio": 0.0
+  },
+  "contrato": "1bd23813122507548026b5f03143f437b9ac53dff208cceb64819589b2f19e13",
+  "id": "Arco-IA-Foley"
+}

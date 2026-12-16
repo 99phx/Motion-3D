@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion • Sequência</title>
+<style>
+@font-face{font-family:Inter;src:url(banco/fontes/inter.woff2);font-weight:100 900}
+*{box-sizing:border-box}body{background:#101115;color:#f7f8fc;margin:0 auto;width:min(95vw,1536px);font:14px/1.5 Inter,system-ui;letter-spacing:-.018em;color-scheme:dark}
+input,select,button,textarea,.file{font:inherit;letter-spacing:inherit;background:#202229;color:#f1f3fa;border:1px solid #34373f;border-radius:9px;padding:9px 12px;min-width:0;max-width:100%}
+button,select,.file{cursor:pointer}button:hover,select:hover,.file:hover{background:#323743}
+input[type=range]{accent-color:#91b7ff;padding:0;cursor:pointer;flex:1;min-width:86px}
+input[type=color]{height:41px;padding:4px;width:74px}
+:focus-visible{outline:2px solid #8ab9fc}header,.row,.actions,footer{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid #30323a;margin-bottom:24px}
+header svg{width:30px;margin-right:-6px}header b{font-size:25px;letter-spacing:-.05em}header span{margin-right:auto;padding-left:10px;color:#acb5c8}
+.principal{background:#daebff;color:#0b1525;font-weight:585}button.principal:hover{background:#adccfc}
+main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px}section,aside{min-width:0}
+canvas{background:#090c18;border-radius:14px;display:block;aspect-ratio:16/9;width:100%;cursor:pointer}
+.row{margin:14px 0 20px;font-variant-numeric:tabular-nums}#play{min-width:112px}
+#strip{display:flex;gap:6px;overflow:auto;padding:0 0 12px;scrollbar-width:thin;scrollbar-color:#3a434f transparent}
+#strip button{display:grid;gap:4px;text-align:left;min-width:145px;max-width:192px;padding:12px 15px;background:#191c22;border-color:#2b303b}
+#strip button em{font-size:11px;color:#92afde;font-style:normal;font-variant-numeric:tabular-nums}
+#strip button.on{background:#233e71;border-color:#547fcc}
+#strip button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h2{font-size:18px;font-weight:570;margin:0 0 14px}
+label{display:grid;color:#b5bfce;gap:6px;font-size:13px}
+.actions{align-items:end;gap:10px}.actions label{flex:1}.actions .small{flex:0 0 58px}
+aside{display:flex;flex-direction:column;gap:14px}hr{width:100%;border:0;border-top:1px solid #303440;margin:9px 0}
+textarea{width:100%;resize:vertical;min-height:80px}
+p,small,#msg{margin:0;font-size:12px;line-height:1.62;color:#a0abbc}p strong{color:#c8dafa}#msg{padding-bottom:16px;color:#bacff9}
+#tempo{min-width:119px;text-align:center;font-size:12px}a{color:#b5ceff;text-decoration:none}a:hover{text-decoration:underline}
+footer{margin-top:24px;padding:19px 0 36px;border-top:1px solid #303440}footer small{margin-right:auto}
+@media(max-width:975px){main{grid-template-columns:minmax(0,1fr)}header span{display:none}header b{margin-right:auto}aside{padding-top:5px}#strip button{min-width:126px}}
+@media(max-width:570px){header{gap:8px}header b{font-size:21px}.row{gap:7px}button,.file,select{font-size:12px;padding:8px}#play{min-width:86px}#tempo{order:5}#rate{max-width:68px}#strip button{padding:8px 10px}}
+</style></head><body>
+<header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 5h8l8 11-8 11H2l8-11z" fill="#729bff"/><path d="M14 5h8l8 11-8 11h-8l8-11z" fill="white"/></svg><b>Motion</b><span>Sequência</span><label class="file">Abrir projeto<input id="abrir" type="file" accept=".json" hidden></label><button id="save" class="principal">Salvar projeto ↓</button></header>
+<main><section>
+<canvas id="palco" width="1920" height="1080" aria-label="Prévia da sequência"></canvas>
+<div class="row"><button id="play" class="principal">Reproduzir</button><button id="prev" title="Voltar um quadro">−1</button><button id="next" title="Avançar um quadro">+1</button><input id="pos" type="range" min="0" value="0" aria-label="Quadro da sequência"><output id="tempo"></output><select id="rate" aria-label="Velocidade"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option></select></div>
+<div id="strip" role="navigation" aria-label="Cenas"></div>
+<div role="status" id="msg"></div><p><strong>Revisão</strong> · Espaço para reproduzir. Setas para avançar ou voltar um quadro. Clique no trecho para ver a entrada. A transição sobrepõe o fim da cena anterior ao início da atual.</p>
+</section>
+<aside>
+<h2>Identidade da sequência</h2>
+<div class="actions"><label>Direção<select id="estilo"><option value="">Da referência</option><option value="estúdio">Estúdio</option><option value="índigo">Índigo</option><option value="noite">Noite</option><option value="ardósia">Ardósia</option></select></label><label class="small">Base<input id="azul" type="color" value="#1748c6"></label></div>
+<label>Modelo do campo<input id="modelo" maxlength="26" placeholder="Modelo de exemplo"></label>
+<label>Curva principal<select id="curva"><option value="viagem">Viagem</option><option value="gesto">Gesto suave</option><option value="pouso">Pouso</option><option value="pico">Pico</option><option value="tardio">Arranque tardio</option><option value="deslize">Deslize medido</option></select></label>
+<hr>
+<h2 id="titulo">Cena</h2>
+<label>Texto da cena<textarea rows="3" id="copy"></textarea></label>
+<div class="actions"><label>Duração em s<input id="dur" type="number" min="1" max="20" step=".04"></label><label>Entrada em quadros<input type="number" id="over" min="0" max="125" step="1"></label></div>
+<label>Transição<select id="tipo"><option value="lateral">Lateral</option><option value="altura">Vertical</option><option value="encaixe">Imagem compartilhada</option><option value="lente">Abertura circular</option><option value="forma">Abrir uma forma</option><option value="recolher">Recolher uma forma</option><option value="fileira">Fileira com atraso</option></select></label><label>Deslocamento<select id="eixo"><option value="1">Esquerda ou alto</option><option value="-1">Direita ou baixo</option></select></label>
+<button id="aplicar" class="principal">Aplicar ajustes</button>
+<label class="file">Trocar imagens desta cena<input id="files" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden></label>
+<div id="medicao" hidden><label class="file">Aplicar movimento medido<input id="trilha" type="file" accept=".json" hidden></label><button id="soltar" hidden>Restaurar câmera</button></div>
+<p>O projeto salvo inclui as mídias selecionadas. Guarde o arquivo com o material da edição. A interface de chat é ilustrativa.</p>
+</aside></main>
+<footer><small>Motion 1.8 · 1920 × 1080 · 25 fps · Prévia sem áudio</small><a href="estudos.html">30 estudos ↗</a><a href="banco/index.html">Banco de movimentos ↗</a><a href="acervo/index.html">Mesa de referência ↗</a></footer>
+<script src="banco/movimentos.js"></script><script src="banco/direcao.js"></script><script src="banco/lago.js"></script>
+<script src="cenas/continuidade.js"></script><script src="acervo/trilhas.js"></script><script src="acervo/familias.js"></script><script src="acervo/motor.js"></script>
+<script src="banco/espaco.js"></script><script src="banco/detalhes.js"></script><script src="banco/estudos.js"></script><script src="sequencia.js"></script>
+<script id="projeto" type="application/json">{"identidade":{"curva":"gesto","entrada":17},"cenas":[{"id":116,"duracao":3.8},{"id":117,"passo":2,"titulo":"Estilo em números","duracao":4.6},{"id":124,"duracao":4,"transicao":"altura"},{"id":"V03-059","texto":"CURVA SUAVE|Aceleração e freio","duracao":5.95},{"id":133,"passo":3,"titulo":"A fórmula dos roteiros","duracao":3.8,"transicao":"lente"}]}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),canvas=$('palco'),g=canvas.getContext('2d',{willReadFrequently:true});
+let cfg,timeline,q=0,ix=-1,playing=false,f0,ts,req=0,frame=0;
+const two=x=>String(x).padStart(2,'0'),tempo=j=>two(Math.floor(j/1500))+':'+two(Math.floor(j/25)%60)+':'+two(j%25);
+function message(s){$('msg').textContent=s}
+function draw(i,alpha=false){
+ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1920,1080);g.setTransform(1.5,0,0,1.5,0,0);g.save();
+ timeline.desenho(g,i,alpha);g.restore()
+}
+function go(j,meio=0){
+ if(!timeline)return;
+ q=Math.max(0,Math.min(timeline.total-1,j));$('pos').value=q;
+ $('tempo').value=tempo(q)+' / '+tempo(timeline.total);
+ draw(q+meio);
+ const k=timeline.shots.findLastIndex(v=>v.inicio<=q);
+ if(k!==ix){
+  ix=k;const c=cfg.cenas[k],st=timeline.shots[k];
+  for(let b of $('strip').children)b.classList.toggle('on',b=== $('strip').children[k]);
+  $('strip').children[k].scrollIntoView({block:'nearest',inline:'nearest'});
+  $('titulo').textContent=st.rotulo;
+  $('medicao').hidden=!['S06','S07','S08','S09'].includes(c.id);
+  $('soltar').hidden=!c.rastreio;
+  const bank=c.cena??Number(c.id)-116;
+  $('copy').maxLength=Number.isInteger(bank)?[3,14].includes(bank)?320:52:400;
+  $('copy').value=(c.titulo??c.texto??EstudosMotion.buscar(c.id)?.texto??(Number.isInteger(bank)?MotionBanco.lista[bank][3]:Tomadas.flatMap(v=>v.itens).find(x=>x.id===c.id)?.txt))||'';
+  $('dur').value=st.quadros/25;$('over').value=st.entrada;$('over').disabled=k===0;$('tipo').value=c.transicao||'lateral';$('tipo').disabled=k===0;$('eixo').value=c.eixo===-1?'-1':'1'
+ }
+}
+function stop(){if(playing&&timeline)draw(q);playing=false;cancelAnimationFrame(frame);$('play').textContent='Reproduzir'}
+function seek(j){stop();go(j)}
+let ultimo=-1;
+function loop(ms){
+ if(!playing)return;
+ const next=f0+Math.floor(Math.max(0,ms-ts)/1000*50*Number($('rate').value))/2;
+ if(next>=timeline.total){seek(timeline.total-1);return}
+ if(ultimo!==next){go(Math.floor(next),next%1);ultimo=next}frame=requestAnimationFrame(loop)
+}
+function play(){
+ if(!timeline)return;if(playing){stop();return}
+ if(q===timeline.total-1)go(0);
+ playing=true;ultimo=-1;f0=q;ts=performance.now();$('play').textContent='Pausar';frame=requestAnimationFrame(loop)
+}
+async function openProject(data,idx=0,progress=0){
+ stop();const r=++req;
+ const tl=await MontagemMotion.preparar(data);
+ if(r!==req)return;
+ timeline=tl;cfg=data;ix=-1;colorChanged=false;$('pos').max=timeline.total-1;
+ const d=cfg.identidade||{};
+ $('estilo').value=d.estilo||'';$('curva').value=d.curva||'viagem';$('modelo').value=d.modelo||'';$('azul').value=d.azul||MotionBanco.identidade(d.estilo).azul;
+ $('strip').replaceChildren();
+ for(const s of tl.shots){
+  const b=document.createElement('button'),stamp=document.createElement('em'),label=document.createElement('span');
+  stamp.textContent=tempo(s.inicio);label.textContent=s.rotulo.split(' · ').at(-1);b.title=s.rotulo;b.append(stamp,label);b.onclick=()=>seek(s.inicio);$('strip').append(b)
+ }
+ const shot=tl.shots[idx];go(shot.inicio+Math.min(shot.quadros-1,progress));
+ message(tl.shots.length+' cenas · '+tl.total.toLocaleString('pt-BR')+' quadros · '+(tl.total/25).toFixed(2).replace('.',',')+' s');
+ return {total:tl.total,shots:tl.shots.map(({desenhar,...s})=>s)}
+}
+window.abrirMontagem=openProject;
+window.quadroMontagem=(i,alpha=false,quick=false)=>{draw(i,alpha);return canvas.toDataURL(quick?'image/jpeg':'image/png',.976).split(',')[1]};
+$('play').onclick=canvas.onclick=play;$('pos').oninput=()=>seek(+$('pos').value);
+$('prev').onclick=()=>seek(q-1);$('next').onclick=()=>seek(q+1);
+$('rate').onchange=()=>{if(playing){stop();play()}};
+document.onkeydown=e=>{if(e.target.closest('input,textarea,select,button'))return;
+ if(e.key===' '){e.preventDefault();play()}
+ if(e.key.startsWith('Arrow')){e.preventDefault();seek(q+(e.key==='ArrowRight'?1:-1)*(e.shiftKey?10:1))}
+};
+$('abrir').onchange=async e=>{try{if(e.target.files[0])await openProject(JSON.parse(await e.target.files[0].text()))}catch(err){message(err.message)}finally{e.target.value=''}};
+$('save').onclick=()=>{if(!cfg)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(cfg,null,2)],{type:'application/json'}));a.download='Sequencia-Motion.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+let colorChanged=false;
+$('azul').oninput=()=>colorChanged=true;
+$('estilo').onchange=()=>{$('azul').value=MotionBanco.identidade($('estilo').value).azul;colorChanged=!!$('estilo').value};
+function read(f){return new Promise((ok,fail)=>{const r=new FileReader;r.onload=()=>ok(r.result);r.onerror=fail;r.readAsDataURL(f)})}
+async function aplicar(files){
+ try{
+  stop();const k=ix,projeto=structuredClone(cfg),c=projeto.cenas[k],d=projeto.identidade??={};
+  d.estilo=$('estilo').value;d.curva=$('curva').value;d.modelo=$('modelo').value;
+  if(colorChanged)d.azul=$('azul').value;else if(!d.estilo)delete d.azul;
+  c.titulo=$('copy').value;c.duracao=+$('dur').value;c.entrada=+$('over').value;c.eixo=+$('eixo').value;c.transicao=$('tipo').value;
+  if(files?.length){
+   if(files.length>12)throw Error('Use até 12 imagens para uma cena.');
+   const arr=projeto.imagens??=[];c.fontes=[];
+   for(const f of files){c.fontes.push(arr.length);arr.push(await read(f))}
+   const ids=[...new Set(projeto.cenas.flatMap(a=>a.fontes||[]))];
+   projeto.imagens=ids.map(i=>arr[i]);
+   for(const o of projeto.cenas)if(o.fontes)o.fontes=o.fontes.map(i=>ids.indexOf(i))
+  }
+  await openProject(projeto,k,q-timeline.shots[k].inicio)
+ }catch(e){message(e.message)}
+}
+async function importarMovimento(file){
+ stop();
+ const novo=structuredClone(cfg),cena=novo.cenas[ix],indice=ix,ponto=q-timeline.shots[ix].inicio;
+ try{
+  if(file)cena.rastreio=MontagemMotion.conferirTrilha(JSON.parse(await file.text()),cena.id);
+  else delete cena.rastreio;
+  await openProject(novo,indice,ponto)
+ }catch(e){message(e.message)}
+}
+$('trilha').onchange=e=>{if(e.target.files[0])importarMovimento(e.target.files[0]);e.target.value=''};
+$('soltar').onclick=()=>importarMovimento(null);
+$('files').onchange=async e=>{await aplicar(e.target.files);e.target.value=''};
+$('aplicar').onclick=()=>aplicar();
+window.pronto=document.fonts.load('600 31px Inter').then(async()=>{
+ const j=JSON.parse($('projeto').textContent);
+ if(j.cenas)return openProject(j);message('Abra um projeto JSON da pasta presets.')
+});
+</script></body></html>

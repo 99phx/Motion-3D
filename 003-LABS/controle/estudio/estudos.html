@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion 1.8 • 30 estudos de movimento</title>
+<style>
+@font-face{font-family:Inter;src:url(banco/fontes/inter.woff2);font-weight:100 900}
+*{box-sizing:border-box}body{margin:0;color:#edf0f8;background:#101115;font:14px Inter,Arial,sans-serif;letter-spacing:-.02em;--line:#30323b;--soft:#aab1c1;--hi:#aac9ff}
+header,.row,footer,.tools,.marker,.view{display:flex;align-items:center;gap:10px}header{border-bottom:1px solid var(--line);padding:0 3vw;height:65px}header strong{font-size:19px;letter-spacing:-.06em}header span:first-child{width:18px;height:18px;margin-right:2px;background:repeating-linear-gradient(120deg,#99bcff 0 3px,transparent 3px 5px);border-radius:50%}
+a{color:var(--hi);text-decoration:none}a:hover{text-decoration:underline}small,p,footer,header{color:var(--soft)}header strong{color:white}.push{margin-left:auto}.tag,small,label{font-size:12px}.tag,#time,b,.marker{font-variant-numeric:tabular-nums}main{display:grid;grid-template-columns:265px 1fr;max-width:1800px;margin:auto}aside{padding:28px 16px 16px;border-right:1px solid var(--line);height:calc(100vh - 65px);overflow:auto}article{min-width:0;padding:30px 3vw}h1{font-weight:590;letter-spacing:-.045em;margin:6px 0 18px;font-size:clamp(25px,2.55vw,44px)}h2{font-size:11px;font-weight:590;letter-spacing:.08em;text-transform:uppercase;margin:10px 12px 12px;color:var(--soft)}h2:not(:first-child){margin-top:24px}button,select,label.file,input{font:inherit;color:inherit;background:#22252d;border:1px solid #313640;border-radius:9px;padding:10px 13px;cursor:pointer}button:hover,label.file:hover,select:hover{background:#333745}button:focus-visible,input:focus-visible{outline:2px solid var(--hi)}aside button{display:flex;gap:12px;width:100%;align-items:center;font-size:13px;letter-spacing:-.02em;background:none;border:0;min-height:37px;text-align:left;padding:9px}b{color:#9299aa;font-size:11px;font-weight:520}aside button.on{background:#203758;color:#eff5ff}aside button.on b,.tag{color:var(--hi)}figure{margin:0;min-width:0;flex:1}canvas,video{display:block;width:100%;aspect-ratio:16/9;border-radius:13px;background:#08090c}figure:only-child,figure:last-child{max-width:min(100%,1020px);margin:auto}figcaption{display:flex;justify-content:space-between;color:var(--soft);font-size:12px;margin:0 1px 9px}.view{gap:16px}.view.solo figure:first-child{display:none}.view.solo figure:last-child{max-width:min(100%,86vh)}.tools{margin:16px 0;flex-wrap:wrap}#play,.primary{background:#b4cfff;color:#0a1428;border-color:transparent;font-weight:580}#play{min-width:104px}#play:hover,.primary:hover{background:#deebff}#seek{flex:1;min-width:100px;accent-color:#aac9ff;border:none;padding:0}#time{font:13px monospace}.marker{gap:6px;flex-wrap:wrap}.marker button,.file,#hide,#versao{font-size:12px!important;padding:7px 11px}.marker button{border-radius:20px;color:var(--hi);background:#18253a;border-color:#203555}.marker button:hover{background:#274872}p{line-height:1.55;font-size:16px;margin:15px 0 21px;max-width:820px}fieldset{border:none;padding:17px 0;margin:0;border-top:1px solid var(--line)}#fields{display:flex;flex-wrap:wrap;gap:10px}#fields label{flex:1 1 125px;color:var(--soft)}#fields input{cursor:text;width:100%;margin-top:6px;background:#181a20;font-size:14px}footer{flex-wrap:wrap;font-size:13px}#status{color:#efbe83}.row{flex-wrap:wrap}#mob{display:none}
+@media(max-width:1050px){main{grid-template-columns:1fr}aside,header small{display:none}#mob{display:block;max-width:92vw;margin-bottom:18px}article{padding-top:15px}.tools button,.tools select{padding:9px}#play{min-width:83px}}
+@media(max-width:700px){.view{display:block}figure:first-child{margin-bottom:12px}header{height:50px}.tools{gap:6px}.tools #seek{order:5;flex:1 0 100%}p{font-size:14px}.tag{font-size:11px}}
+[hidden]{display:none!important}
+figure .window{border-radius:13px;overflow:hidden;isolation:isolate}
+.window canvas,.window video{border-radius:0}
+.view.loupe .window>*{transform-origin:0 0;transform:translate(var(--left),var(--top)) scale(2)}
+#detail{background:#171b23;border:1px solid #2a3447;border-radius:14px;padding:16px 18px;margin:0 0 20px}
+#detail p{font-size:14px;max-width:870px;margin:10px 0 0}
+#detail strong{color:#cee0ff;font-size:15px;font-weight:550}
+#detail .tag{font-size:11px;letter-spacing:.04em}
+#detail button{font-size:12px;padding:8px 10px;background:#222834}
+#detail button[aria-pressed=true]{color:#cce4ff;background:#243b61;border-color:#446a9d}
+aside button .ice{width:6px;height:6px;border-radius:50%;background:#80baff;flex:none;margin-left:auto}
+@media(max-width:760px){#detail .push{margin-left:0}#detail strong{width:100%}#detail .row{gap:6px}}
+</style></head>
+<body><header><span></span><strong>Motion</strong><small> / Estudos de movimento · 1.8</small><a class="push" href="banco/index.html">Banco</a><a href="montagem.html">Sequência ↗</a></header>
+<main><aside aria-label="Estudos"></aside>
+<article><select id="mob" aria-label="Estudo"></select>
+<div class="row"><span class="tag" id="id"></span><small id="origin"></small><a id="yt" class="push" target="_blank" rel="noopener noreferrer">Ver no YouTube ↗</a></div>
+<h1></h1>
+<div class="view solo"><figure><figcaption><span id="comp">Referência · Sanji Nai-Chien</span><span id="stamp"></span></figcaption><div class="window"><video id="src" muted playsinline preload="auto"></video></div></figure>
+<figure><figcaption>Motion 1.8 · Editável <span id="fps">25 fps · quadro a quadro</span></figcaption><div class="window"><video id="filme" aria-label="Prévia renderizada" muted playsinline hidden></video><canvas id="art" width="1280" height="720" aria-label="Animação em código"></canvas></div></figure></div>
+<div class="tools"><button id="play">Reproduzir</button><button id="back" aria-label="Quadro anterior">←</button><button id="next" aria-label="Próximo quadro">→</button><input id="seek" aria-label="Quadro" type="range" min="0" value="0"><span id="time"></span><select id="rate" aria-label="Velocidade"><option value=".25">0,25×</option><option value=".5">0,5×</option><option selected value="1">1×</option></select></div>
+<div class="row"><div class="marker"></div><button id="versao" class="push" hidden>Comparar com 1.7</button><button id="hide" hidden>Ver só o estudo</button><label class="file">Vincular MP4<input type="file" id="file" hidden accept="video/mp4"></label></div>
+<small id="status" role="status"></small><p id="note"></p>
+<section id="detail" hidden>
+ <div class="row"><strong id="effect"></strong><span class="tag" id="interval"></span>
+ <button id="sample" class="push" aria-pressed="false">Repetir detalhe</button>
+ <button id="zoom" aria-pressed="false">Lupa 2×</button>
+ <button id="effects" aria-pressed="true">Efeito ligado</button></div>
+ <p id="explain"></p>
+</section>
+<fieldset><div id="fields"></div></fieldset><footer>
+<button id="use" class="primary">Usar na sequência</button><button id="save">Baixar coleção JSON</button><button id="reset">Restaurar texto</button><span class="push">Espaço pausa · ← → por quadro</span></footer>
+</article></main>
+<script src="banco/movimentos.js"></script><script src="banco/direcao.js"></script><script src="banco/espaco.js"></script><script src="banco/detalhes.js"></script><script src="banco/estudos.js"></script>
+<script>
+'use strict';
+const fontes={},urls={9:'fDZ8GX4aGzc',10:'-wuREoa4inE'};
+const $=q=>document.querySelector(q),c=$('#art'),g=c.getContext('2d'),video=$('#src'),{catalogo,desenhar}=EstudosMotion;
+const drafts=new Map(),num=x=>String(x).padStart(2,'0'),stamp=f=>[Math.floor(f/1500),Math.floor(f/25)%60,f%25].map(num).join(':');
+// A cópia local pode reproduzir o render completo em tempo real. Ao editar,
+ // fazer uma pausa ou avançar um quadro, retorne ao desenho em código.
+const anterior='';
+let compararAnterior=false;
+const baseFonte=()=>compararAnterior?deslocamento():it.a;
+const deslocamento=()=>catalogo.slice(0,catalogo.indexOf(it)).reduce((s,a)=>s+a.b-a.a,0);
+const proxy='',filme=$('#filme');
+if(proxy){filme.src=proxy;filme.preload='auto'}
+let inicioFilme=0,prerender=false;
+function usarCanvas(){
+ $('#fps').textContent='25 fps · quadro a quadro';
+ prerender=false;filme.pause();filme.hidden=true;c.hidden=false
+}
+filme.onerror=usarCanvas;
+function posicionar(j){
+ if(!prerender)return;
+ const alvo=(inicioFilme+j+.08)/25;
+ if(Math.abs(filme.currentTime-alvo)>.012)filme.currentTime=alvo;
+ const promessa=filme.play();promessa.catch(err=>{if(err.name!=='AbortError')usarCanvas()})
+}
+const desligados=new Set();
+let trecho=false,rateAnterior='1';
+function limites(){return trecho?it.detalhe.slice(0,2):[0,end]}
+function ligarLupa(sim){
+ $('.view').classList.toggle('loupe',sim);$('#zoom').setAttribute('aria-pressed',String(sim))
+}
+function atualizarDetalhe(){
+ const d=it.detalhe;
+ $('#detail').hidden=!d;
+ if(!d)return;
+ $('#effect').textContent=d[4];$('#interval').textContent='+'+d[0]+' a +'+d[1]+' q';
+ $('#explain').textContent=d[5];
+ $('#effects').setAttribute('aria-pressed',String(!desligados.has(it.id)));
+ $('#effects').textContent=desligados.has(it.id)?'Efeito desligado':'Efeito ligado';
+ const desloc=v=>Math.max(-100,Math.min(0,50-200*v))+'%';
+ $('.view').style.setProperty('--left',desloc(d[2]/1280));$('.view').style.setProperty('--top',desloc(d[3]/720))
+}
+function modoDetalhe(ativado){
+ if(trecho===ativado)return;
+ trecho=ativado;
+ if(trecho){rateAnterior=$('#rate').value;$('#rate').value='.25'}
+ else $('#rate').value=rateAnterior;
+ $('#sample').setAttribute('aria-pressed',String(trecho));
+ $('#sample').textContent=trecho?'Cena inteira':'Repetir detalhe'
+}
+let ultimoTempo=-1,it,q=0,end=0,playing=false,active=false,solo=false,frame,when,initial,videoFrame,rev=0,preview=true;
+function draw(j,seek=true){
+ const tempo=Math.max(0,Math.min(end,j));
+ q=Math.floor(tempo);
+ if(!prerender){g.clearRect(0,0,c.width,c.height);desenhar(g,it,tempo,{texto:drafts.get(it.id),detalhes:!desligados.has(it.id)})}
+ else if(!filme.seeking&&filme.readyState>=2){
+  // Corrigir deriva pequena pela taxa para que um seek não descarte o movimento.
+  const vinculado=active&&!solo&&video.requestVideoFrameCallback;
+  const tempoContinuo=vinculado&&!video.seeking?video.currentTime-baseFonte()/25:tempo/25;
+  const erro=inicioFilme/25+tempoContinuo-filme.currentTime,taxa=Number($('#rate').value);
+  if(Math.abs(erro)>.17)posicionar(tempo);
+  else if(Math.abs(erro)>.016||filme.playbackRate!==taxa){
+   filme.playbackRate=taxa*(Math.abs(erro)<.008?1:1+Math.max(-.055,Math.min(.055,erro*2.9)))
+  }
+ }
+ $('#seek').value=q;$('#time').textContent=(q+1)+' / '+(end+1);$('#stamp').textContent=stamp(baseFonte()+q);
+ if(active&&seek)video.currentTime=(baseFonte()+q+.10)/25;
+ if(!playing&&proxy&&filme.readyState>=1&&!filme.error){
+  const alvo=(deslocamento()+q+.08)/25;
+  if(Math.abs(filme.currentTime-alvo)>.012)filme.currentTime=alvo
+ }
+}
+function stop(){
+ playing=false;cancelAnimationFrame(frame);if(videoFrame!=null)video.cancelVideoFrameCallback(videoFrame);
+ video.pause();if(prerender){usarCanvas();draw(q,false)}else if((ultimoTempo!==-1||compararAnterior)&&it)draw(q,false);
+ ultimoTempo=-1;$('#play').textContent='Reproduzir'
+}
+function seek(j){
+  preview=false;stop();
+  if(trecho&&(j<it.detalhe[0]||j>it.detalhe[1]))modoDetalhe(false);
+  draw(j)
+ }
+function tick(now){
+ if(!playing)return;
+ const [a,b]=limites();
+ const delta=Math.max(0,now-when)*.025*Number($('#rate').value);
+ const j=a+(initial-a+Math.floor(delta*2)/2)%(b-a+1);
+ if(j!==ultimoTempo){
+  if(prerender&&j<ultimoTempo)posicionar(a);
+  draw(j,!solo&&Math.floor(j)!==q);ultimoTempo=j
+ }
+ frame=requestAnimationFrame(tick)
+}
+function sync(now,meta){
+ if(!playing||!active||solo)return;
+ const taxaFonte=compararAnterior?50:25;
+ const j=Math.round(meta.mediaTime*taxaFonte)*25/taxaFonte-baseFonte();
+ const [a,b]=limites();
+ if(j>=b+(compararAnterior ? .5 : 0)){draw(b,false);video.currentTime=(baseFonte()+a+.10)/25;posicionar(a)}
+ else if(j>=a)draw(j,false);
+ videoFrame=video.requestVideoFrameCallback(sync)
+}
+function play(){
+ if(playing){stop();return}
+ const [a,b]=limites();if(q>=b||q<a||preview)draw(a);preview=false;
+ playing=true;$('#play').textContent='Pausar';
+ if(proxy&&filme.readyState>=1&&!filme.error&&!drafts.has(it.id)&&!desligados.has(it.id)){
+  inicioFilme=deslocamento();$('#fps').textContent='50 fps · render';
+  prerender=true;filme.hidden=false;c.hidden=true;filme.playbackRate=Number($('#rate').value);posicionar(q)
+ }
+ if(active&&!solo&&video.requestVideoFrameCallback){
+  video.playbackRate=Number($('#rate').value);video.currentTime=(baseFonte()+q+.10)/25;
+  videoFrame=video.requestVideoFrameCallback(sync);
+  video.play().catch(err=>{if(err.name!=='AbortError')falhou()})
+ }else{initial=q;when=performance.now();frame=requestAnimationFrame(tick)}
+}
+function inputs(){
+ const f=$('#fields');f.replaceChildren();
+ const list=(drafts.get(it.id)??it.texto).split('|');
+ list.forEach((s,i)=>{
+  const label=document.createElement('label'),input=document.createElement('input');
+  label.textContent=it.texto.split('|')[i];input.value=s;input.maxLength=160;
+  input.oninput=()=>{if(playing)stop();list[i]=input.value.replaceAll('|',' ');drafts.set(it.id,list.join('|'));draw(q,false)};
+  label.append(input);f.append(label)
+ })
+}
+function vis(){
+ $('.view').classList.toggle('solo',!active||solo);$('#hide').hidden=!active;
+ $('#hide').textContent=solo?'Comparar':'Ver só o estudo'
+}
+function falhou(){
+ stop();active=false;vis();
+ if(compararAnterior){$('#status').textContent='A cópia local da versão 1.7 está indisponível.';return}
+ $('#status').textContent='Não foi possível ler a referência. Vincule o vídeo completo correspondente a V'+num(it.v)+'.'
+}
+function select(id,manter=false){
+ stop();modoDetalhe(false);ligarLupa(false);const token=++rev;
+ it=EstudosMotion.buscar(id)||EstudosMotion.buscar('S03');end=it.b-it.a-1;active=false;
+ atualizarDetalhe();
+ $('h1').textContent=it.nome;$('#id').textContent=it.id+'   /   V'+num(it.v);
+ $('#origin').textContent=stamp(it.a)+' – '+stamp(it.b)+'  ·  '+((end+1)/25).toFixed(2).replace('.',',')+' s';
+ $('#yt').href='https://www.youtube.com/watch?v='+urls[it.v]+'&t='+Math.floor(it.a/25)+'s';
+ $('#seek').max=end;$('#note').textContent=it.nota;$('#mob').value=it.id;
+ for(const b of document.querySelectorAll('aside button'))b.classList.toggle('on',b.dataset.id===it.id);
+ $('.marker').replaceChildren();
+ for(const j of [0,...it.marcos,end]){
+  const b=document.createElement('button');b.textContent=j===0?'Início':j===end?'Fim':'+'+j+' q';b.onclick=()=>seek(j);$('.marker').append(b)
+ }
+ $('aside button.on')?.scrollIntoView({block:'nearest'});
+ $('#status').textContent='';inputs();vis();preview=!manter;draw(manter?q:it.marcos[2]);
+ $('#versao').hidden=!anterior;
+ $('#versao').textContent=compararAnterior?'Comparar com a fonte':'Comparar com 1.7';
+ $('#comp').textContent=compararAnterior?'Motion 1.7 · Anterior':'Referência · Sanji Nai-Chien';
+ video.onloadedmetadata=null;video.onerror=null;
+ const arquivo=compararAnterior?anterior:fontes[it.v];
+ if(arquivo){
+  video.onerror=falhou;
+  video.onloadedmetadata=()=>{
+   if(token!==rev)return;
+   if(video.duration*25+.01<baseFonte()+end+1)return falhou();
+   const rodando=playing;stop();active=true;vis();draw(q);if(rodando)play()
+  };
+  video.src=arquivo;video.load()
+ }else{video.removeAttribute('src');video.load()}
+}
+for(const a of catalogo){
+ const grupos={S01:'V10 · Interface e ritmo',S17:'V09 · Tempo e volume',S20:'V10 · Câmera e foco',S29:'V09 · Luz e vidro'};
+ if(grupos[a.id]){
+  const h=document.createElement('h2');h.textContent=grupos[a.id];$('aside').append(h)
+ }
+ const b=document.createElement('button');b.dataset.id=a.id;b.innerHTML='<b>'+a.id+'</b>'+a.nome;
+ if(a.detalhe){const ponto=document.createElement('span');ponto.className='ice';ponto.title='Detalhe isolável';b.append(ponto)}
+ b.onclick=()=>{location.hash=a.id};$('aside').append(b);
+ $('#mob').add(new Option(a.id+' · '+a.nome,a.id))
+}
+$('#zoom').onclick=()=>ligarLupa(!$('.view').classList.contains('loupe'));
+$('#effects').onclick=()=>{
+ const tocando=playing;stop();preview=false;
+ if(!desligados.delete(it.id))desligados.add(it.id);
+ atualizarDetalhe();draw(q);
+ if(tocando)play()
+};
+$('#sample').onclick=()=>{
+ stop();modoDetalhe(!trecho);preview=true;play()
+};
+$('#mob').onchange=e=>location.hash=e.target.value;
+$('#versao').onclick=()=>{
+ stop();compararAnterior=!compararAnterior;solo=false;select(it.id,true)
+};
+$('#hide').onclick=()=>{stop();solo=!solo;vis();draw(q)};
+$('#file').onchange=e=>{
+ const f=e.target.files[0];if(!f)return;
+ if(fontes[it.v]?.startsWith('blob:'))URL.revokeObjectURL(fontes[it.v]);
+ fontes[it.v]=URL.createObjectURL(f);solo=false;compararAnterior=false;select(it.id);e.target.value=''
+};
+$('#play').onclick=c.onclick=filme.onclick=video.onclick=play;$('#seek').oninput=e=>seek(+e.target.value);
+$('#back').onclick=()=>seek(q-1);$('#next').onclick=()=>seek(q+1);
+$('#rate').onchange=()=>{if(playing){stop();play()}};
+$('#reset').onclick=()=>{stop();drafts.delete(it.id);inputs();draw(q,false)};
+function save(all){
+ const cenas=(all?catalogo:[it]).map(a=>({id:a.id,texto:drafts.get(a.id)||a.texto,duracao:(a.b-a.a)/25,...(desligados.has(a.id)?{detalhes:false}:{})}));
+ const a=document.createElement('a');a.download=(all?'30-estudos':it.id)+'.json';
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({identidade:{entrada:0},cenas},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+ $('#status').textContent='Na página Sequência, abra o JSON para ajustar a edição.'
+}
+$('#save').onclick=()=>save(true);$('#use').onclick=()=>save(false);
+addEventListener('keydown',e=>{
+ if(e.target.closest('select,input')||e.key===' '&&e.target.closest('button'))return;
+ if([' ','ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();if(e.key===' ')play();else seek(q+(e.key==='ArrowRight'?1:-1))}
+});
+addEventListener('hashchange',()=>select(location.hash.slice(1)));
+document.fonts.load('600 36px Inter').then(()=>select(location.hash.slice(1)))
+</script></body></html>
