@@ -25,15 +25,30 @@ def check():
         value,rel=line.split(maxsplit=1)
         need(sha(KIT/rel)==value,rel)
     skill_index=read(SKILL/"arquivos.json")
-    with zipfile.ZipFile(KIT/"aula/Motion-Labs.zip") as z:
-        need(z.testzip() is None,"Falha de integridade no ZIP do Ultimato")
+    with zipfile.ZipFile(KIT/"aula/Motion-Labs.zip") as publicado:
+        need(publicado.testzip() is None, "Falha de integridade no ZIP do Ultimato")
+        for name,signature in json.loads(publicado.read("motion-labs/arquivos.json")).items():
+            need(hashlib.sha256(publicado.read("motion-labs/"+name)).hexdigest()==signature,name)
+        for name in ["ATIVAR.html","ATIVAR.txt"]:
+            need(publicado.read(name)==(KIT/"pacote"/name).read_bytes(),name)
+    with zipfile.ZipFile(KIT/"aula/Motion-AD-Revolut.zip") as rev:
+        need(rev.testzip() is None, "Falha de integridade no ZIP da Revolut")
+        pasta=SKILL.parent/"motion-ad-revolut"
+        need((pasta/"SKILL.md").is_file(),"Skill Revolut ausente")
+        for arq in pasta.rglob("*"):
+            if arq.is_file() and arq.name!=".DS_Store" and "__pycache__" not in arq.parts:
+                need(rev.read(arq.relative_to(SKILL.parent).as_posix())==arq.read_bytes(),arq)
+    with zipfile.ZipFile(ROOT/"012-MOTION-LABS/distribuicao/Motion-Labs.zip") as z:
+        need(z.testzip() is None,"Falha de integridade da skill atual")
         for name,signature in skill_index.items():
             need(sha(SKILL/name)==signature,name)
         for name in [*skill_index,"arquivos.json"]:
             need(z.read("motion-labs/"+name)==(SKILL/name).read_bytes(),name)
         for name in ["ATIVAR.html","ATIVAR.txt"]:
             need(z.read(name)==(KIT/"pacote"/name).read_bytes(),name)
-    print("OK • pacote e capa do Ultimato, skill e ativação",flush=True)
+    for name in ["references/paleta.md","scripts/paleta.py"]:
+        need((SKILL/name).read_bytes()==(PLUGIN/name).read_bytes(),name)
+    print("OK • pacotes do Ultimato, Revolut, skill atual e paleta do plugin",flush=True)
     videos={e["caminho"]:e for e in read(ROOT/"acervo.json")["arquivos"]}
     for kit in (SKILL,PLUGIN):
         db=read(kit/"references/versoes.json")

@@ -6,6 +6,10 @@ Estúdio privado de motion 3D da Labs. A skill reúne os movimentos escolhidos, 
 
 **[Skill do projeto](.agents/skills/motion-labs/SKILL.md)** · [Plugin Pulso](012-MOTION-LABS/Manual.md) · [Pacote da aula](014-ULTIMATO/aula/Motion-Labs.zip) · [Filmes e sessões](https://github.com/99phx/AD-Motion-3D/releases/tag/acervo-v1) · [O que foi preservado](PRESERVACAO.md)
 
+## Versão 1.0.2
+
+Baixe a [skill atual em ZIP](012-MOTION-LABS/distribuicao/Motion-Labs.zip) ou use a que acompanha o clone. O [guia de contraste](.agents/skills/motion-labs/references/paleta.md) registra como controlar a luz entre planos e medir fundos azuis. O plugin Pulso segue a mesma orientação. Os pacotes das aulas abaixo conservam as cópias preparadas para os alunos.
+
 ## Skill • Motion 3D AD
 
 | Aula | Skill | Material para o aluno | Capa |

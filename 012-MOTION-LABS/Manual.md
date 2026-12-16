@@ -1,4 +1,4 @@
-# Motion Labs · 1.0.1
+# Motion Labs · 1.0.2
 
 [Comparar movimentos](Guia.html) · [Ver o piloto Atlas](Atlas.mp4) · [Abrir os padrões de movimento](catalogo/plugins/motion-labs/skills/pulso/references/movimentos.md) · [Instruções da skill](catalogo/plugins/motion-labs/skills/pulso/SKILL.md)
 

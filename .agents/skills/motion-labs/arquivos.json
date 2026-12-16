@@ -1,5 +1,5 @@
 {
-  "SKILL.md": "85366a894a205d7f1f35c4552b5cc4f1e28820f369ad6766758c56e901b56a60",
+  "SKILL.md": "032a762b31bb29899b057295671b5572d7e7444fe489fc527a0c6c010c407707",
   "agents/openai.yaml": "a22ae59df804c34182d3f73987f17610ce0a67300a9e579cd214314ececb4c89",
   "assets/atlas/abertura.js": "99c3567a48a5b64256472d73b183de5394766753dac9d01ae587ef77588f802c",
   "assets/atlas/agentes.js": "c480309ad35d5bf45ef95c81ba2ce1115bde446c073d47c681e79803d7168ba1",
@@ -42,11 +42,13 @@
   "references/escolha.md": "076565753b3df0d643784ae67646f1eb9524800e58d51297ce1649a3e66ef201",
   "references/movimentos.md": "32cdcfd2a053fa64eee01e53cc69f8bc9194048cf0ebd766895632b301b59d9b",
   "references/operar.md": "05f18e6c9c95358aacfa66a7a7cb0c7f8f0dddb0556543468152288a57dfb536",
+  "references/paleta.md": "003c50787335298849f263cce039b0a8b9b9aa6c8fd3bb2971cccaff82257b40",
   "references/produto.md": "06ebaf2ff7ed75ad3810d5eabe78e672c57386c38628bb19572212a9121f6b76",
   "references/som.md": "00aa82d15bab4deb64ee0ebacc38c421535f62fcb883f3d5bcf88b285a679873",
   "references/versoes.json": "5afbd493ab2e88ff504cd7ed29cc33a2a67bf63702b9b6a3d6c356da830fdf7b",
   "scripts/instalar.py": "51baf869dfe8a8198ec484b0447664fd29d50baddb82beeaf41d16b3844a4bf5",
-  "scripts/labs.py": "49931f07f20cf0895dfa171813b3557a807ef01934818f598dd57985aab78106",
+  "scripts/labs.py": "79e0d54225e8006c270994c9d7dd36d6970ae15b45189c5626a4208ffd860f1f",
+  "scripts/paleta.py": "6033a81d22597dbf90a8e2d57f5dc1ac71c2a6f0612a84ab63f11f4684c4a298",
   "scripts/pulso.py": "00ed8d979b7dbff9497f0be2836642caa79e9f29be817ffc76384c61e0e44adc",
   "scripts/testar.py": "b1c39434dfc23282da4a0c7b5036c6d4e61c2f72c6625d81e6ac11d5df73ac8a",
   "scripts/video.py": "3c713cbaaad4cd842e4cd0e0c3097aa9b90c0724686c4b5474a2e1e71e38ad62"

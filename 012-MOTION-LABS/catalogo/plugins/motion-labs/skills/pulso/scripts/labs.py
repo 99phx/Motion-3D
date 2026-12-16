@@ -98,7 +98,7 @@ def definir(a):
 def rodar(a):
  if a.acao=='status':
   root=raiz()
-  print('Motion Labs 1.0.1 • acervo',root or 'externo ausente')
+  print('Motion Labs 1.0.2 • acervo',root or 'externo ausente')
   for k,v in DB.items():print(k,v['decisao'],('• disponível'if root and (root/v['arquivo']).exists() else '• sem MP4 integral'))
   print('Kit',SKILL)
   print('Ferramentas',{x:bool(shutil.which(x))for x in ['node','ffmpeg','ffprobe']}, {x:bool(importlib.util.find_spec(x))for x in ['numpy','cv2']})

@@ -98,7 +98,7 @@ def definir(a):
 def rodar(a):
  if a.acao=='status':
   root=raiz()
-  print('Motion Labs 1.0.1 • Ultimato')
+  print('Motion Labs 1.0.2 • Ultimato')
   for rel in ['references/movimentos.md','assets/atlas/movimento.js','assets/atlas/curva.js','assets/atlas/index.html','assets/atlas/arte/inter400.ttf','assets/atlas/lib/three.module.min.js','scripts/video.py','scripts/pulso.py']:
    if not (SKILL/rel).is_file():raise ValueError('Arquivo ausente: '+rel)
   for k,v in DB.items():
