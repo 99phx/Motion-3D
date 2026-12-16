@@ -1,0 +1,237 @@
+0|0|First light|Do rosto ao produto|82
+Dois traços de luz piscam na esfera. Ela recua, vira parte da frase e abre espaço para o cartão iridescente, que cresce até cobrir quase toda a lente.
+A esfera, a frase e o cartão têm profundidades e tempos distintos. Em B033–049 o painel estabiliza perto de 2350 u e −3,1° de pan. O cartão continua vivo. O roll sobe para 12,7° em B057.
+Construa o rosto em uma esfera escura com dois olhos emissivos e reflexo largo. Trave o ponto de leitura no recuo. Dê ao cartão espessura e reflexo dependente do ângulo. Acelere só depois que a frase puder ser lida.
+0 Macro do rosto. O enquadramento já começa cheio.
+5 As pupilas brancas achatam e reabrem durante o recuo.
+14 A esfera encolhe. As duas metades do título a enquadram.
+25 O nome assenta em uma linha. O brilho verde permanece sob a esfera.
+43 A composição deriva para a esquerda e abre a linha de baixo.
+49 A aresta do cartão vem da direita inferior. A promessa ganha cor.
+56 A face holográfica abre para o espectador. O texto já ocupa o lado esquerdo.
+69 A pose principal se sustenta. A reflexão se desloca sobre a face.
+99 Começa a aproximação. O título perde a margem esquerda.
+108 O cartão atravessa a área do texto. A borda oblíqua prepara o corte.
+114 Quase só resta o material iridescente. O próximo plano entra por uma cor semelhante.
+116|58|Four jobs|Do leque ao aplicativo|158
+Um passe azul parece prolongar o cartão anterior. O leque mostra quatro usos. O mesmo título continua quando o telefone toma o lugar dos cartões.
+O celular já existe abaixo do quadro útil antes de a pilha sair. Em B105 os cartões continuam à direita, vistos de perfil, embora a imagem final já mostre o app. O pan vai de +4° em B080 para −5,6° em B092, com foco em 2460 u nos dois extremos.
+Use quatro malhas com pivôs próprios, cores diferentes e um ponto de apoio comum. Lance o celular de baixo para cima enquanto as cartas deixam o cone de visão. No aplicativo, repita a cor do item escolhido e preserve o título.
+116 A troca ocorre do iridescente para uma face azul em escala grande.
+123 A face azul recua e expõe as demais bordas.
+129 O título entra em dois níveis. Os quatro cartões se abrem em leque.
+140 Leitura do conjunto. Cada categoria tem uma cor própria.
+155 O telefone já está sendo preparado por baixo e à direita.
+160 A frente azul sai primeiro. O restante segue em ordem de profundidade.
+169 A tela ocupa a região que o leque acabou de liberar.
+178 A caixa do aparelho se firma. A frase à esquerda continua legível.
+191 A esfera acompanha o bloco das categorias.
+202 O item azul avança com contorno verde e deixa a fileira em segundo plano.
+216 O foco indicado cai depressa. A aproximação empurra a frase para fora.
+224 A silhueta inclinada do telefone prepara o novo enquadramento.
+228|114|The brief|A tarefa sai da tela|271
+Um telefone grande passa de inclinado para quase frontal. O pedido de busca rompe os dois lados da moldura. O limite de US$ 380 ganha verde. A esfera e três pontos anunciam a busca.
+O plano lateral separa o balão da superfície do telefone. Entre B126 e B150 os ângulos ficam próximos de −6°, 2° e 1,5°. O foco indicado continua mudando, de 2251 para 2154 u.
+Separe aparelho, plano de conversa, balão ampliado e indicador de espera. Congele a orientação durante a leitura. Deixe a progressão ocorrer nos três pontos, com apenas um aceso de cada vez.
+228 O corte reorienta a moldura. O alto da tela reaparece.
+232 A mensagem chega como faixa escura ainda curta.
+237 A caixa se abre rapidamente. O valor verde adquire contraste.
+250 O texto ultrapassa a moldura e ocupa o centro óptico.
+267 A esfera emerge abaixo do pedido.
+279 O ritmo passa aos três pontos que mudam de intensidade.
+303 A resposta se prepara. O celular e o balão não saem juntos.
+313 Balão e moldura escapam à esquerda. O rosto corre para a direita.
+320 O plano claro fica quase vazio e dá passagem às ofertas.
+323|162|The search|Três ofertas, uma escolha|380
+Três itens com o mesmo produto chegam em cascata. A posição da câmera privilegia o preço menor, US$ 349. As outras opções saem e o número reaparece ampliado.
+O pan exibido atravessa +24,8° em B162 e −27° em B189, depois retorna a −3° em B206. B202 mostra as ofertas descartadas acima da área útil. A escolhida permanece à direita da composição.
+Monte uma fileira com preço preso a cada base. Anime a busca ao longo da fileira, marque a vencedora com luz e afaste as demais. Reserve o vão livre para o resultado. Acelere a aproximação da vencedora para esconder a troca.
+323 O primeiro bloco entra de baixo em perspectiva.
+330 A segunda e a terceira ofertas seguem com atraso. Os preços acompanham as bases.
+343 A fileira permite comparar 425, 412 e 349 dólares.
+354 A câmera começa a isolar a opção da direita.
+371 A margem verde da oferta escolhida passa a separar o item do fundo.
+381 Etiqueta e borda estão verdes. A resposta visual antecede a frase.
+393 As ofertas restantes saem de quadro e abrem espaço à esquerda.
+401 O valor reaparece em escala editorial. A opção escolhida continua ao lado.
+415 O preço sustenta a leitura. A porcentagem é uma afirmação do anúncio.
+438 A peça selecionada começa a cobrir o campo visual em diagonal.
+446 A textura atravessa a lente com desfoque direcional.
+451|226|One tap|A aprovação vira marca|532
+A tela retoma o mesmo valor. Um botão verde muda de estado, aparece um check volumoso e sua face oposta mostra Tuyo. O verde ocupa a imagem antes do plano dourado.
+O selo está à frente do telefone e pode girar sem mover a página. Entre B265 e B273 a orientação permanece próxima de −6°, 8° e −3°. Na saída o roll atinge +24,3° em B281.
+Faça o selo surgir do evento de confirmação. Use faces independentes, lateral verde e mapeamento correto do verso. Mantenha o texto de aprovação no aparelho depois que o selo se afastar.
+451 A borda da carta sai e revela a frente do smartphone.
+462 A ação verde entra na região inferior da tela.
+469 A primeira linha do título ganha contraste.
+481 A linha verde explica o gesto. A esfera acompanha a frase.
+499 Um pulso se concentra na posição do comando.
+506 O botão escurece. O círculo de confirmação cresce acima dele.
+516 O check fica grande e reconhecível. O botão concluído continua atrás.
+541 A peça avança enquanto começa a se inclinar.
+552 A espessura verde aparece de perfil.
+556 O reverso mostra a marca por poucos quadros.
+560 A câmera se aproxima e o verde atravessa a lente.
+563|282|Two trades|Da moeda ao chip|637
+O dourado da moeda identifica o primeiro tema. Ela gira e sai por cima. O chip verde toma seu lugar e a segunda linha entra sob a primeira.
+Na vista externa a moeda ainda está fora do enquadramento quando o chip já domina. Em B301 e B318 o painel registra pan de −6° e +5°. As duas geometrias têm eixos e trajetórias próprios.
+Modele relevo, faces e serrilha na moeda. No chip, separe substrato, pinos e núcleo. Use a cor do material para marcar a palavra correspondente. Faça a aresta do chip cortar o plano seguinte.
+563 Corte para fundo preto e passagem de uma borda dourada.
+571 O disco expõe frente e lateral. O título chega inclinado.
+584 A face desacelera. A palavra destacada assume o dourado da peça.
+603 A moeda inclina e sobe. O segundo objeto começa a aparecer embaixo.
+612 Os dois assuntos coexistem. A luz troca gradualmente de família.
+622 A segunda linha e o chip chegam às posições de leitura.
+643 O chip fica legível com borda e pinos individualizados.
+661 A peça gira e o título perde a margem esquerda.
+670 O perfil do chip passa muito próximo da lente.
+675|338|Buy the dip|O guia acompanha a curva|748
+Uma linha avermelhada cai junto com os dados. A esfera acompanha a ponta. A compra aparece perto do vale e a recuperação muda o campo de luz para verde.
+O gráfico tem um plano inclinado na visão externa. Os indicadores de canto permanecem muito mais estáveis no enquadramento final. A intensidade da luz se altera durante a recuperação.
+Separe a camada de números da área animada. Use um progresso comum para linha, barra ativa e posição da esfera. Para o rastro, amostre posições anteriores do mesmo percurso. Não recalcule o gráfico em cada plano.
+675 A moldura de dados entra com o traçado ainda curto.
+688 Barras e linha aparecem da esquerda para a direita.
+710 A inclinação da curva aumenta. O rosto continua junto à extremidade.
+726 A queda abre espaço para a etiqueta no vale.
+734 A etiqueta de compra fixa o mínimo. O verde começa dali.
+747 A curva volta a subir e a iluminação responde.
+763 O segundo marcador é preparado acima dos dados.
+777 A etiqueta de venda e o resultado ocupam áreas distintas.
+797 O traçado termina enquanto o conjunto inicia a saída.
+806|403|Breaking news|A notícia move o quadro|862
+Uma placa de alerta sobe inclinada sobre fundo vinho, desacelera e abre uma etiqueta rosa abaixo. O personagem se apoia na quina.
+A placa emerge de baixo do cone de visão. A câmera quase se estabiliza em B414–424. Em B428 o pan ultrapassa a posição de repouso e retorna em seguida. A esfera conserva relação com a borda.
+Faça placa e conteúdo compartilharem a orientação. Separe a etiqueta a fim de atrasá-la. Mantenha o primeiro plano legível enquanto uma faixa especular percorre o vidro escuro.
+806 Troca para ambiente vermelho. Só parte do painel está visível.
+813 A placa sobe e reduz o ângulo. A esfera fica no canto superior.
+827 A manchete pode ser lida. A borda recebe um reflexo.
+845 A câmera prepara espaço vertical abaixo do aviso.
+851 A nova etiqueta surge pequena e acelera.
+859 A etiqueta cor de rosa assenta sob a notícia.
+883 A placa começa a sair por cima.
+893 A etiqueta fica sozinha por um instante e liga os dois ambientes.
+898|449|The short|A notificação ocupa a lente|1002
+A etiqueta reaparece no gráfico. A curva desce, a posição é encerrada e um aviso de mensagem cresce até o branco preencher o quadro.
+A notificação sai do plano do gráfico em direção à câmera. Em B504 o ícone fica entre lente e gráfico. A próxima cena continua a área branca com a tela do celular.
+Faça a camada de aviso avançar em profundidade, incluindo o contador. Posicione o corte no máximo de cobertura. Evite um clarão genérico que não compartilhe a silhueta da mensagem.
+898 O novo gráfico recebe o marcador avermelhado.
+912 O marcador se fixa e começa o traçado de queda.
+934 A esfera conduz o olho ao longo da linha.
+963 A curva já se estende por boa parte da largura.
+977 A conclusão ganha uma etiqueta de cor oposta.
+987 Uma notificação começa pequena na região direita.
+997 A notificação cresce e esconde parte da curva.
+1003 O verde passa pelas margens. O interior branco se expande.
+1007 O branco da notificação cobre quase tudo.
+1009|505|A text|Uma mudança de assunto|1090
+O campo branco se resolve em uma tela de conversa. Dois balões chegam em tempos diferentes. A esfera reage antes de a câmera passar pela lateral do aparelho.
+A câmera recomeça em −31,6° de pan e +19,5° de roll. Em B560 o painel chega a +41° e +38,5°. O fundo da visão lateral continua escuro mesmo quando o anúncio é quase branco.
+Use o branco compartilhado para esconder o corte. Coloque as mensagens à frente da tela e deixe o telefone passar de perfil enquanto o segundo balão conserva a relação com o primeiro.
+1009 A nova tela se revela por uma borda escura.
+1021 O primeiro balão chega como traço fino.
+1030 A frase se completa. O movimento do telefone se reduz.
+1053 A segunda mensagem se prepara abaixo.
+1064 A segunda linha se alarga à esquerda.
+1074 A esfera aparece na margem direita.
+1090 A expressão muda durante a leitura.
+1105 O enquadramento começa a perder o centro.
+1114 A câmera passa rente à borda inclinada. O corpo branco serve de cobertura.
+1121|561|The usual|O produto entra antes do preço|1171
+Um buquê ocupa a direita. Pétalas passam à frente e atrás. À esquerda, a frase abre espaço ao recibo de US$ 65. A cena aquece para rosa.
+A vista externa mostra pétalas distribuídas além da área útil e uma placa separada do buquê. O painel indica 2487 u, +2°, −4° e −1° em B572. O percurso desacelera para receber o preço.
+Use camadas de pétalas com rotações e distâncias diferentes. Preserve um corredor de leitura. Deixe uma pétala próxima atravessar uma borda e mantenha a silhueta do produto reconhecível durante todo o gesto.
+1121 O fundo muda para rosa e o texto entra pela esquerda.
+1129 O buquê surge à direita com pétalas já em movimento.
+1141 A massa de flores desacelera. A esfera marca o início do título.
+1158 O recibo claro emerge abaixo da frase.
+1171 Preço e quantidade ficam legíveis. O buquê continua com pequena rotação.
+1203 As pétalas sustentam movimento sem disputar o preço.
+1215 O aviso se afasta e o conjunto começa a girar.
+1226 A câmera passa pelas flores antes de voltar à conversa.
+1233|617|Forgiven|A reação atravessa a tela|1275
+A tela da conversa retorna. A resposta curta é acompanhada por corações que crescem em direção ao espectador.
+De lado, os corações ocupam profundidades diferentes entre o telefone e a câmera. O pan passa de −15,7° a +10° ao longo do bloco. O roll chega a +15,6° perto do fim.
+Emita partículas a partir da região da mensagem. Escalone por profundidade e varie o giro. Reserve uma faixa limpa sobre o texto. Use o último vermelho como ligação para a escultura seguinte.
+1233 O aparelho reaparece inclinado com a esfera acima.
+1240 O balão se alonga e conclui a resposta.
+1251 Os primeiros corações surgem perto da mensagem.
+1264 Partículas maiores passam pelas bordas e outras ficam junto do telefone.
+1280 O efeito começa a se dispersar. O centro permanece legível.
+1291 O celular gira enquanto os poucos corações restantes deixam a área útil.
+1300|650|Paid in full|Do trabalho ao recebimento|1440
+Um detalhe vermelho vira o elemento central de um site. O site recua para a esquerda e uma confirmação de US$ 850 ocupa a direita. O verde retorna no fundo e no balão final.
+A câmera recomeça em 731 u e −40,8° de pan. Em B669 chega a 2501 u e −4°. O site e o recibo são planos distintos. A escultura continua mudando de forma enquanto o site se desloca.
+Reserve um relógio próprio ao elemento interno. Recolha a página em perspectiva. Lance o recibo pelo lado oposto e faça sua borda ultrapassar a do site. Termine com uma resposta pequena só depois do valor.
+1300 A passagem entra diretamente em uma estrutura de lâminas vermelhas.
+1312 O recuo revela que a estrutura pertence a uma página.
+1326 Moldura, título e esfera adquirem suas posições.
+1347 A câmera estabiliza. A escultura mantém a animação interna.
+1382 A página começa a recuar e inclinar.
+1394 O recibo entra pela direita. O ambiente claro escurece no mesmo intervalo.
+1410 As duas peças se sobrepõem levemente. O valor maior domina.
+1438 A evidência do recebimento permanece enquanto o exemplo continua vivo.
+1447 O balão verde entra abaixo do recibo.
+1475 O conjunto sustenta a leitura antes da saída.
+1496 O enquadramento inclina e acelera para o próximo produto.
+1512|756|Hard stop|O limite vira colisão|1663
+O limite de US$ 1.500 diminui em quatro etapas. Com US$ 206 restantes, uma caixa de US$ 600 encontra o cadeado. Tampa, faíscas, reflexo e luz respondem à recusa.
+Durante o contador, o painel fica perto de 2456 u, −4°, 2° e 0°. A caixa já está em trânsito antes de aparecer inteira. O foco cai de 2438 u em B824 para 2318 u em B828 e retorna rapidamente. O cadeado continua à direita.
+Alimente contador e barra com os mesmos quatro débitos. Fixe o cadeado. Defina o primeiro contato pela borda da caixa e só então separe tampa, luz, faíscas e resposta da câmera. Reflita a mudança no piso.
+1512 Uma borda metálica resolve a passagem. O cadeado ocupa o lado direito.
+1526 A câmera abre o espaço da barra e do limite.
+1542 Repouso curto em 1500 antes da primeira dedução.
+1554 O primeiro gasto começa a preencher a barra.
+1560 O segundo gasto entra e o contador acompanha.
+1574 O terceiro segmento avança. O cadeado permanece verde.
+1590 O último grupo indica três compras de flores.
+1606 O saldo final de 206 fica legível.
+1623 Limite e barra sobem enquanto o pacote entra da esquerda.
+1641 O preço de 600 acompanha a tentativa. O obstáculo está no caminho.
+1654 A caixa chega ao cadeado. A iluminação vira para vermelho.
+1659 Tampa, corpo, faíscas e mensagem de recusa se separam.
+1671 A caixa recua. O aviso permanece junto ao valor restante.
+1690 A frase de conclusão assume a posição do preço.
+1719 O conjunto se inclina e deixa o quadro.
+1735|868|Parabolic|Uma frase vira trajetória|1850
+A pergunta aparece em uma janela escura. A resposta aponta para uma curva verde. O guia carrega um pequeno cartão e a linha ultrapassa o quadro da conversa.
+A câmera quase para em B879–905. O traçado se estende para fora da superfície do chat e a janela perde espaço à medida que a curva cresce. Em B940 o painel marca −23° de pan e +14° de tilt.
+Crie a curva como caminho independente da janela. Posicione o personagem pela tangente. Revele o trecho já percorrido e mantenha o cartão preso ao personagem. A câmera pode acompanhar depois que o texto foi entendido.
+1735 O painel escuro entra com giro e margem verde.
+1743 O balão superior se expande da direita.
+1756 A pergunta ganha tempo de leitura.
+1775 A esfera e o início da resposta entram pela esquerda.
+1791 A resposta fica legível e o fundo recebe luz verde.
+1809 O rosto abandona o texto carregando o cartão.
+1823 A linha aparece na cauda do movimento.
+1841 A curva atravessa o limite do chat. A janela perde espaço.
+1864 O guia acelera para a direita superior.
+1877 A curva continua quando a esfera já saiu da área útil.
+1881|941|Flight|Travessia de anéis|1910
+A curva se transforma em uma viagem por anéis verdes. O cartão e a esfera crescem em ritmos diferentes. O rosto invade a lente no fim.
+Os aros estão distribuídos ao longo da profundidade e ultrapassam a câmera. Em B941 o roll indicado é −39,4°. Em B965 é +4°. Em B977 volta a −6,2°. A inclinação não termina em uma única frenagem.
+Construa uma sequência de aros em distâncias reais. Faça o mais próximo atravessar a câmera enquanto os distantes ainda são pequenos. Vincule as linhas de velocidade ao eixo de fuga. Deixe o rosto avançar mais que o cartão na saída.
+1881 O corte troca uma direção ascendente por um eixo de profundidade.
+1889 O cartão e o rosto parecem pequenos dentro dos aros.
+1901 A espiral reduz a inclinação. A expressão fica mais clara.
+1915 A passagem de anéis e linhas sugere velocidade sem apagar o centro.
+1930 A esfera começa a encobrir o cartão.
+1944 O rosto invade a lente. O início do filme é lembrado pela silhueta.
+1952 Restam recortes de forma e luz. A imagem corta para preto.
+1956|978|Moonshot|Pausa antes da assinatura|1994
+A cena mais carregada termina em fundo preto. A primeira linha chega branca e o complemento verde aparece por baixo.
+O painel volta para perto de zero nos três eixos em B986. A pergunta ocupa um único plano. O foco indicado muda apesar da orientação praticamente fixa.
+Encerre a profundidade com um corte decidido. Faça um bloco de texto de cada vez. Reserve tempo para terminar a pergunta antes de apresentar os nomes.
+1956 O contraste muda de uma vez. A primeira linha entra pequena.
+1964 A linha branca assenta e abre a leitura.
+1973 O termo verde cresce por baixo.
+1986 A pergunta está completa em fundo preto.
+2012 O bloco aumenta e começa a sair pelo topo.
+2023|1012|Sign-off|Duas marcas e um destino|2050
+Tuyo e Grok Bot dividem uma assinatura com o pequeno cartão. O endereço aparece abaixo. A faixa central sustenta a leitura por cerca de dois segundos.
+Pan, tilt e roll exibidos permanecem em zero neste bloco. A vista externa continua se movendo. Essa diferença separa o que muda na apresentação dos bastidores do que realmente chega ao espectador.
+Organize uma linha com símbolos, nomes e separador. Use o mesmo verde da ação na parte relevante do endereço. A câmera de apresentação pode circular. Preserve o alinhamento da assinatura entregue.
+2023 Os dois nomes aparecem juntos com seus símbolos.
+2032 A linha de destino começa a ganhar contraste abaixo.
+2047 O endereço está legível e a assinatura domina.
+2080 Leitura final com deriva mínima na imagem do anúncio.
+2136 A marca permanece visível até o último quadro.

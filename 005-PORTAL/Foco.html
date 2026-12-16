@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Labs · Portal e profundidade</title>
+<style>
+@font-face{font-family:Inter;src:url(projeto/arte/inter400.ttf)}@font-face{font-family:Inter;src:url(projeto/arte/inter-tight800.ttf);font-weight:800}
+*{box-sizing:border-box}body{background:#050a1a;color:#f6f8ff;font:15px/1.5 Inter,system-ui;margin:0 auto;width:min(94vw,138vh,1560px)}header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between;margin:22px 0 13px}h1{font-size:27px;letter-spacing:-.8px;margin:0}a,button{color:#bfdbff;text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;background:#0d1a37;padding:8px 12px;border-radius:10px;border:1px solid #233256;cursor:pointer}button[aria-pressed=true]{background:#1a41ec;color:#fff;border-color:#6281ff}button:hover{border-color:#829cff}figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:15px;background:#071230}figure img{position:absolute;width:100%;height:100%;object-fit:contain}figure span{position:absolute;bottom:14px;background:#040b20cb;font-size:12px;padding:6px 11px;border-radius:7px;pointer-events:none}#line{position:absolute;height:100%;width:2px;top:0;background:white;box-shadow:0 0 9px #0009;pointer-events:none}#line:after{content:"‹  ›";font-weight:800;white-space:pre;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);border-radius:100%;padding:8px;background:#fff;color:#172443}input{appearance:none;position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize}figure:focus-within{outline:2px solid #4e8aff}p{color:#bac9e6;margin:12px 0}footer{margin:10px 0 24px;color:#b4bfdb;font-size:13px}nav{gap:6px;margin:12px 0}nav button{font-size:13px}#info{font-variant-numeric:tabular-nums;font-weight:800}#watch{margin-left:auto}@media(max-width:600px){body{font-size:13px}h1{font-size:23px}nav button{font-size:12px;padding:6px 9px}}
+</style>
+<header><h1>Labs &nbsp; / &nbsp; Portal</h1><div><button id="history" aria-pressed="true">Antes e agora</button> <button id="mapa" aria-pressed="false">Profundidade</button></div><a href="Direcao.md">Guia de cor e foco</a><a href="Revisar.html">Assistir ao filme ↗</a></header>
+<figure><img id="img" alt="Quadro do filme"><img id="depth" alt="Profundidade da cena 3D em cinza"><span id="tagL" style="left:12px">Atual</span><span id="tagR" style="right:12px">Anterior</span><div id="line"></div><input type="range" min="0" max="100" value="62" id="bar" aria-label="Deslize entre as imagens"></figure>
+<footer><b id="info"></b><button id="left">Só atual</button><button id="half">Dividir</button><button id="right">Só anterior</button><a id="watch">Abrir no filme ↗</a></footer>
+<nav aria-label="Amostras"></nav>
+<p id="dica">Arraste a divisão para comparar o mesmo instante das duas versões. Use os botões abaixo da imagem para escolher outro trecho.</p>
+<div id="medida" hidden><p>Arraste a divisão para conferir a distância de cada superfície ao plano de foco. O que está perto da câmera fica claro. O fundo fica escuro. A escala se ajusta ao foco de cada plano.</p>
+<p>O mapa vem da câmera 3D. Luzes em transparência, faíscas e efeitos aplicados depois do render podem aparecer apenas na imagem final.</p></div>
+<script>
+const by=id=>document.getElementById(id),r=by('bar'),labels=["Piscada", "Sorriso", "Órbita", "Salto", "Pixels", "Celular", "Gráfico", "Alta", "Asa", "Motor", "Fuselagem", "Cabine", "Canal", "Inscrito", "Botão", "Portal", "Travessia", "Avenida", "Cidade", "Claude", "Higgsfield", "Cores", "Anéis", "Esfera", "Monitores", "Estrela"],frames=[43, 65, 98, 165, 205, 255, 335, 432, 605, 625, 706, 754, 836, 930, 956, 966, 975, 1002, 1045, 1061, 1069, 1073, 1139, 1198, 1280, 1325]
+let selected=43,maps=false
+function choose(mode){
+ maps=mode;by('history').setAttribute('aria-pressed',String(!mode));by('mapa').setAttribute('aria-pressed',String(mode))
+ by('tagR').textContent=maps?'Profundidade':'Anterior'
+ by('right').textContent=maps?'Só mapa':'Só anterior'
+ by('depth').alt=maps?'Profundidade da cena em cinza':'Mesmo instante da versão 004'
+ by('medida').hidden=!maps;by('dica').hidden=maps;load(selected)
+}
+by('history').onclick=()=>choose(false);by('mapa').onclick=()=>choose(true)
+function split(p){r.value=p;by('depth').style.clipPath='inset(0 0 0 '+p+'%)';by('line').style.left=p+'%';by('line').hidden=p==0||p==100;document.querySelectorAll('span')[0].hidden=p<15;document.querySelectorAll('span')[1].hidden=p>85}
+function load(f){
+ selected=f;by('img').src='controle/foco/'+f+'.jpg';by('depth').src=maps?'controle/foco/'+f+'.png':'controle/anterior/'+f+'.jpg';by('info').textContent=labels[frames.indexOf(f)]+' · F'+String(f).padStart(4,'0')+' · '+(f/60).toFixed(2).replace('.',',')+' s';by('watch').href='Revisar.html#'+f
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',String(frames[i]===f)))
+}
+frames.forEach((f,i)=>{let b=document.createElement('button');b.textContent=labels[i];b.onclick=()=>load(f);document.querySelector('nav').appendChild(b)})
+by('left').onclick=()=>split(100);by('half').onclick=()=>split(50);by('right').onclick=()=>split(0);r.oninput=()=>split(+r.value);if(frames.includes(+location.hash.slice(1)))selected=+location.hash.slice(1);choose(false);split(50)
+</script></html>

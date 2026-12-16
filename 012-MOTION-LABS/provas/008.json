@@ -1,0 +1,81 @@
+{
+  "tecnica": "sem bloqueio automático",
+  "estetica": "aguarda revisão visual",
+  "veredito_do_autor": "pendente",
+  "falhas": [],
+  "rever": [
+    "Salto visual ou corte. Conferir entradas e saídas",
+    "Não foi observada alteração na janela solicitada"
+  ],
+  "fora_total": 0,
+  "fora": [],
+  "maior_desvio": null,
+  "congelamentos": [],
+  "movimento_baixo": [],
+  "cortes_ou_saltos": [
+    [
+      626,
+      628
+    ],
+    [
+      886,
+      899
+    ]
+  ],
+  "amostras": [
+    0,
+    29,
+    43,
+    84,
+    103,
+    134,
+    143,
+    163,
+    167,
+    193,
+    268,
+    276,
+    360,
+    402,
+    409,
+    422,
+    423,
+    434,
+    435,
+    437,
+    451,
+    452,
+    453,
+    500,
+    536,
+    670,
+    804,
+    837,
+    895,
+    938,
+    1071,
+    1205,
+    1295,
+    1339,
+    1473,
+    1560,
+    1607,
+    1741,
+    1786,
+    1874,
+    1875,
+    2009
+  ],
+  "referencia_esquerda": true,
+  "sha256": "21af9c395edaf6327fa8bc66272cddab9bfb3e2693da74c8c594b545ee6f1bb5",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": "60",
+    "quadros": 2010,
+    "audio": 0,
+    "tempos_irregulares": [],
+    "inicio": 0.0
+  },
+  "id": "original"
+}

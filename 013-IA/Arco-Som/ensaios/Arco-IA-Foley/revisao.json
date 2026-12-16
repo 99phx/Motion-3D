@@ -1,0 +1,10 @@
+{
+  "sha256": "23b567901e7477d3a2b2d96c718167f0606721cb85f954dc4aba4561360ccdce",
+  "relatorio": "0bc93fe89187765c59b40c0e214b75c12af32714dd17178400da861d1d3fdfb0",
+  "passagem": "O MP4 conserva o fluxo H.264 da matriz. A chegada em F130 coincide com o som curto da tecla. A varredura recebe atrito e pequenos estalos.",
+  "foco": "A pressão de F437 no acabamento tem ataque simultâneo na pista de mecânica. A concha e a amostra permanecem visíveis.",
+  "fecho": "O recuo da coleção leva o ar de um lado a outro e enfraquece após a entrada da marca. A assinatura termina limpa, sem som residual.",
+  "escuta": "Ouvi o áudio do MP4 decodificado a 24 kHz numa passagem mono integral e em cinco blocos da extração de dois canais. O atrito abre o filme, os encaixes se concentram em 4,43 a 4,97 s e a cor se prende em 7,28 s. A mix tem -18,3 LUFS integrados, pico verdadeiro de -1,7 dBTP e queda de 0,23 dB RMS ao somar a matriz WAV em mono. Sem aferição externa de imagem estéreo.",
+  "parecer": "pronto",
+  "autor": "pendente"
+}

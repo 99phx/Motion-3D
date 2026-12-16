@@ -1,0 +1,62 @@
+{
+  "metodo": "Percentis 25, 50 e 75 em cinza de 8 bits, mesma janela nos quadros dos dois filmes. Regiões em x, y, largura, altura. A janela do gráfico fica à direita das velas.",
+  "leituras": [
+    {
+      "quadro": 308,
+      "regiao": [
+        1400,
+        410,
+        365,
+        385
+      ],
+      "005": [
+        15.0,
+        15.0,
+        17.0
+      ],
+      "006": [
+        4.0,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "quadro": 350,
+      "regiao": [
+        1400,
+        410,
+        365,
+        385
+      ],
+      "005": [
+        21.0,
+        23.0,
+        23.0
+      ],
+      "006": [
+        6.0,
+        7.0,
+        7.0
+      ]
+    },
+    {
+      "quadro": 432,
+      "regiao": [
+        1400,
+        410,
+        365,
+        385
+      ],
+      "005": [
+        21.0,
+        21.0,
+        22.0
+      ],
+      "006": [
+        8.0,
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}

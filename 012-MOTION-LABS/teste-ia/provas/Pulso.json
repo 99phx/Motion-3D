@@ -1,0 +1,49 @@
+{
+  "sha256": "21af9c395edaf6327fa8bc66272cddab9bfb3e2693da74c8c594b545ee6f1bb5",
+  "dimensoes": [
+    1080,
+    1920
+  ],
+  "fps": "60",
+  "quadros": 2010,
+  "segundos": 33.5,
+  "faixas": [
+    "codec_name=h264|codec_type=video|"
+  ],
+  "erro_maximo_de_tempo_ms": 0.00033,
+  "amostras_consecutivas_iguais": [],
+  "maiores_variacoes_dos_pixels": [
+    [
+      627,
+      28.447
+    ],
+    [
+      628,
+      27.676
+    ],
+    [
+      626,
+      26.223
+    ],
+    [
+      629,
+      25.751
+    ],
+    [
+      890,
+      25.234
+    ],
+    [
+      624,
+      24.981
+    ],
+    [
+      891,
+      24.823
+    ],
+    [
+      625,
+      24.727
+    ]
+  ]
+}

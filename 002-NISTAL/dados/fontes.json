@@ -1,0 +1,34 @@
+{
+  "A": {
+    "width": 1920,
+    "height": 1080,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "duration": "35.783333",
+    "nb_frames": "2147",
+    "sha256": "cae6b3528cc49f6275723052ea61a317901e39b97ce934c31053b0d731896e9a",
+    "url": "https://x.com/n1stal/status/2131788398826258541",
+    "media": "2131787363328118784",
+    "formato": "http-10368"
+  },
+  "B": {
+    "width": 1280,
+    "height": 720,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "35.800000",
+    "nb_frames": "1074",
+    "sha256": "9fde8fc1c38587a5b52839fdeb4d5dbe9fa359c1242a52de5de9c52fef6660da",
+    "url": "https://x.com/n1stal/status/2131802939899396567",
+    "media": "2131790476676116480",
+    "formato": "http-2176"
+  },
+  "rms_correlação_pico_lag_10ms": [
+    0.33101075241574096,
+    0
+  ]
+}

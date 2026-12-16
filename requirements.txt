@@ -1,0 +1,6 @@
+# Python 3.9 a 3.12. Edição de imagens, métricas e render de efeitos.
+numpy==2.0.2
+opencv-python==4.10.0.84
+scipy==1.13.1
+pillow==11.3.0
+fonttools==4.59.2

@@ -1,0 +1,17 @@
+{
+ "name":"motion-labs",
+ "version":"1.0.1",
+ "description":"Linguagem de movimento da Labs com cenas 3D editáveis, referências e testes de regressão.",
+ "author":{"name":"Paulo Labs"},
+ "skills":"./skills/",
+ "interface":{
+   "displayName":"Motion Labs",
+   "shortDescription":"Criar e revisar motion 3D com o repertório da Labs",
+   "longDescription":"Usa exemplos reais de movimento, separa versões escolhidas de testes e confere o que mudou no render. Inclui uma cena de viagem e um módulo de curvas para outros nichos.",
+   "developerName":"Paulo Labs",
+   "category":"Design",
+   "brandColor":"#2355EB",
+   "capabilities":["Interactive","Write"],
+   "defaultPrompt":["Crie um piloto 3D em outro nicho mantendo a linguagem da Pulso.","Revise esta versão e confira se algo mudou fora do trecho pedido."]
+ }
+}

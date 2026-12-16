@@ -1,0 +1,25 @@
+{
+  "fontes": 16,
+  "eventos": 149,
+  "amostras": 1608000,
+  "Hz": 48000,
+  "dB": {
+    "Mix": {
+      "input_i": -15.1,
+      "input_tp": -1.84,
+      "input_lra": 4.9
+    },
+    "Efeitos": {
+      "input_i": -19.14,
+      "input_tp": -1.91,
+      "input_lra": 7.7
+    },
+    "Musica": {
+      "input_i": -16.76,
+      "input_tp": -3.5,
+      "input_lra": 11.1
+    }
+  },
+  "ganho_geral_dB": 4.74,
+  "reducao_max_dB": 1.64
+}

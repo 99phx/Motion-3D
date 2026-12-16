@@ -1,0 +1,554 @@
+{
+  "resolucao": [
+    480,
+    270
+  ],
+  "passo": 2,
+  "medida": "Maior área de cada textura em pixels por cena na amostra. Com oclusão de geometria opaca e antes de brilho, névoa, vinheta e fades.",
+  "itens": [
+    {
+      "id": "claude",
+      "tipo": "marca",
+      "cidade": 11095,
+      "tunel": 8631,
+      "quadro_cidade": 1045,
+      "quadro_tunel": 1311
+    },
+    {
+      "id": "chatgpt",
+      "tipo": "marca",
+      "cidade": 6079,
+      "tunel": 2339,
+      "quadro_cidade": 1055,
+      "quadro_tunel": 1323
+    },
+    {
+      "id": "gemini",
+      "tipo": "marca",
+      "cidade": 5075,
+      "tunel": 5306,
+      "quadro_cidade": 1075,
+      "quadro_tunel": 1353
+    },
+    {
+      "id": "lovable",
+      "tipo": "marca",
+      "cidade": 7583,
+      "tunel": 6907,
+      "quadro_cidade": 1085,
+      "quadro_tunel": 1375
+    },
+    {
+      "id": "minimax",
+      "tipo": "marca",
+      "cidade": 3952,
+      "tunel": 5030,
+      "quadro_cidade": 1105,
+      "quadro_tunel": 1403
+    },
+    {
+      "id": "deepseek",
+      "tipo": "marca",
+      "cidade": 7565,
+      "tunel": 4584,
+      "quadro_cidade": 1119,
+      "quadro_tunel": 1421
+    },
+    {
+      "id": "perplexity",
+      "tipo": "marca",
+      "cidade": 3831,
+      "tunel": 3875,
+      "quadro_cidade": 1131,
+      "quadro_tunel": 1445
+    },
+    {
+      "id": "n8n",
+      "tipo": "marca",
+      "cidade": 3238,
+      "tunel": 2143,
+      "quadro_cidade": 1141,
+      "quadro_tunel": 1461
+    },
+    {
+      "id": "cursor",
+      "tipo": "marca",
+      "cidade": 8091,
+      "tunel": 3445,
+      "quadro_cidade": 1159,
+      "quadro_tunel": 1479
+    },
+    {
+      "id": "kling",
+      "tipo": "marca",
+      "cidade": 4464,
+      "tunel": 3421,
+      "quadro_cidade": 1169,
+      "quadro_tunel": 1503
+    },
+    {
+      "id": "higgsfield",
+      "tipo": "marca",
+      "cidade": 5716,
+      "tunel": 5207,
+      "quadro_cidade": 1185,
+      "quadro_tunel": 1527
+    },
+    {
+      "id": "runway",
+      "tipo": "marca",
+      "cidade": 7173,
+      "tunel": 7625,
+      "quadro_cidade": 1197,
+      "quadro_tunel": 1545
+    },
+    {
+      "id": "mistral",
+      "tipo": "marca",
+      "cidade": 6706,
+      "tunel": 4489,
+      "quadro_cidade": 1215,
+      "quadro_tunel": 1563
+    },
+    {
+      "id": "codex",
+      "tipo": "marca",
+      "cidade": 9053,
+      "tunel": 8723,
+      "quadro_cidade": 1223,
+      "quadro_tunel": 1581
+    },
+    {
+      "id": "copilot-microsoft",
+      "tipo": "marca",
+      "cidade": 8304,
+      "tunel": 2177,
+      "quadro_cidade": 1237,
+      "quadro_tunel": 1587
+    },
+    {
+      "id": "qwen",
+      "tipo": "marca",
+      "cidade": 2035,
+      "tunel": 1317,
+      "quadro_cidade": 1247,
+      "quadro_tunel": 1605
+    },
+    {
+      "id": "notion",
+      "tipo": "marca",
+      "cidade": 5617,
+      "tunel": 6609,
+      "quadro_cidade": 1253,
+      "quadro_tunel": 1615
+    },
+    {
+      "id": "make",
+      "tipo": "marca",
+      "cidade": 5476,
+      "tunel": 1734,
+      "quadro_cidade": 1261,
+      "quadro_tunel": 1619
+    },
+    {
+      "id": "LABS 0",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 796,
+      "quadro_cidade": null,
+      "quadro_tunel": 1309
+    },
+    {
+      "id": "LABS 1",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 19679,
+      "quadro_cidade": null,
+      "quadro_tunel": 1313
+    },
+    {
+      "id": "LABS 2",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 1990,
+      "quadro_cidade": null,
+      "quadro_tunel": 1309
+    },
+    {
+      "id": "LABS 3",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 9183,
+      "quadro_cidade": null,
+      "quadro_tunel": 1309
+    },
+    {
+      "id": "LABS 4",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 9365,
+      "quadro_cidade": null,
+      "quadro_tunel": 1309
+    },
+    {
+      "id": "LABS 5",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 14126,
+      "quadro_cidade": null,
+      "quadro_tunel": 1333
+    },
+    {
+      "id": "LABS 6",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 22234,
+      "quadro_cidade": null,
+      "quadro_tunel": 1333
+    },
+    {
+      "id": "LABS 7",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 6886,
+      "quadro_cidade": null,
+      "quadro_tunel": 1313
+    },
+    {
+      "id": "LABS 8",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 24493,
+      "quadro_cidade": null,
+      "quadro_tunel": 1329
+    },
+    {
+      "id": "LABS 9",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 13450,
+      "quadro_cidade": null,
+      "quadro_tunel": 1329
+    },
+    {
+      "id": "LABS 10",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 9563,
+      "quadro_cidade": null,
+      "quadro_tunel": 1367
+    },
+    {
+      "id": "LABS 11",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 23942,
+      "quadro_cidade": null,
+      "quadro_tunel": 1371
+    },
+    {
+      "id": "LABS 12",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 6494,
+      "quadro_cidade": null,
+      "quadro_tunel": 1351
+    },
+    {
+      "id": "LABS 13",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 22614,
+      "quadro_cidade": null,
+      "quadro_tunel": 1375
+    },
+    {
+      "id": "LABS 14",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 14546,
+      "quadro_cidade": null,
+      "quadro_tunel": 1379
+    },
+    {
+      "id": "LABS 15",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 7493,
+      "quadro_cidade": null,
+      "quadro_tunel": 1397
+    },
+    {
+      "id": "LABS 16",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 24028,
+      "quadro_cidade": null,
+      "quadro_tunel": 1413
+    },
+    {
+      "id": "LABS 17",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 8476,
+      "quadro_cidade": null,
+      "quadro_tunel": 1409
+    },
+    {
+      "id": "LABS 18",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 18068,
+      "quadro_cidade": null,
+      "quadro_tunel": 1421
+    },
+    {
+      "id": "LABS 19",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 19321,
+      "quadro_cidade": null,
+      "quadro_tunel": 1419
+    },
+    {
+      "id": "LABS 20",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 10144,
+      "quadro_cidade": null,
+      "quadro_tunel": 1457
+    },
+    {
+      "id": "LABS 21",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 26094,
+      "quadro_cidade": null,
+      "quadro_tunel": 1451
+    },
+    {
+      "id": "LABS 22",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 7033,
+      "quadro_cidade": null,
+      "quadro_tunel": 1439
+    },
+    {
+      "id": "LABS 23",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 25263,
+      "quadro_cidade": null,
+      "quadro_tunel": 1457
+    },
+    {
+      "id": "LABS 24",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 12088,
+      "quadro_cidade": null,
+      "quadro_tunel": 1451
+    },
+    {
+      "id": "LABS 25",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 20642,
+      "quadro_cidade": null,
+      "quadro_tunel": 1491
+    },
+    {
+      "id": "LABS 26",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 16792,
+      "quadro_cidade": null,
+      "quadro_tunel": 1491
+    },
+    {
+      "id": "LABS 27",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 7627,
+      "quadro_cidade": null,
+      "quadro_tunel": 1489
+    },
+    {
+      "id": "LABS 28",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 27606,
+      "quadro_cidade": null,
+      "quadro_tunel": 1497
+    },
+    {
+      "id": "LABS 29",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 5358,
+      "quadro_cidade": null,
+      "quadro_tunel": 1487
+    },
+    {
+      "id": "LABS 30",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 22225,
+      "quadro_cidade": null,
+      "quadro_tunel": 1531
+    },
+    {
+      "id": "LABS 31",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 14611,
+      "quadro_cidade": null,
+      "quadro_tunel": 1533
+    },
+    {
+      "id": "LABS 32",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 9483,
+      "quadro_cidade": null,
+      "quadro_tunel": 1529
+    },
+    {
+      "id": "LABS 33",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 25367,
+      "quadro_cidade": null,
+      "quadro_tunel": 1535
+    },
+    {
+      "id": "LABS 34",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 6430,
+      "quadro_cidade": null,
+      "quadro_tunel": 1515
+    },
+    {
+      "id": "LABS 35",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 21457,
+      "quadro_cidade": null,
+      "quadro_tunel": 1565
+    },
+    {
+      "id": "LABS 36",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 16119,
+      "quadro_cidade": null,
+      "quadro_tunel": 1565
+    },
+    {
+      "id": "LABS 37",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 9529,
+      "quadro_cidade": null,
+      "quadro_tunel": 1557
+    },
+    {
+      "id": "LABS 38",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 25250,
+      "quadro_cidade": null,
+      "quadro_tunel": 1569
+    },
+    {
+      "id": "LABS 39",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 6698,
+      "quadro_cidade": null,
+      "quadro_tunel": 1549
+    },
+    {
+      "id": "LABS 40",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 23328,
+      "quadro_cidade": null,
+      "quadro_tunel": 1593
+    },
+    {
+      "id": "LABS 41",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 13372,
+      "quadro_cidade": null,
+      "quadro_tunel": 1591
+    },
+    {
+      "id": "LABS 42",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 6562,
+      "quadro_cidade": null,
+      "quadro_tunel": 1607
+    },
+    {
+      "id": "LABS 43",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 26051,
+      "quadro_cidade": null,
+      "quadro_tunel": 1593
+    },
+    {
+      "id": "LABS 44",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 6653,
+      "quadro_cidade": null,
+      "quadro_tunel": 1583
+    },
+    {
+      "id": "LABS 45",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 27026,
+      "quadro_cidade": null,
+      "quadro_tunel": 1615
+    },
+    {
+      "id": "LABS 46",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 8355,
+      "quadro_cidade": null,
+      "quadro_tunel": 1609
+    },
+    {
+      "id": "LABS 47",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 16006,
+      "quadro_cidade": null,
+      "quadro_tunel": 1613
+    },
+    {
+      "id": "LABS 48",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 17337,
+      "quadro_cidade": null,
+      "quadro_tunel": 1613
+    },
+    {
+      "id": "LABS 49",
+      "tipo": "capa",
+      "cidade": 0,
+      "tunel": 7648,
+      "quadro_cidade": null,
+      "quadro_tunel": 1583
+    }
+  ]
+}

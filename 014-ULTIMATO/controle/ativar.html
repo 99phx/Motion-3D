@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Motion Labs • Ultimato</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#050c1c;color:#f7faff;font:16px/1.5 system-ui,-apple-system,sans-serif}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:36px 5vw;background:radial-gradient(ellipse at 24% 42%,#0a285d 0,transparent 55%)}
+main{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.23fr);width:min(950px,100%);gap:clamp(28px,6vw,75px);align-items:center}
+figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 20px 80px #0006;border:1px solid #7bb5ff35}
+img{display:block;width:100%}section{min-width:0}
+small{color:#95caff;letter-spacing:.16em;font-size:12px;font-weight:750}small b{color:#4d84ff}
+h1{letter-spacing:-.065em;font-size:clamp(44px,6vw,69px);line-height:1.05;margin:13px 0 18px}
+p{margin:0 0 19px;color:#c9d5eb}strong{color:#fff}
+button{font:inherit;font-weight:680;color:white;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#2058f5;border:1px solid #4b7aff;border-radius:13px;width:100%;padding:15px 10px;cursor:pointer}button:hover{background:#3169ff}button:focus-visible,summary:focus-visible{outline:3px solid #90d2ff;outline-offset:5px}
+svg{width:20px;height:20px}
+details{border-top:1px solid #263758}
+summary{font-weight:650;cursor:pointer;padding:14px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:#8dbaff;float:right;font-size:21px;line-height:22px}
+details[open] summary:after{content:'−'}
+details p,.nota{font-size:14px;color:#a9bcd4;line-height:1.55}
+details button{padding:10px 12px;margin-bottom:12px;background:#1a2b49;border-color:#476592;font-size:14px}
+textarea{display:block;width:100%;font:14px/1.5 system-ui;color:#e5ecff;background:#060f24;border:1px solid #2f446a;border-radius:8px;min-height:145px;resize:vertical;padding:12px;margin:0 0 13px}
+output{display:block;font-size:14px;line-height:1.45;color:#88e4c2;padding-top:8px;min-height:37px}
+.nota{margin:0 0 18px}.status{min-height:0;padding:0 0 10px}
+@media(max-width:730px){body{padding:22px 6vw 30px;display:block}main{display:block;margin:auto;max-width:450px}figure{margin:0 0 24px}img{height:clamp(185px,56vw,278px);object-fit:cover;object-position:50% 42%}h1{margin:10px 0 14px}}
+</style>
+<main>
+<figure><img alt="Agente do Motion Labs entre anéis azuis e a assinatura Labs" src="data:image/png;base64,@CAPA@"></figure>
+<section>
+<small>ULTIMATO <b> / </b> SKILL DE MOTION 3D</small>
+<h1>Motion Labs</h1>
+<p>Copie a ativação, cole no seu agente de IA e envie. Em seguida, diga qual produto você quer animar.</p>
+<button id="ativar" data-copy="ativacao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="14" rx="3"/><path d="M15 5a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v8a3 3 0 0 0 2 3"/></svg>Copiar ativação</button>
+<output id="ativacao-estado" role="status" aria-live="polite"></output>
+<p class="nota">Se o agente não acessa sua pasta de downloads, anexe <strong>Motion-Labs.zip</strong> à mensagem. Em um chat que só aceita texto, as orientações valem para a conversa atual.</p>
+<details><summary>Ver o comando de ativação</summary><textarea id="ativacao" readonly aria-label="Comando de ativação">@ATIVACAO@</textarea></details>
+<details><summary>Testar com um anúncio de 10 segundos</summary>
+<textarea id="exemplo" readonly aria-label="Exemplo de pedido">@EXEMPLO@</textarea>
+<button data-copy="exemplo">Copiar exemplo</button><output class="status" id="exemplo-estado" role="status" aria-live="polite"></output>
+</details>
+<details><summary>Como confirmar a instalação?</summary><p>No Codex, abra uma nova conversa no mesmo projeto e procure <strong>$motion-labs</strong>. O agente também pode ler a pasta <strong>motion-labs</strong> diretamente. Para renderizar um MP4 ele precisa de acesso a arquivos e ferramentas de vídeo.</p></details>
+</section>
+</main>
+<script>
+for(const button of document.querySelectorAll('button[data-copy]')){
+ button.addEventListener('click',async()=>{
+  const field=document.getElementById(button.dataset.copy), output=document.getElementById(field.id+'-estado')
+  let copied=false
+  try{await navigator.clipboard.writeText(field.value);copied=true}catch{
+   const area=field.closest('details'),wasOpen=area.open
+   area.open=true
+   field.focus();field.select();field.setSelectionRange(0,field.value.length)
+   try{copied=document.execCommand('copy')}catch{}
+   if(copied){area.open=wasOpen;button.focus()}
+  }
+  output.textContent=copied?(field.id==='ativacao'?'Copiado! Cole no seu agente e envie.':'Exemplo copiado!'):'Texto selecionado. Use Copiar ou Ctrl/Cmd + C.'
+ })
+}
+</script>
+</html>

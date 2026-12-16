@@ -1,0 +1,25 @@
+﻿nome,f,hex,x0,y0,x1,y1,filtro,pixels
+Fundo de abertura,82,#000000,0,0,245,157,base,38465
+Título claro,82,#F7F9F9,25,158,355,209,branco,2897
+Verde sobre preto,82,#0DEE62,31,210,215,276,verde,1932
+Passe verde,150,#6AE39C,373,0,700,161,verde,7148
+Passe rosa,150,#E799B3,393,65,734,182,rosa,10633
+Passe lavanda,150,#B9BDF0,411,132,743,248,lilas,19588
+Passe azul,150,#ACDAF7,422,182,732,385,azul,48304
+Fundo frio,210,#E8ECEE,4,22,258,146,base,31496
+Verde sobre claro,210,#0DB547,35,212,345,285,verde,3669
+Balão,265,#0A0B0D,148,137,625,279,preto,49190
+Confirmação,548,#09F564,426,102,712,311,verde,12032
+Metal dourado,598,#E5932A,355,31,727,418,ouro,52434
+Chip,650,#9FF62E,390,20,748,401,lima,3074
+Queda,740,#D9325A,30,157,416,385,rosa,3615
+Vinho,851,#0A0102,0,25,154,145,base,18480
+Rosas,1171,#CB142D,428,60,690,345,rosa,46999
+Ambiente rosado,1171,#F0DFE7,106,355,328,418,base,13986
+Lâminas,1375,#E16749,365,63,699,412,laranja,16940
+Crédito,1440,#31BB55,427,178,752,298,verde,4137
+Limite disponível,1610,#00FE7A,35,247,471,282,verde,8477
+Recusa,1663,#F52645,88,295,436,370,rosa,13668
+Túnel,1910,#34D16B,0,0,768,432,verde,44795
+Assinatura,2050,#01F759,73,115,185,231,verde,5264
+Fundo final,2050,#000000,10,5,750,117,base,82880

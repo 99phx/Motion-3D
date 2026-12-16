@@ -1,0 +1,10 @@
+{
+ "name":"labs-local",
+ "interface":{"displayName":"Paulo Labs · Estúdio local"},
+ "plugins":[{
+   "name":"motion-labs",
+   "source":{"source":"local","path":"./plugins/motion-labs"},
+   "policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},
+   "category":"Design"
+ }]
+}

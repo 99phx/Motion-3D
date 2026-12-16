@@ -1,0 +1,10 @@
+{
+  "fps": 60,
+  "largura": 1920,
+  "altura": 1080,
+  "duracao_s": 17,
+  "quadros": 1020,
+  "imagens_distintas": 1020,
+  "audio": false,
+  "sha256": "35bcfaceb872c2dcaee1f92198fcd3f5a945923602b27b2eb65221e421d5f83b"
+}

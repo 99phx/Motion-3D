@@ -1,0 +1,150 @@
+F,gesto,grupo,arquivo,entrada_projeto_s,marca_projeto_s,saida_projeto_s,origem_em_amostras,marca_no_recorte_amostras,ganho_dB,alvo_dB
+4,Borda do aro,Movimento,sopro.wav,0.0,0.066667,0.794646,-3000,6200,-5.86,-22.0
+6,Separação da película,Corpo,ventosa.wav,0.0,0.1,0.309521,-7543,12343,-8.17,-19.8
+20,Corpo em queda,Movimento,tecido.wav,0.0,0.333333,0.706833,-7711,23711,-6.46,-23.0
+29,Peso na aterrissagem,Corpo,salto.wav,0.446479,0.483333,1.288583,21431,1769,-2.24,-14.0
+30,Sucção do piso,Corpo,ventosa.wav,0.381,0.5,0.783542,18288,5712,-2.75,-20.0
+36,Rebote saindo do piso,Movimento,tecido.wav,0.347833,0.6,0.730437,16696,12104,-15.3,-26.0
+43,Primeira piscada,Corpo,ventosa.wav,0.671458,0.716667,0.778813,32230,2170,-1.06,-23.0
+62,Segundo contato,Corpo,salto.wav,1.011813,1.033333,1.398917,48567,1033,-5.83,-19.0
+62,Saída do agente 1,Corpo,ventosa.wav,0.972125,1.033333,1.131083,46662,2938,-6.06,-27.1
+65,Saída do agente 2,Corpo,ventosa.wav,1.036479,1.083333,1.158187,49751,2249,-4.99,-26.1
+68,Saída do agente 3,Corpo,ventosa.wav,1.056688,1.133333,1.25575,50721,3679,-12.7,-28.1
+71,Saída do agente 4,Corpo,ventosa.wav,1.133938,1.183333,1.26225,54429,2371,-5.39,-27.1
+74,Saída do agente 5,Corpo,ventosa.wav,1.170729,1.233333,1.333333,56195,3005,-10.7,-26.1
+77,Saída do agente 6,Corpo,ventosa.wav,1.240396,1.283333,1.351917,59539,2061,-13.15,-28.1
+81,Órbita no primeiro plano,Movimento,tecido.wav,1.127,1.35,1.805896,54096,10704,-12.76,-25.0
+95,Encaixe do título,Interface,lente.wav,1.482583,1.583333,1.74925,71164,4836,5.89,-30.0
+113,Olhar para a órbita,Corpo,impressora.wav,1.812812,1.883333,2.003563,87015,3385,-12.25,-27.0
+131,Abertura dos agentes,Movimento,tecido.wav,1.639417,2.183333,2.696229,78692,26108,-7.71,-19.0
+138,Trilho do aparelho,Interface,lente.wav,1.847458,2.3,2.814667,88678,21722,-3.32,-27.0
+145,Aperto da esfera,Corpo,ventosa.wav,2.216667,2.416667,2.597625,106400,9600,-11.96,-24.0
+158,Último impulso ciano,Movimento,tecido.wav,2.449083,2.633333,2.824917,117556,8844,-1.91,-18.0
+163,Massa contra o vidro,Corpo,salto.wav,2.671958,2.716667,3.661313,128254,2146,1.38,-14.0
+163,Face do vidro,Corpo,cristal.wav,2.632146,2.716667,3.029333,126343,4057,0.28,-18.5
+166,Flexão do aparelho,Corpo,lente.wav,2.415,2.766667,3.36225,115920,16880,-1.92,-23.0
+171,Ruptura da malha em pixels,Interface,fluxo.wav,2.777771,2.85,3.333333,133333,3467,-2.62,-21.0
+181,Pixels se dispersam,Interface,dados.wav,2.690208,3.016667,3.3075,129130,15670,6.04,-23.0
+193,Pixels voltam ao visor,Interface,agua.wav,2.845083,3.216667,3.255979,136564,17836,-14.14,-24.0
+202,Agente encaixado,Corpo,ventosa.wav,3.269833,3.366667,3.530937,156952,4648,-1.97,-20.0
+218,Ignição do app,Interface,impressora.wav,3.472354,3.633333,3.924417,166673,7727,-6.96,-23.0
+229,Mudança de plano do vidro,Movimento,tecido.wav,3.504354,3.816667,4.425708,168209,14991,-13.2,-23.0
+234,Vela verde 01,Interface,cristal.wav,3.875,3.9,3.961104,186000,1200,10.07,-28.3
+244,Vela verde 02,Interface,cristal.wav,4.043271,4.066667,4.123792,194077,1123,-3.5,-32.25
+252,Vela vermelha 03,Interface,tecla.wav,4.176458,4.2,4.289396,200470,1130,-8.18,-30.7
+261,Vela verde 04,Interface,cristal.wav,4.329292,4.35,4.400563,207806,994,11.06,-28.3
+267,Vela verde 05,Interface,cristal.wav,4.425,4.45,4.511104,212400,1200,-4.18,-32.25
+272,Vela vermelha 06,Interface,tecla.wav,4.508771,4.533333,4.626563,216421,1179,-3.87,-30.7
+279,Vela verde 07,Interface,cristal.wav,4.628042,4.65,4.703646,222146,1054,-4.07,-33.0
+283,Vela vermelha 08,Interface,tecla.wav,4.694063,4.716667,4.802542,225315,1085,-4.78,-31.45
+288,Vela vermelha 09,Interface,tecla.wav,4.774354,4.8,4.897437,229169,1231,-3.9,-26.0
+289,Câmera acompanha a lateral,Movimento,trilho.wav,3.359667,4.816667,5.297875,161264,69936,-4.33,-25.0
+295,Vela verde 10,Interface,cristal.wav,4.893271,4.916667,4.973792,234877,1123,-4.47,-33.0
+300,Vela verde 11,Interface,cristal.wav,4.978042,5.0,5.053646,238946,1054,7.87,-32.25
+305,Vela vermelha 12,Interface,tecla.wav,5.060729,5.083333,5.169208,242915,1085,-4.03,-30.7
+312,Vela verde 13,Interface,cristal.wav,5.175,5.2,5.261104,248400,1200,-0.52,-33.0
+317,Vela verde 14,Interface,cristal.wav,5.259938,5.283333,5.340458,252477,1123,10.52,-27.55
+322,Vela vermelha 15,Interface,tecla.wav,5.343125,5.366667,5.456062,256470,1130,-8.18,-30.7
+326,Pressão acumulada do gráfico,Interface,impressora.wav,4.174812,5.433333,6.103688,200391,60409,-12.38,-28.0
+328,Vela vermelha 16,Interface,tecla.wav,5.444063,5.466667,5.552542,261315,1085,-5.53,-32.2
+335,Vela verde 17,Interface,cristal.wav,5.558333,5.583333,5.644438,266800,1200,-3.99,-32.25
+341,Vela vermelha 18,Interface,tecla.wav,5.658771,5.683333,5.776562,271621,1179,-3.87,-30.7
+349,Vela verde 19,Interface,cristal.wav,5.794708,5.816667,5.870312,278146,1054,11.04,-28.3
+357,Vela verde 20,Interface,cristal.wav,5.929292,5.95,6.000563,284606,994,1.75,-27.55
+357,Último impulso antes da alta,Movimento,sopro.wav,5.482771,5.95,6.060354,263173,22427,-6.8,-23.0
+360,Disparo da última vela,Corpo,fogo.wav,5.873167,6.0,6.542271,281912,6088,-6.17,-16.0
+365,Pavio aceso,Interface,arco.wav,5.940042,6.083333,6.4975,285122,6878,-7.75,-24.0
+397,Rastro de faíscas,Interface,arco.wav,6.091312,6.616667,7.074417,292383,25217,-7.27,-26.0
+409,Subida em grande angular,Movimento,trilho.wav,4.645167,6.816667,7.159292,222968,104232,-0.54,-21.0
+431,Camada de vapor,Movimento,agua.wav,6.67075,7.183333,8.785687,320196,24604,-13.07,-26.0
+440,Motor ainda encoberto,Ambiente,jato.wav,6.358042,7.333333,7.994604,305186,46814,-7.78,-23.0
+479,Avião em aproximação,Ambiente,jato.wav,6.806188,7.983333,9.669688,326697,56503,-9.45,-17.6
+492,Aproximação sob a asa,Movimento,tecido.wav,7.948313,8.2,8.458521,381519,12081,-1.94,-22.0
+500,Contato da asa com a vela,Corpo,chapa.wav,8.288458,8.333333,9.335187,397846,2154,4.27,-15.2
+501,Flexão da estrutura,Corpo,salto.wav,8.291146,8.35,9.702917,397975,2825,-3.39,-16.0
+507,Combustão na turbina,Ambiente,fogo.wav,8.250417,8.45,11.93725,396020,9580,-6.45,-15.8
+512,Fragmentos em rotação,Interface,arco.wav,8.193021,8.533333,9.727354,393265,16335,-11.63,-29.0
+551,Deslocamento da fuselagem,Ambiente,jato.wav,8.017854,9.183333,11.649958,384857,55943,-13.3,-22.0
+604,Encostar na janela,Movimento,tecido.wav,9.377771,10.066667,10.838083,450133,33067,-13.25,-23.0
+622,Janela atravessada,Corpo,ventosa.wav,10.1345,10.366667,10.9845,486456,11144,-9.73,-24.0
+636,Pressão interna da cabine,Ambiente,jato.wav,9.626958,10.6,16.570771,462094,46706,-16.47,-28.0
+675,Movimento da cabeça,Corpo,tecido.wav,11.003104,11.25,11.568729,528149,11851,-14.28,-32.0
+717,Foco passa ao telefone,Interface,lente.wav,11.173667,11.95,12.2855,536336,37264,-6.73,-30.8
+751,Telefone se firma na mão,Corpo,tecla.wav,12.390229,12.516667,12.882687,594731,6069,-4.62,-26.0
+777,Pixels revelam o botão,Interface,dados.wav,12.303229,12.95,13.634167,590555,31045,6.38,-27.4
+815,Cursor em aproximação,Interface,lente.wav,13.397271,13.583333,13.781,643069,8931,-0.73,-29.0
+837,Pressão em Inscrever-se,Corpo,tecla.wav,13.924188,13.95,14.263979,668361,1239,4.4,-16.2
+837,Curso mecânico do botão,Corpo,salto.wav,13.922208,13.95,14.408312,668266,1334,-6.19,-18.5
+845,O clique se espalha em pixels,Interface,fluxo.wav,13.989271,14.083333,14.720229,671485,4515,-0.88,-21.0
+852,Confirmação no vidro,Interface,cristal.wav,14.120958,14.2,14.529021,677806,3794,-0.58,-24.0
+874,Face inteira do portal,Corpo,impressora.wav,14.120417,14.566667,15.343917,677780,21420,-0.3,-22.0
+909,A câmera cruza o botão,Movimento,sopro.wav,14.157396,15.15,15.526521,679555,47645,-0.42,-16.0
+923,Profundidade da avenida,Ambiente,trilho.wav,13.642188,15.383333,18.791854,654825,83575,-4.8,-24.0
+949,Claude · carga de cor,Interface,dados.wav,15.648354,15.816667,16.059333,751121,8079,4.89,-29.4
+968,ChatGPT · brilho local,Interface,lente.wav,15.937354,16.133333,16.238354,764993,9407,-6.57,-34.5
+982,Passagem das fachadas 1,Movimento,tecido.wav,16.153708,16.366667,16.670729,775378,10222,-13.28,-24.8
+988,Gemini · corrente de luz,Interface,fluxo.wav,16.326625,16.466667,16.672354,783678,6722,-4.75,-33.0
+1000,Lovable · brilho local,Interface,lente.wav,16.44175,16.666667,16.787208,789204,10796,-6.75,-34.5
+1010,Passagem das fachadas 2,Movimento,tecido.wav,16.642333,16.833333,17.106083,798832,9168,-14.78,-26.8
+1023,MiniMax · carga de cor,Interface,dados.wav,16.909167,17.05,17.253042,811640,6760,-0.53,-29.4
+1038,DeepSeek · corrente de luz,Interface,fluxo.wav,17.151917,17.3,17.5175,823292,7108,-5.5,-33.0
+1046,Passagem das fachadas 3,Movimento,tecido.wav,17.260167,17.433333,17.680583,828488,8312,-15.93,-26.8
+1055,Perplexity · brilho local,Interface,lente.wav,17.358417,17.583333,17.703875,833204,10796,-6.75,-34.5
+1070,n8n · carga de cor,Interface,dados.wav,17.6925,17.833333,18.036375,849240,6760,-1.18,-29.4
+1085,Cursor · corrente de luz,Interface,fluxo.wav,17.92625,18.083333,18.314083,860460,7540,-6.24,-33.0
+1086,Passagem das fachadas 4,Movimento,tecido.wav,17.941625,18.1,18.326125,861198,7602,-15.48,-26.8
+1097,Kling · brilho local,Interface,lente.wav,18.058417,18.283333,18.403875,866804,10796,-6.75,-34.5
+1110,Passagem das fachadas 5,Movimento,tecido.wav,18.287042,18.5,18.804063,877778,10222,-16.04,-26.8
+1112,Ressonância entre edifícios,Ambiente,impressora.wav,13.818771,18.533333,23.734375,663301,226299,-7.48,-31.7
+1117,Claude central · luz no metal,Interface,arco.wav,17.936667,18.616667,18.841938,860960,32640,-9.46,-25.8
+1127,Higgsfield · carga de cor,Interface,dados.wav,18.6425,18.783333,18.986375,894840,6760,-2.33,-29.4
+1134,Runway · brilho local,Interface,lente.wav,18.726375,18.9,18.993042,898866,8334,-6.44,-34.5
+1151,Mistral · corrente de luz,Interface,fluxo.wav,19.02625,19.183333,19.414083,913260,7540,-6.24,-33.0
+1152,Passagem por baixo de Claude,Movimento,impressora.wav,18.3635,19.2,19.724104,881448,40152,-8.96,-22.5
+1163,Codex · brilho local,Interface,lente.wav,19.187354,19.383333,19.488354,920993,9407,-6.57,-34.5
+1166,Passagem das fachadas 6,Movimento,tecido.wav,19.242333,19.433333,19.706083,923632,9168,-10.55,-24.8
+1189,Copilot · carga de cor,Interface,dados.wav,19.695604,19.816667,19.991208,945389,5811,5.01,-29.4
+1202,Qwen · corrente de luz,Interface,fluxo.wav,19.9005,20.033333,20.228437,955224,6376,-4.21,-33.0
+1202,Passagem das fachadas 7,Movimento,tecido.wav,19.860167,20.033333,20.280583,953288,8312,-11.93,-26.8
+1218,Notion · brilho local,Interface,lente.wav,20.104021,20.3,20.405021,964993,9407,-6.57,-34.5
+1231,Make · carga de cor,Interface,dados.wav,20.395604,20.516667,20.691208,978989,5811,-0.99,-29.4
+1238,Passagem das fachadas 8,Movimento,tecido.wav,20.474958,20.633333,20.859458,982798,7602,-15.9,-26.8
+1295,Chegada ao primeiro aro,Movimento,sopro.wav,21.103562,21.583333,22.499458,1012971,23029,-2.61,-18.5
+1307,Aro 1,Movimento,tecido.wav,21.679396,21.783333,22.079396,1040611,4989,-14.57,-27.0
+1314,Aro 2,Movimento,chapa.wav,21.766875,21.9,22.279229,1044810,6390,-5.08,-28.0
+1326,Aro 3,Movimento,cristal.wav,21.972396,22.1,22.463521,1054675,6125,-6.97,-27.0
+1334,Varredura das capas à esquerda,Interface,dados.wav,21.452708,22.233333,22.849479,1029730,37470,0.58,-26.0
+1338,Aro 4,Movimento,tecido.wav,22.205625,22.3,22.568854,1065870,4530,-15.44,-28.0
+1376,Pressão dentro do túnel,Ambiente,trilho.wav,20.268792,22.933333,27.771167,972902,127898,-4.19,-22.6
+1381,Aro 5,Movimento,chapa.wav,22.898812,23.016667,23.352354,1099143,5657,-3.94,-27.0
+1387,Bot cruza o tubo,Corpo,ventosa.wav,22.754313,23.116667,23.450417,1092207,17393,-9.95,-22.0
+1423,Aro 6,Movimento,cristal.wav,23.603167,23.716667,24.04,1132952,5448,-7.22,-28.0
+1455,Varredura das telas à direita,Interface,arco.wav,23.747812,24.25,24.889125,1139895,24105,-9.12,-28.0
+1461,Aro 7,Movimento,tecido.wav,24.263562,24.35,24.596229,1164651,4149,-14.37,-27.0
+1499,Aro 8,Movimento,chapa.wav,24.877625,24.983333,25.284479,1194126,5074,-4.83,-28.0
+1500,Agentes em contrafluxo,Movimento,tecido.wav,24.738958,25.0,25.450542,1187470,12530,-10.72,-24.3
+1537,Aro 9,Movimento,cristal.wav,25.514458,25.616667,25.907833,1224694,4906,-5.42,-27.0
+1546,Última fileira de telas,Interface,fluxo.wav,25.377958,25.766667,26.190625,1218142,18658,-5.85,-24.2
+1570,Aro 10,Movimento,tecido.wav,26.086938,26.166667,26.393771,1252173,3827,-16.66,-29.44
+1597,Aro 11,Movimento,chapa.wav,26.520813,26.616667,26.889708,1272999,4601,-6.6,-29.88
+1604,Túnel dentro do reflexo,Movimento,agua.wav,25.439187,26.733333,27.156646,1221081,62119,-11.13,-23.5
+1616,Aro 12,Movimento,cristal.wav,26.840375,26.933333,27.198125,1288338,4462,-9.95,-32.32
+1616,Curvatura do vidro,Corpo,cristal.wav,25.977479,26.933333,27.023063,1246919,45881,-7.2,-25.5
+1629,Aro 13,Movimento,tecido.wav,27.076021,27.15,27.36075,1299649,3551,-19.87,-32.76
+1640,Aro 14,Movimento,chapa.wav,27.245667,27.333333,27.583063,1307792,4208,-11.8,-35.2
+1649,Aro 15,Movimento,cristal.wav,27.398083,27.483333,27.726146,1315108,4092,-12.46,-35.64
+1653,Distância da órbita,Ambiente,jato.wav,25.797062,27.55,29.726479,1238259,84141,-12.25,-30.0
+1671,Piscada no espaço,Corpo,ventosa.wav,27.780708,27.85,27.983313,1333474,3326,0.21,-21.0
+1718,Órbita se inclina,Movimento,tecido.wav,28.339437,28.633333,29.369917,1360293,14107,-14.38,-25.5
+1751,Olho da estrela,Corpo,ventosa.wav,29.117562,29.183333,29.264854,1397643,3157,-2.35,-24.0
+1784,Estrela junto da lente,Movimento,tecido.wav,29.100708,29.733333,30.454771,1396834,30366,-6.71,-17.6
+1794,Explosão de partículas azuis,Corpo,agua.wav,29.768708,29.9,30.888437,1428898,6302,-10.02,-23.5
+1823,Pixels se atraem,Interface,dados.wav,29.42075,30.383333,31.104208,1412196,46204,1.46,-25.4
+1827,Relevo de L,Interface,cristal.wav,30.419313,30.45,30.596646,1460127,1473,3.17,-26.2
+1839,Relevo de a,Interface,cristal.wav,30.629458,30.65,30.748208,1470214,986,-0.53,-25.65
+1853,Relevo de b,Interface,cristal.wav,30.856875,30.883333,31.00975,1481130,1270,-5.52,-25.099999999999998
+1866,Relevo de s,Interface,cristal.wav,31.080833,31.1,31.191667,1491880,920,-2.55,-24.55
+1869,Ar atraído pelas letras,Movimento,sopro.wav,30.252583,31.15,31.210812,1452124,43076,-5.9,-22.8
+1874,Peso da assinatura,Corpo,salto.wav,31.182083,31.233333,32.352812,1496740,2460,-4.12,-17.7
+1876,Selo de vidro,Interface,fluxo.wav,31.146979,31.266667,32.196167,1495055,5745,-5.31,-23.0
+1920,Última piscada,Corpo,ventosa.wav,31.941104,32.0,32.101229,1533173,2827,-1.41,-23.4

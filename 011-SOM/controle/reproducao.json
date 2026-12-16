@@ -1,0 +1,15 @@
+{
+  "duracao": 33.5,
+  "quadros": 2010,
+  "descartados": 0,
+  "fxDesvio": 0.015990000000000393,
+  "musDesvio": 0.023273999999998907,
+  "erros": [],
+  "modos": [
+    "mix",
+    "fx",
+    "mus",
+    "off"
+  ],
+  "largura": 390
+}

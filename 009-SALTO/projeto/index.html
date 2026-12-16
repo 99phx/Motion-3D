@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Labs • Salto</title>
+<style>
+@font-face{font-family:Display;src:url(arte/inter-tight800.ttf);font-weight:800}
+@font-face{font-family:Display;src:url(arte/inter-tight650.ttf);font-weight:650}
+@font-face{font-family:Texto;src:url(arte/inter400.ttf);font-weight:400}
+@font-face{font-family:Texto;src:url(arte/inter640.ttf);font-weight:600}
+@font-face{font-family:Texto;src:url(arte/inter740.ttf);font-weight:700}
+*{box-sizing:border-box}body{margin:0;background:#080d19;color:#f5f7ff;font:15px Texto,system-ui}main{width:min(92vw,65vh);margin:4vh auto}header,footer,nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;flex-wrap:wrap}header{margin:0 0 18px;justify-content:space-between}b{font:800 25px Display;letter-spacing:-1px}canvas{display:block;margin:auto;width:min(100%,39vh);border-radius:9px;background:#122458}button{font:inherit;background:#1c2741;color:white;border:0;border-radius:8px;padding:10px 14px;cursor:pointer}#depth[aria-pressed=true]{background:#1a41ec}#go{background:#3e65ff;min-width:118px}input{flex:1;accent-color:#437dff;min-width:85px}footer{margin:12px 0}output{font:14px monospace}small,a{color:#b0c6ff}p{color:#abb7d1}
+</style>
+<main><header><b>Labs / Salto</b><small>ESTÚDIO DE MOTION &nbsp; • &nbsp; 60 FPS</small></header><canvas id=filme width=1080 height=1920></canvas>
+<footer><button id=go>Reproduzir</button><button id=depth aria-pressed="false">Ver profundidade</button><input aria-label=Quadro type=range min=0 max=2009 value=0 id=pos><output id=tempo>Carregando…</output></footer><nav></nav>
+<p>Use as setas para avançar quadro a quadro e espaço para reproduzir. A prévia em WebGL depende da placa gráfica. Para ver o desfoque de movimento e o ritmo finais, <a href="../Labs-Salto.mp4">abra o filme</a>.</p></main>
+<script type=module src=filme.js></script></html>

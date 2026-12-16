@@ -1,0 +1,16 @@
+{
+  "arquivo": "Labs-Orbita.mp4",
+  "quadros": 2010,
+  "duracao_s": 33.5,
+  "fps": 60,
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "audio": false,
+  "imagens_distintas": 2010,
+  "repeticoes": [],
+  "pares_em_avanco_no_tunel": 43,
+  "amostras_foco": 63,
+  "sha256": "5fca516235a12129ecafa589c31c38b31a5e42ee2cc01d028959fb6e37687d59"
+}

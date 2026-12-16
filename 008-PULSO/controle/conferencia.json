@@ -1,0 +1,16 @@
+{
+  "arquivo": "Labs-Pulso.mp4",
+  "quadros": 2010,
+  "duracao_s": 33.5,
+  "fps": 60,
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "audio": false,
+  "imagens_distintas": 2010,
+  "repeticoes": [],
+  "pares_em_avanco_no_tunel": 43,
+  "amostras_foco": 63,
+  "sha256": "21af9c395edaf6327fa8bc66272cddab9bfb3e2693da74c8c594b545ee6f1bb5"
+}

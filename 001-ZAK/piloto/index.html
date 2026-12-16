@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Orla • estudo de assinatura</title>
+<style>body{background:#161517;color:white;margin:0;display:grid;justify-items:center;align-content:center;min-height:100dvh;font:14px system-ui}canvas{height:min(88dvh,174vw);max-width:100%;aspect-ratio:9/16}aside{display:flex;gap:15px;padding:16px;align-items:center}button{font:inherit;color:inherit;border:none;background:#393939;border-radius:20px;padding:6px 16px}input{accent-color:coral}</style>
+<canvas id="film" width="1080" height="1920"></canvas><aside><button id="go">Reproduzir</button><input type="range" id="time" min=0 max=249 value=0><output id="num">F000</output></aside>
+<script src="volume.js"></script><script src="orla.js"></script>
+<script>
+if(!location.search.includes("render")){
+let run=false,t0,at=0;
+function show(f){at=f;frame(f);time.value=f;num.textContent='F'+String(f).padStart(3,0)}
+function play(){if(!run)return;show(Math.floor((performance.now()-t0)*.06)%250);requestAnimationFrame(play)}
+go.onclick=()=>{run=!run;go.textContent=run?'Pausar':'Reproduzir';if(run){t0=performance.now()-at/.06;play()}}
+time.oninput=()=>{if(run)go.click();show(+time.value)}
+document.onkeydown=e=>{if(e.key==' '){e.preventDefault();go.click()}else if(e.key.startsWith('Arrow')){e.preventDefault();if(run)go.click();show(Math.max(0,Math.min(249,at+(e.key=='ArrowLeft'?-1:1))))}}
+show(0)
+}</script>

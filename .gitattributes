@@ -1,0 +1,9 @@
+* -text
+*.ttf binary
+*.npz binary
+*.bin binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.mp4 binary

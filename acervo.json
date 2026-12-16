@@ -1,0 +1,76 @@
+{
+  "tag": "acervo-v1",
+  "repo": "99phx/AD-Motion-3D",
+  "arquivos": [
+    {
+      "caminho": "003-LABS/Labs-Ucrania.mp4",
+      "bytes": 28410479,
+      "sha256": "35bcfaceb872c2dcaee1f92198fcd3f5a945923602b27b2eb65221e421d5f83b"
+    },
+    {
+      "caminho": "004-AGENTES/Labs-Agentes.mp4",
+      "bytes": 55393124,
+      "sha256": "d663291533a2cbe416c00dd73ba91df19d6fb958006e58cd139d32d9ec3e3b79"
+    },
+    {
+      "caminho": "005-PORTAL/Labs-Portal.mp4",
+      "bytes": 60608935,
+      "sha256": "4c270c1e97ce098ea5d5aeda9d8ac493f178087c5ef0c4cc6c351e53a0ec9544"
+    },
+    {
+      "caminho": "006-IMPULSO/Labs-Impulso.mp4",
+      "bytes": 73179122,
+      "sha256": "5f61cc7dd41a4429a80f261d19174c2bdd532c2b40abc22e35c4c6d3993ca1b9"
+    },
+    {
+      "caminho": "007-ORBITA/Labs-Orbita.mp4",
+      "bytes": 91679097,
+      "sha256": "5fca516235a12129ecafa589c31c38b31a5e42ee2cc01d028959fb6e37687d59"
+    },
+    {
+      "caminho": "008-PULSO/Labs-Pulso.mp4",
+      "bytes": 93298660,
+      "sha256": "21af9c395edaf6327fa8bc66272cddab9bfb3e2693da74c8c594b545ee6f1bb5"
+    },
+    {
+      "caminho": "009-SALTO/Labs-Salto.mp4",
+      "bytes": 96046266,
+      "sha256": "db629c533751f04ac2d94deddd10ec8093e550328e164d4674b2103a597ddeb1"
+    },
+    {
+      "caminho": "010-EIXO/Labs-Eixo.mp4",
+      "bytes": 96573659,
+      "sha256": "9947dc12ac76a89e7ea5e3e5e9c000763524928b2036af1663275b741db6fb10"
+    },
+    {
+      "caminho": "011-SOM/Labs-Pulso-011.mp4",
+      "bytes": 93659332,
+      "sha256": "521497bdbe2a451a9907ba89e6c3d04ac014cc81890a9b12b755c5cbc1d1d84e"
+    },
+    {
+      "caminho": "011-SOM/Labs-Pulso-Som.mp4",
+      "bytes": 95010372,
+      "sha256": "7f1ac74b8dfa502c876c9cc530b0a83c440957090194b312a9e86b318eee8d0e"
+    },
+    {
+      "caminho": "012-MOTION-LABS/Atlas.mp4",
+      "bytes": 18303224,
+      "sha256": "49dda893d9b45f95aef6200322450e097da1a7910cabba493e4e16849d8a6f2c"
+    },
+    {
+      "caminho": "013-IA/Arco/saidas/Arco-IA.mp4",
+      "bytes": 29477933,
+      "sha256": "50ba701b7f07e23d0d2da9b1dc00790a922f17ddad8540f20cbbf6744cb2fc06"
+    },
+    {
+      "caminho": "013-IA/Arco-Som/saidas/Arco-IA-Foley.mp4",
+      "bytes": 30056533,
+      "sha256": "23b567901e7477d3a2b2d96c718167f0606721cb85f954dc4aba4561360ccdce"
+    },
+    {
+      "caminho": "013-IA/Arco/matrizes/Arco-mudo-R01.mp4",
+      "bytes": 28204080,
+      "sha256": "b5d7c603a1151a2414ff8ddc59cbfd1a90bde1572ae2938eab2d4e1104d3b880"
+    }
+  ]
+}

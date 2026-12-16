@@ -1,0 +1,4 @@
+be9f81564786672aba514d8e12a61adcb30e86e43eee6b09255a104ee52ab7a5  aula/Motion-Labs.zip
+077bd605ad9811b2d444e6813424ad5ef5257bb68400e6dd31ec48a647080b04  aula/Labs-Vitrine.png
+f884aac4e776318c8ba0456a0a3ceb6b320b7dcffd2f9d9f2510f0b691c365ae  aula/Ativar-Motion-Labs.txt
+0b1a37a76f7af48cb8709b9345834df5a3bceca232b97f5f619a949a00b6ee6a  aula/Conteudo.md

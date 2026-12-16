@@ -1,0 +1,37 @@
+{
+  "sha256_mp4_com_efeitos": "23b567901e7477d3a2b2d96c718167f0606721cb85f954dc4aba4561360ccdce",
+  "sha256_h264_nos_dois_mp4": "359d6a39012c8909e1f09c5c12ae14cc87af0886093f07af3e841b3f1d7c3fc9",
+  "pistas": [
+    "01-Ponta.wav",
+    "02-Mecanica.wav",
+    "03-Ar.wav",
+    "04-Superficie.wav"
+  ],
+  "diferenca_maxima_soma_e_mix": 5.8673322200775146e-08,
+  "eventos_csv": 145,
+  "faixas": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "60/1",
+      "duration": "15.000000",
+      "nb_frames": "900",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "15.000000",
+      "nb_frames": "705"
+    }
+  ],
+  "niveis": [
+    "I:         -18.3 LUFS",
+    "Peak:       -1.7 dBFS"
+  ]
+}

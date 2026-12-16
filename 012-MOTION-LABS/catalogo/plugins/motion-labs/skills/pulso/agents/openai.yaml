@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Labs · Pulso"
+  short_description: "Animar em 3D e proteger os gestos da versão escolhida"
+  default_prompt: "Use $pulso para criar um motion do meu produto no estilo Labs e conferir os gestos no render."

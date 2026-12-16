@@ -1,0 +1,24 @@
+[
+  {
+    "segundos": 15,
+    "velocidade": 1,
+    "tempoReal": 15.043699999928474,
+    "largura": 1080,
+    "altura": 1920,
+    "totalInicial": 4,
+    "totalFinal": 900,
+    "descartados": 0,
+    "descartes": []
+  },
+  {
+    "segundos": 15,
+    "velocidade": 0.5,
+    "tempoReal": 30.092900000095366,
+    "largura": 1080,
+    "altura": 1920,
+    "totalInicial": 904,
+    "totalFinal": 1800,
+    "descartados": 0,
+    "descartes": []
+  }
+]

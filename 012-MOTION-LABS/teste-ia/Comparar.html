@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arco em movimento · Motion Labs</title>
+<style>
+@font-face{font-family:Inter;src:url(../catalogo/plugins/motion-labs/skills/pulso/assets/atlas/arte/inter400.ttf);font-weight:400}
+@font-face{font-family:Inter;src:url(../catalogo/plugins/motion-labs/skills/pulso/assets/atlas/arte/inter640.ttf);font-weight:600}
+@font-face{font-family:InterTight;src:url(../catalogo/plugins/motion-labs/skills/pulso/assets/atlas/arte/inter-tight800.ttf);font-weight:800}
+:root{color-scheme:dark;--bg:#0c0e13;--line:#2b3039;--hint:#a7aebb;--orange:#ff9459;--blue:#97bafe;color:#f4f6fb;background:var(--bg)}
+*{box-sizing:border-box}body{margin:0 auto;width:min(92vw,1180px);font:15px/1.5 Inter,system-ui,sans-serif;padding-bottom:20px}
+a,button{font:600 14px Inter,system-ui;color:inherit;text-decoration:none;cursor:pointer}button{border:1px solid var(--line);background:#181c24;border-radius:9px;transition:background .12s}
+button:hover{background:#272e39}a:hover{color:var(--orange)}:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+header,nav,.row,figcaption,.brand,.tools,.buttons,footer,label{display:flex;align-items:center;gap:12px}
+header,footer,.row,.tools,figcaption{justify-content:space-between}header{border-bottom:1px solid var(--line);height:70px}
+.brand{font:800 24px InterTight,system-ui;letter-spacing:-.6px}.brand svg{width:30px;height:30px}.brand small{font:600 12px Inter;letter-spacing:.02em;color:var(--hint);border-left:1px solid #414750;padding-left:12px}
+nav{gap:22px}nav a:last-child{padding:11px 16px;border-radius:8px;background:#eceff6;color:#16191f}nav a:last-child:hover{background:white}
+main{display:grid;grid-template-columns:minmax(0,1.54fr) minmax(325px,1fr);gap:clamp(24px,5vw,72px);padding:25px 0 30px}
+.viewer{width:100%;max-width:max(472px,calc((100dvh - 258px)*1.125 + 12px));justify-self:center}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0;min-width:0}figcaption{margin:0 0 8px;font-size:14px;font-weight:600}figcaption b:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:9px;background:var(--orange)}figure+figure b:before{background:var(--blue)}
+output,time,.idx,.tag{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--hint)}
+video{display:block;cursor:pointer;background:#1b2130;border-radius:13px;width:100%;aspect-ratio:9/16;object-fit:contain}
+.track{position:relative;width:100%;height:34px;display:flex;align-items:center;margin:6px 0 2px}
+#pin{pointer-events:none;position:absolute;left:50%;top:2px;background:var(--orange);height:6px;width:2px}
+input{width:100%;margin:0;accent-color:var(--orange);cursor:ew-resize}.buttons{gap:5px}.buttons button, .tools>button{padding:0 12px;height:38px;min-width:38px}.tools button svg{margin:0 auto;display:block;width:17px;height:17px;fill:currentColor}
+button[aria-pressed=true]{background:#2e3a50;border-color:#475674;color:#edf4ff}#toggle{background:#f4f6fb;color:#121923;display:flex;gap:9px;align-items:center;justify-content:center;min-width:115px}
+#key{color:var(--orange);border-color:#604335;background:#2b211c}
+aside{align-self:center;max-width:440px}.tag{letter-spacing:.13em;text-transform:uppercase;font-size:11px;color:var(--orange)}
+h1{font:800 clamp(34px,3.45vw,49px)/1.04 InterTight,system-ui;letter-spacing:-.035em;margin:10px 0}
+p{margin:0;color:#b6becb}#refs{display:flex;align-items:center;gap:5px}.row{margin:23px 0 15px}.row>span{color:#cbd1df;font-size:13px}
+#refs button{padding:9px 11px}.actions{border-top:1px solid var(--line)}
+.actions button{display:flex;align-items:center;gap:15px;position:relative;line-height:1.4;text-align:left;width:100%;padding:15px 5px;font-size:16px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
+.actions button:hover,.actions button[aria-current=true]{color:var(--orange)}.actions button[aria-current=true] .idx{color:inherit}.actions time{margin-left:auto;font-size:13px}
+.actions button[aria-current=true] time{color:inherit}
+#note{font-size:14px;line-height:1.6;color:#d1d8e8;margin-top:18px;min-height:6.4em}
+footer{border-top:1px solid var(--line);padding:16px 0;color:var(--hint);font-size:12px;gap:16px}footer a{font-size:12px}
+#erro{color:var(--orange);margin:8px 0}
+@media(max-width:930px){body{width:94vw}main{gap:22px;grid-template-columns:minmax(0,1.42fr) minmax(290px,1fr)}.tools{gap:5px}.buttons button,.tools>button{padding:0 10px}.brand small{display:none}}
+@media(max-width:760px){body{width:min(93vw,565px)}header{height:57px}#refs button{padding:9px 8px;font-size:12px}.brand{font-size:20px;gap:6px}.brand svg{width:24px}nav{gap:12px}nav a{font-size:12px}nav a:last-child{padding:9px 12px}main{grid-template-columns:100%;margin:0;padding:16px 0}.stage{gap:7px}video{border-radius:8px}figcaption{font-size:12px;gap:3px}output{font-size:11px}.buttons button,.tools>button{min-width:30px;height:39px;padding:0 8px}.tools button{font-size:12px}#toggle{min-width:82px;gap:6px}aside{max-width:none}#note{min-height:0}footer{display:block}footer a{display:inline-block;margin-top:8px;margin-right:14px}.actions button{padding:12px 2px}.tag{display:none}h1{font-size:30px}.row{margin:14px 0 10px}}
+@media(max-width:360px){.brand svg, #toggle svg{display:none}#toggle{min-width:62px}.tools>button{padding:0 6px}}
+</style>
+<header>
+<div class="brand"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 23v-8a13 13 0 0 1 26 0v8M10 24v-9a6 6 0 0 1 12 0v9" stroke="#ff9459" stroke-width="4.5" stroke-linecap="round"/></svg>Motion Labs <small>Estudo 013</small></div>
+<nav><a id="edit" href="../../013-IA/Arco-Estudio.html">Estúdio ↗</a><a id="ver" href="../../013-IA/Arco-Som/saidas/Arco-IA-Foley.mp4">Ver filme ↗</a></nav>
+</header>
+<main>
+<section class="viewer" aria-label="Monitor de comparação">
+<div class="stage">
+<figure><figcaption><b>Arco</b><output id="f0"></output></figcaption><video playsinline muted preload="auto" id="n" aria-label="Arco"></video></figure>
+<figure><figcaption><b id="refNome">Pulso</b><output id="f1"></output></figcaption><video playsinline muted preload="auto" id="r" aria-label="Referência"></video></figure>
+</div>
+<div class="track"><input id="seek" type="range" min="0" step="1" value="0" aria-label="Percorrer os dois trechos"><i id="pin"></i></div>
+<div class="tools">
+<div class="buttons">
+<button id="prev" aria-label="Voltar um quadro" title="Voltar um quadro (←)"><svg viewBox="0 0 20 20"><path d="M3 3h2v14H3zm3 7 11-7v14z"/></svg></button>
+<button id="toggle">Reproduzir</button>
+<button id="next" aria-label="Avançar um quadro" title="Avançar um quadro (→)"><svg viewBox="0 0 20 20"><path d="M15 3h2v14h-2zm-1 7L3 3v14z"/></svg></button>
+</div>
+<button id="key" title="Ir para o gesto marcado">Gesto</button>
+<div class="buttons" id="vel"><button data-speed=".5" aria-pressed="false">0,5×</button><button data-speed="1" aria-pressed="true">1×</button></div>
+</div>
+<p id="erro" role="alert"></p>
+</section>
+<aside>
+<div class="tag">Arco · Filme de produto</div>
+<h1>Compare os movimentos</h1>
+<p>Escolha um trecho. Os dois vídeos se alinham pelo gesto marcado em laranja e preservam o ritmo de cada filme.</p>
+<div class="row"><span>Comparar com</span><div id="refs"><button data-ref="1" aria-pressed="true">Pulso</button><button data-ref="2" aria-pressed="false">Atlas</button><button data-ref="3" aria-pressed="false" title="Comparar com o primeiro render da Arco">Arco R01</button></div></div>
+<div class="actions" id="chapters" role="group" aria-label="Trechos"></div>
+<p id="note" aria-live="polite"></p>
+</aside>
+</main>
+<footer><span>Vídeos locais · 60 fps · Use as setas para avançar ou recuar um quadro e a barra de espaço para pausar.</span><div><a href="provas/encaixe.jpg">Antes e depois</a> &nbsp; / &nbsp; <a href="Parecer.md">Parecer</a> &nbsp; / &nbsp; <a href="Protocolo.md">Critérios do teste</a></div></footer>
+<script src="controle/trechos.js"></script>
+<script>
+const $=id=>document.getElementById(id),videos=[$('n'),$('r')],files=[material.filme,'../../008-PULSO/Labs-Pulso.mp4','../Atlas.mp4',material.inicial],names=['Arco','Pulso','Atlas','Arco R01'];
+$('ver').href=material.comSom;$('edit').href=material.projeto;
+let section=0,ref=1,speed=1,start=[0,0],cur=0,span=0,key=0,playing=false,raf=0,version=0,score=0;
+function sec(f){return (f/60).toFixed(2).replace('.',',')+' s'}
+function show(frame){
+ cur=Math.min(span,Math.max(0,frame));$('seek').value=cur;
+ start.forEach((s,i)=>$('f'+i).textContent='F'+(s+cur)+' · '+sec(s+cur));
+}
+function position(frame){
+ show(frame);
+ videos.forEach((v,i)=>{v.currentTime=(start[i]+cur+.12)/60})
+}
+function decorate(){
+ $('toggle').innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="'+(playing?'M4 3h4v14H4zm8 0h4v14h-4z':'M5 2l13 8-13 8z')+'"/></svg>'+(playing?'Pausar':'Reproduzir')
+}
+function pause(){
+ ++score;cancelAnimationFrame(raf);playing=false;videos.forEach(v=>v.pause());decorate()
+}
+function timeStep(){
+ if(!playing)return;
+ const a=videos[0].currentTime*60-start[0],b=videos[1].currentTime*60-start[1];
+ if(Math.min(a,b)>=span||videos.some(v=>v.ended)){pause();position(span);return}
+ if(Math.abs(a-b)>4&&!videos[1].seeking&&a>0&&a<span-5)videos[1].currentTime=(start[1]+a)/60;
+ show(Math.floor(a+.02));raf=requestAnimationFrame(timeStep)
+}
+function ready(v){
+ return new Promise((resolve,reject)=>{
+  function poll(){if(v.error)return reject(new Error('video'));if(v.readyState>=2&&!v.seeking)return resolve();setTimeout(poll,18)}
+  poll()
+ })
+}
+async function play(){
+ if(playing){pause();position(cur);return}
+ if(cur>=span)position(0);
+ const id=++score;playing=true;decorate();
+ try{
+  await Promise.all(videos.map(ready));if(id!==score)return;
+  videos.forEach(v=>v.playbackRate=speed);
+  await Promise.all(videos.map(v=>v.play()));if(id===score)timeStep()
+ }catch(e){if(id===score){pause();$('erro').textContent='Não consegui reproduzir os dois trechos. Abra o MP4 pelo botão Ver filme.'}}
+}
+async function pick(index,other,where){
+ pause();$('erro').textContent='';const turn=++version;section=index;ref=other;
+ const m=material.cenas[index];key=m.antes;span=m.antes+m.depois;start=[m.f[0]-key,m.f[ref]-key];
+ if(ref===3)key=material.ancoras[index]-start[0];
+ $('seek').max=span;$('pin').style.left=100*key/span+'%';$('refNome').textContent=names[ref];
+ $('note').textContent=ref===3?material.revisao[section]:m.nota+' '+m.ref[ref-1];
+ Array.from($('chapters').children).forEach((b,i)=>{b.setAttribute('aria-current',index===i);b.lastElementChild.textContent=sec(ref===3?material.ancoras[i]:material.cenas[i].f[0])});
+ for(const b of $('refs').children)b.setAttribute('aria-pressed',+b.dataset.ref===ref);
+ const chosen=[0,ref];
+ videos.forEach((v,i)=>{if(v.getAttribute('src')!==files[chosen[i]])v.src=files[chosen[i]]});
+ show(where);
+ try{await Promise.all(videos.map(ready));if(turn===version)position(cur)}catch(e){if(turn===version)$('erro').textContent='Mantenha os MP4 e esta página nas pastas originais.'}
+}
+material.cenas.forEach((m,i)=>{
+ const b=document.createElement('button');b.innerHTML='<span class="idx">0'+(i+1)+'</span>'+m.nome+'<time>'+sec(m.f[0])+'</time>';
+ b.onclick=()=>pick(i,ref,0);$('chapters').append(b)
+});
+for(const b of $('refs').children)b.onclick=()=>+b.dataset.ref===3?pick(2,3,material.ancoras[2]-material.cenas[2].f[0]+material.cenas[2].antes):pick(section,+b.dataset.ref,cur);
+for(const b of $('vel').children)b.onclick=()=>{speed=+b.dataset.speed;videos.forEach(v=>v.playbackRate=speed);for(const k of $('vel').children)k.setAttribute('aria-pressed',k===b)};
+function go(f){pause();position(f)}
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);$('key').onclick=()=>go(key);$('seek').oninput=e=>go(+e.target.value);
+$('toggle').onclick=play;videos.forEach(v=>v.onclick=play);
+window.onkeydown=e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.code==='Space'){if(e.target.tagName==='BUTTON'&&e.target.matches(':focus-visible')&&e.target!==$('toggle'))return;e.preventDefault();play()}
+ if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();go(cur+(e.code==='ArrowLeft'?-1:1))}
+};
+pick(0,1,0)
+</script>
+</html>

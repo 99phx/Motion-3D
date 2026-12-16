@@ -1,0 +1,53 @@
+{
+  "metodo": "Cinza de 8 bits do OpenCV. Diferença entre o percentil 99,8 e a mediana em região comum às duas versões, em níveis de 0 a 255. Não é medida perceptual nem pontuação de qualidade.",
+  "comparacao": [
+    {
+      "quadro": 43,
+      "x": 939,
+      "y": 451,
+      "raio": 185,
+      "004": {
+        "mediana": 57.0,
+        "luzes": 254.0,
+        "amplitude": 197.0
+      },
+      "005": {
+        "mediana": 22.0,
+        "luzes": 254.0,
+        "amplitude": 232.0
+      }
+    },
+    {
+      "quadro": 65,
+      "x": 964,
+      "y": 559,
+      "raio": 154,
+      "004": {
+        "mediana": 57.0,
+        "luzes": 254.0,
+        "amplitude": 197.0
+      },
+      "005": {
+        "mediana": 25.0,
+        "luzes": 255.0,
+        "amplitude": 230.0
+      }
+    },
+    {
+      "quadro": 1198,
+      "x": 1006,
+      "y": 386,
+      "raio": 160,
+      "004": {
+        "mediana": 73.0,
+        "luzes": 254.0,
+        "amplitude": 181.0
+      },
+      "005": {
+        "mediana": 25.0,
+        "luzes": 254.0,
+        "amplitude": 229.0
+      }
+    }
+  ]
+}

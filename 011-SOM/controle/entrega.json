@@ -1,0 +1,24 @@
+{
+  "quadros": 2010,
+  "video_identico_entre_copias": true,
+  "marcas": 149,
+  "desvios_amostras": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "correlacao_estereo": 0.7464,
+  "residuo_mix": 1.1920928955078125e-07,
+  "residuo_grupos": 3.5762786865234375e-07,
+  "LUFS": -15.12,
+  "dBTP": -2.07,
+  "sha256": "7f1ac74b8dfa502c876c9cc530b0a83c440957090194b312a9e86b318eee8d0e"
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "nome": "Piscada",
+    "base": 43,
+    "atual": 43
+  },
+  {
+    "nome": "Órbita",
+    "base": 101,
+    "atual": 101
+  },
+  {
+    "nome": "Salto",
+    "base": 155,
+    "atual": 155
+  },
+  {
+    "nome": "Desintegração",
+    "base": 171,
+    "atual": 171
+  },
+  {
+    "nome": "Chegada",
+    "base": 191,
+    "atual": 191
+  },
+  {
+    "nome": "Brilho",
+    "base": 204,
+    "atual": 204
+  },
+  {
+    "nome": "Ativação",
+    "base": 220,
+    "atual": 220
+  },
+  {
+    "nome": "Celular",
+    "base": 249,
+    "atual": 249
+  },
+  {
+    "nome": "Giro",
+    "base": 289,
+    "atual": 289
+  },
+  {
+    "nome": "Lateral",
+    "base": 308,
+    "atual": 308
+  },
+  {
+    "nome": "Expansão",
+    "base": 350,
+    "atual": 350
+  },
+  {
+    "nome": "Alta",
+    "base": 432,
+    "atual": 432
+  },
+  {
+    "nome": "Contato",
+    "base": 605,
+    "atual": 605
+  },
+  {
+    "nome": "Motor",
+    "base": 624,
+    "atual": 624
+  },
+  {
+    "nome": "Janela",
+    "base": 722,
+    "atual": 722
+  },
+  {
+    "nome": "Passageiro",
+    "base": 753,
+    "atual": 753
+  },
+  {
+    "nome": "Olhar",
+    "base": 792,
+    "atual": 792
+  },
+  {
+    "nome": "Canal",
+    "base": 836,
+    "atual": 836
+  },
+  {
+    "nome": "Inscrito",
+    "base": 930,
+    "atual": 930
+  },
+  {
+    "nome": "Botão",
+    "base": 956,
+    "atual": 960
+  },
+  {
+    "nome": "Portal",
+    "base": 966,
+    "atual": 974
+  },
+  {
+    "nome": "Travessia",
+    "base": 975,
+    "atual": 990
+  },
+  {
+    "nome": "Avenida",
+    "base": 1002,
+    "atual": 1041
+  },
+  {
+    "nome": "Cidade",
+    "base": 1045,
+    "atual": 1120
+  },
+  {
+    "nome": "Claude",
+    "base": 1061,
+    "atual": 1152
+  },
+  {
+    "nome": "Higgsfield",
+    "base": 1069,
+    "atual": 1168
+  },
+  {
+    "nome": "Último prédio",
+    "base": 1127,
+    "atual": 1275
+  },
+  {
+    "nome": "Entrada",
+    "base": 1139,
+    "atual": 1294
+  },
+  {
+    "nome": "Anéis",
+    "base": 1147,
+    "atual": 1306
+  },
+  {
+    "nome": "Esfera",
+    "base": 1198,
+    "atual": 1375
+  },
+  {
+    "nome": "Monitores",
+    "base": 1280,
+    "atual": 1485
+  },
+  {
+    "nome": "Estrela",
+    "base": 1325,
+    "atual": 1546
+  }
+]

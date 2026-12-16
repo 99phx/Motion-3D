@@ -1,0 +1,110 @@
+[
+  {
+    "arquivo": "claude.svg",
+    "marca": "Claude",
+    "fonte": "https://www.anthropic.com/press-kit",
+    "url": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip#Anthropic media resources/Anthropic logos/Claude logos/3 Claude Spark/SVG/Claude Spark - Clay.svg"
+  },
+  {
+    "arquivo": "chatgpt.svg",
+    "marca": "ChatGPT",
+    "fonte": "https://openai.com/brand/",
+    "url": "https://cdn.openai.com/brand/openai-logos.zip#OpenAI-logos/SVGs/OAI_OpenAI-Blossom_Black.svg"
+  },
+  {
+    "arquivo": "gemini.svg",
+    "marca": "Google Gemini",
+    "fonte": "https://gemini.google.com/",
+    "url": "https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg"
+  },
+  {
+    "arquivo": "lovable.svg",
+    "marca": "Lovable",
+    "fonte": "https://lovablebrand.lovable.app/ (Brand Hub, linkado por https://lovable.dev/brand)",
+    "url": "https://lovablebrand.lovable.app/logos/logomark-color.svg"
+  },
+  {
+    "arquivo": "minimax.svg",
+    "marca": "MiniMax",
+    "fonte": "https://www.minimax.io/brand-vi",
+    "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-01/main/figures/minimax.svg"
+  },
+  {
+    "arquivo": "deepseek.svg",
+    "marca": "DeepSeek",
+    "fonte": "https://chat.deepseek.com/",
+    "url": "https://fe-static.deepseek.com/chat/favicon.svg"
+  },
+  {
+    "arquivo": "perplexity.svg",
+    "marca": "Perplexity",
+    "fonte": "https://live.standards.site/perplexity/ (Brand Guidelines 'Perplexity (2026)', linkado em https://www.perplexity.ai/hub)",
+    "url": "https://firebasestorage.googleapis.com/v0/b/standards-site-beta.appspot.com/o/documents%2F6t12iheczyb%2F732776432bb%2FPerplexity-Primary-Symbol-TrueTurquoise.svg"
+  },
+  {
+    "arquivo": "n8n.svg",
+    "marca": "n8n",
+    "fonte": "https://n8n.io/press (press kit no Google Drive: https://drive.google.com/drive/folders/1lSxqKnGNEBdpYK3zaYlWmRVKn0Sa-Szg)",
+    "url": "https://drive.google.com/uc?export=download&id=1Af-OmqbxD1VvcIHyENa67PpIKwOHULXb (n8n-symbol-only.svg)"
+  },
+  {
+    "arquivo": "cursor.svg",
+    "marca": "Cursor",
+    "fonte": "https://cursor.com/brand",
+    "url": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/brand/cursor-brand-assets.zip#General Logos/Cube/SVG/CUBE_25D.svg"
+  },
+  {
+    "arquivo": "kling.svg",
+    "marca": "Kling AI (Kuaishou)",
+    "fonte": "https://kling.ai/app",
+    "url": "https://kling.ai/app (SVG inline do logo do cabecalho, class=\"main-logo\", icon-name=\"IconKlingai\")"
+  },
+  {
+    "arquivo": "higgsfield.svg",
+    "marca": "Higgsfield AI",
+    "fonte": "https://higgsfield.ai/ (e GitHub oficial https://github.com/higgsfield-ai)",
+    "url": "https://raw.githubusercontent.com/higgsfield-ai/skills/main/assets/icon.svg"
+  },
+  {
+    "arquivo": "runway.svg",
+    "marca": "Runway",
+    "fonte": "https://runway.com/brand-guidelines",
+    "url": "https://runway.com/brand-guidelines (SVG inline da secao 'Symbol usage', 1a ocorrencia, versao preta)"
+  },
+  {
+    "arquivo": "mistral.svg",
+    "marca": "Mistral AI",
+    "fonte": "https://mistral.ai/brand/",
+    "url": "https://mistral.ai/brand/ (SVG inline no HTML da página, viewBox 0 0 21 15)"
+  },
+  {
+    "arquivo": "codex.svg",
+    "marca": "OpenAI Codex",
+    "fonte": "https://openai.com/codex/",
+    "url": "https://unpkg.com/@lobehub/icons-static-svg@1.95.1/icons/codex-color.svg"
+  },
+  {
+    "arquivo": "copilot-microsoft.svg",
+    "marca": "Microsoft Copilot",
+    "fonte": "https://www.microsoft.com/en-us/copilot/solutions/individuals (redesenho explicado em https://microsoft.design/articles/more-than-a-mark/)",
+    "url": "https://www.microsoft.com/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg"
+  },
+  {
+    "arquivo": "qwen.svg",
+    "marca": "Qwen (Alibaba)",
+    "fonte": "https://chat.qwen.ai/",
+    "url": "https://assets.alicdn.com/g/qwenweb/qwen-chat-fe/0.3.20/static/images/qwen-logo.svg"
+  },
+  {
+    "arquivo": "notion.svg",
+    "marca": "Notion",
+    "fonte": "https://notion.notion.site/Media-Kit-205535b1d9c4440497a3d7a2ac096286",
+    "url": "NotionLogoFiles.zip#notion-logo-block-main.svg (anexo do Media Kit; link assinado temporario em file.notion.com)"
+  },
+  {
+    "arquivo": "make.svg",
+    "marca": "Make (ex-Integromat)",
+    "fonte": "https://www.make.com/en/press",
+    "url": "https://www.make.com/make-app-icon.zip#App Icon/Make-IconColor-transparent.svg"
+  }
+]

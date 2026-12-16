@@ -1,0 +1,16 @@
+{
+  "arquivo": "Labs-Eixo.mp4",
+  "quadros": 2010,
+  "duracao_s": 33.5,
+  "fps": 60,
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "audio": false,
+  "imagens_distintas": 2010,
+  "repeticoes": [],
+  "pares_em_avanco_no_tunel": 43,
+  "amostras_foco": 63,
+  "sha256": "9947dc12ac76a89e7ea5e3e5e9c000763524928b2036af1663275b741db6fb10"
+}

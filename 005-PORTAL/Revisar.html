@@ -1,0 +1,43 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Labs · Portal</title>
+<style>
+@font-face{font-family:Inter;src:url(projeto/arte/inter400.ttf)}@font-face{font-family:Inter;src:url(projeto/arte/inter740.ttf);font-weight:700}
+*{box-sizing:border-box}body{margin:0;background:#10141c;color:#f7f9ff;font:14px/1.4 Inter,system-ui}main{width:min(94%,1420px);margin:auto}header,footer,.controls,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,footer{justify-content:space-between}header{margin:21px 0 17px}h1{margin:0;font:700 25px Inter;letter-spacing:-1.1px}small{color:#b4c2d9;font-size:13px}a{color:#aecbff}video{display:block;width:100%;aspect-ratio:16/9;max-height:68vh;background:#090b11;border-radius:9px;cursor:pointer}button,select{background:#212736;border:1px solid #384153;color:white;padding:9px 13px;border-radius:8px;cursor:pointer;font:inherit}#play{background:#2e54df;border-color:#5974fd;min-width:114px}.controls{margin:18px 0 15px}.controls input{min-width:100px;flex:1;accent-color:#759cff}output{font:14px monospace;font-variant-numeric:tabular-nums}nav{gap:5px}nav button{font-size:13px}button.hit{background:#dee9ff;color:#0c1d41}footer{border-top:1px solid #353c4a;padding:16px 0 30px;margin-top:18px}#note{color:#ced9ef;margin:16px 0}button:hover{border-color:#98b3fc}@media(max-width:650px){.controls input{order:-1;min-width:100%}output{font-size:12px}button,select{padding:7px 10px}.controls{gap:6px}#play{min-width:90px}nav button{font-size:12px}}
+</style>
+<main><header><h1>Labs &nbsp; / &nbsp; Portal</h1><small>25 segundos &nbsp; • &nbsp; 1920 × 1080 &nbsp; • &nbsp; 60 fps &nbsp; • &nbsp; Sem som</small><div><a href="Foco.html">Comparar versões e foco</a> &nbsp; · &nbsp; <a href="Acervo.html">18 marcas e 50 capas</a> &nbsp; · &nbsp; <a href="Labs-Portal.mp4">Abrir o MP4</a></div></header>
+<video id="v" preload="auto" muted playsinline src="Labs-Portal.mp4"></video>
+<div class="controls"><button id="prev" aria-label="Quadro anterior">‹</button><button id="play">Reproduzir</button><button id="next" aria-label="Quadro seguinte">›</button>
+<input id="range" type="range" aria-label="Posição no filme" min="0" max="1499" step="1" value="0"><output id="time">F0000 / 0,00 s</output><select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5">0,5×</option><option value=".25">0,25×</option></select></div>
+<nav></nav><p id="note"></p><footer><small>Use as setas para avançar ou recuar um quadro. A barra de espaço pausa ou retoma a reprodução.</small><a href="LEIA-ME.md">Projeto, fontes e créditos</a></footer></main>
+<script>
+const $=id=>document.getElementById(id),v=$('v'),timeline=[
+ [0,'Queda','O mascote da Labs cai, amortece o impacto e pisca o olho.'],
+ [54,'Agentes','Seis agentes de vidro escuro com contornos azuis emergem do piso e começam a rodear o mascote.'],
+ [140,'Salto','O agente esférico sai da órbita e salta para dentro do telefone.'],
+ [173,'Pixels','Os fragmentos luminosos formam um rosto de pixels e carregam o app.'],
+ [225,'Investimentos','A primeira vela nasce na lateral esquerda. O saldo e o gráfico são ilustrativos.'],
+ [313,'Giro','A câmera entra pela lateral e acompanha a formação das velas em profundidade.'],
+ [455,'Alta','As faíscas seguem a ponta verde enquanto a lente se abre para 11 mm.'],
+ [540,'Avião','O gráfico sai das nuvens e alcança a asa.'],
+ [604,'Impacto','A ponta da asa se desprende. A explosão na turbina é um efeito de animação.'],
+ [710,'Janela','A cabine aparece pelo vidro do avião. O avatar reage ao impacto com o celular na mão.'],
+ [830,'Canal','O YouTube já está aberto em @canal-labs. A seta se aproxima do botão em relevo.'],
+ [914,'Clique','A inscrição é encenada. O botão afunda no toque e mostra Inscrito.'],
+ [945,'Portal','A cidade aparece na superfície inteira de Inscrito e a câmera atravessa o botão.'],
+ [991,'Cidade','A câmera de 18 mm percorre a avenida dos agentes e passa pelo símbolo 3D do Claude.'],
+ [1049,'Cores','O laranja sobe pelo Claude. À esquerda, a Higgsfield ganha o verde-lima da marca.'],
+ [1144,'Túnel','50 miniaturas do canal revestem dez seções curvas. Os anéis variam de azul royal a ciano e gelo. As telas têm varredura de CCTV.'],
+ [1381,'Labs','O túnel se dissolve no branco. As quatro letras sobem com atraso e retorno de mola.']]
+let f=0
+function ui(i){f=Math.max(0,Math.min(1499,i));$('range').value=f;$('time').value='F'+String(f).padStart(4,'0')+' / '+(f/60).toFixed(2).replace('.',',')+' s'
+ const k=timeline.filter(a=>a[0]<=f).length-1;document.querySelectorAll('nav button').forEach((btn,i)=>btn.classList.toggle('hit',i===k));$('note').textContent=timeline[k][2]}
+function jump(i){v.pause();ui(i);v.currentTime=(f+.12)/60}
+function toggle(){if(!v.paused)v.pause();else{if(f===1499)jump(0);v.play()}}
+for(let [t,n] of timeline){let b=document.createElement('button');b.textContent=n;b.onclick=()=>jump(t);document.querySelector('nav').appendChild(b)}
+$('prev').onclick=()=>jump(f-1);$('next').onclick=()=>jump(f+1);$('play').onclick=v.onclick=toggle
+$('range').oninput=e=>jump(+e.target.value);$('speed').onchange=e=>v.playbackRate=+e.target.value
+v.onpause=()=>{$('play').textContent='Reproduzir'};v.onended=()=>ui(1499)
+let rid;function tick(){if(!v.paused){ui(Math.floor(v.currentTime*60));rid=requestAnimationFrame(tick)}}
+v.onplay=()=>{cancelAnimationFrame(rid);$('play').textContent='Pausar';tick()}
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if([' ','ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();if(e.key===' ')toggle();else jump(f+(e.key==='ArrowRight'?1:-1))}};const inicial=Number(location.hash.slice(1))
+ui(0);if(inicial>=1&&inicial<=1499){if(v.readyState>0)jump(inicial);else v.addEventListener('loadedmetadata',()=>jump(inicial),{once:true})}
+</script></html>

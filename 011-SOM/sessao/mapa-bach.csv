@@ -1,0 +1,31 @@
+F_entrada,F_saida,compasso_BWV846,cena,timbre,dB,sustentar
+0,48,1,Aro e agente,fibra,-2,False
+48,103,2,Aro e agente,fibra,-2,False
+103,163,3,Aro e agente,fibra,-2,False
+163,222,4,Aro e agente,fibra,-2,False
+222,270,5,Expansão,vidro,-2,False
+270,316,6,Expansão,vidro,-2,False
+316,360,7,Expansão,vidro,-2,False
+360,425,8,Expansão,vidro,-2,False
+425,498,9,Expansão,vidro,-2,False
+509,621,10,Travessia da janela,fibra,-6,True
+621,743,11,Travessia da janela,fibra,-6,True
+742,834,1,Botão,vidro,-5,False
+849,908,2,Portal,fibra,0,False
+908,965,3,Portal,fibra,0,False
+965,1031,4,Avenida e túnel,vidro,1,False
+1031,1101,5,Avenida e túnel,vidro,1,False
+1101,1168,6,Avenida e túnel,vidro,1,False
+1168,1234,7,Avenida e túnel,vidro,1,False
+1234,1295,8,Avenida e túnel,vidro,1,False
+1295,1352,9,Avenida e túnel,vidro,1,False
+1352,1410,10,Avenida e túnel,vidro,1,False
+1410,1463,11,Avenida e túnel,vidro,1,False
+1463,1521,1,Reflexo,fibra,0,False
+1521,1584,2,Reflexo,fibra,0,False
+1590,1669,3,Mudança de escala,vidro,-2,False
+1669,1736,4,Mudança de escala,vidro,-2,False
+1736,1781,1,Estrela e pixels,fibra,0.3,False
+1781,1827,2,Estrela e pixels,fibra,0.3,False
+1827,1874,3,Estrela e pixels,fibra,0.3,False
+1874,1999,4,Assinatura,vidro,0.4,True

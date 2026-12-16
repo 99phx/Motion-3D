@@ -1,0 +1,20 @@
+{
+  "motor": "Chromium 159.0.8154.6",
+  "segundos": 33.5,
+  "quadros_no_player": 2010,
+  "descartados_na_reproducao": 1,
+  "registro": [
+    {
+      "segundo": 0.0144,
+      "count": 1
+    }
+  ],
+  "velocidade_lenta": 0.25,
+  "teste_de_repeticao": true,
+  "amostras_z": 63,
+  "pares_comparador": 63,
+  "largura_movel": 390,
+  "elementos_acervo": 68,
+  "atalhos_estudio": 20,
+  "erros": []
+}

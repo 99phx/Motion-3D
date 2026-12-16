@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Motion Labs • Estúdio de movimento</title><style>
+@font-face{font-family:Inter;font-weight:400;src:url(catalogo/plugins/motion-labs/skills/pulso/assets/atlas/arte/inter400.ttf)}
+@font-face{font-family:Inter;font-weight:650;src:url(catalogo/plugins/motion-labs/skills/pulso/assets/atlas/arte/inter640.ttf)}
+@font-face{font-family:Tight;font-weight:800;src:url(catalogo/plugins/motion-labs/skills/pulso/assets/atlas/arte/inter-tight800.ttf)}
+:root{color-scheme:dark;--bg:#090e16;--l:#283243;--text:#f1f5ff;--muted:#a0aec4;--blue:#498bff;--cyan:#65e4d5}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui;margin:0 auto;width:min(94vw,1360px)}
+header,footer,.tools,nav,.row,.legend,.brand,.stats,.choice,.buttons,.example{display:flex;align-items:center;gap:12px}
+header,footer,.row,.tools{justify-content:space-between}
+header{height:76px;border-bottom:1px solid var(--l)}
+.brand{font:800 29px Tight;letter-spacing:-1.1px}
+.brand i{display:inline-block;width:34px;height:34px;position:relative;background:linear-gradient(145deg,#6caaff,#114eff 64%);border-radius:12px 15px 16px 5px;transform:rotate(-8deg)}
+.brand i:before,.brand i:after{content:'';position:absolute;background:white;width:5px;height:13px;top:10px;left:9px;border-radius:10px}
+.brand i:after{left:20px}.brand span{font:650 11px Inter;padding:6px 10px;letter-spacing:.04em;border:1px solid var(--l);border-radius:20px;color:#afc8ee}
+a,button{color:inherit;background:none;font:650 14px Inter;text-decoration:none;border:0;cursor:pointer}
+a:hover{color:var(--cyan)}
+button{border:1px solid var(--l);padding:11px 15px;border-radius:9px;background:#141c2a}
+button:hover{border-color:#55779b}button[aria-pressed=true],#play{background:#2154f2;color:white;border-color:#346dff}
+nav{gap:26px}nav a:first-child{color:#c1cce0}nav a:last-child{display:inline-block;background:var(--text);color:#0a1733;padding:10px 18px;border-radius:9px}
+main{display:grid;grid-template-columns:1.17fr 1fr;gap:clamp(20px,4.9vw,77px);margin:32px 0}
+.viewer{align-self:start;min-width:0}
+.screens{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0;min-width:0}
+figcaption{font-size:13px;font-weight:650;color:#c4d0e3;margin-bottom:10px}
+figcaption:before,.legend span:before{display:inline-block;content:'';width:8px;height:8px;background:var(--blue);border-radius:50%;margin-right:8px}
+figure+figure figcaption:before,.legend span+span:before{background:var(--cyan)}
+video{display:block;aspect-ratio:9/16;object-fit:cover;width:100%;border-radius:16px;background:#151c2a;cursor:pointer}
+canvas{width:100%;height:73px;display:block}
+#graph{position:relative;margin:17px 0 7px;background:#101927;border:1px solid #253043;border-radius:10px;overflow:hidden}
+input{position:absolute;top:0;left:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+#bar{position:absolute;top:0;bottom:0;width:2px;background:white;pointer-events:none}
+#graph:focus-within{outline:1px solid white}
+small,.legend,.meta{font-size:12px;color:var(--muted)}
+.legend{justify-content:space-between;margin-bottom:17px}
+.buttons{gap:5px}
+output,.mono{font-size:13px;font-variant-numeric:tabular-nums;color:#c3d4ea}
+#play{min-width:110px}
+article{padding-top:2px;min-width:0}
+.eyebrow{color:#92baff;font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,h3{font-family:Tight;line-height:1.02;letter-spacing:-.035em;margin:12px 0}
+h1{font-size:clamp(32px,3.55vw,56px);max-width:15ch}
+p{margin:10px 0;color:#b5c2d5}
+.choice{gap:5px;margin:22px 0 15px;flex-wrap:wrap}
+.choice button{padding:10px 15px;flex:1}
+#info{padding:15px 18px;border-radius:14px;background:#101824;border:1px solid #202e42}
+#info h2{font-size:24px;margin:5px 0 10px}
+#info p{font-size:14px;margin:6px 0;min-height:64px}
+.stats{border-top:1px solid var(--l);padding-top:14px;margin-top:15px;gap:28px}
+.stats div{flex:1}.stats b{font:800 26px Tight;color:var(--cyan);display:block}
+h3{font-size:18px;margin:22px 0 12px}
+#points{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+#points button{display:flex;gap:9px;align-items:center;text-align:left;font-size:13px;padding:10px 12px;line-height:1.35}
+#points span{font-size:12px;color:#a8bcdc;font-variant-numeric:tabular-nums}
+#points button[aria-current=true]{border-color:#477efe;background:#122a54}
+.explanation{margin:17px 0;color:var(--muted);font-size:13px}
+aside{padding:29px 0;border-top:1px solid var(--l)}aside h2{font-size:33px;margin:0 0 13px}
+.examples{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.example{border-radius:14px;border:1px solid var(--l);padding:17px;flex-wrap:wrap;justify-content:space-between;background:#101722}
+.example p{width:100%;font-size:14px;color:#d4dfef;margin:0}
+.example strong{font-weight:650}.example button{font-size:12px;padding:7px 11px}
+footer{padding:20px 0 32px;border-top:1px solid var(--l);color:var(--muted);flex-wrap:wrap}
+@media(min-width:1160px){.screens{max-width:calc(73vh + 48px);margin:auto}.viewer{max-width:calc(73vh + 48px);justify-self:stretch}}
+@media(max-width:920px){main{gap:22px}.choice button{padding:9px 10px}#points button{padding:8px}.tools button{padding:9px}.stats{gap:12px}#play{min-width:89px}}
+@media(max-width:780px){body{width:92vw}header{height:64px}.brand{font-size:24px}.brand span,nav a:first-child{display:none}nav{gap:5px}nav a:last-child{font-size:13px;padding:9px 12px}main{display:flex;flex-direction:column;margin:15px 0;gap:14px}.viewer{width:100%}.screens{max-width:490px;margin:auto;gap:7px}figcaption{font-size:12px}video{border-radius:11px}.tools button{font-size:12px}.buttons{gap:3px}output{font-size:12px}.legend{font-size:11px;gap:5px;margin-bottom:8px}canvas{height:54px}h1{font-size:32px;max-width:none}.examples{grid-template-columns:1fr}.stats b{font-size:24px}#points button{font-size:12px}.choice{margin:13px 0}.tools{gap:5px}#bar{height:100%}}
+</style></head>
+<body><header><div class="brand"><i></i>Motion Labs <span>1.0.1</span></div><nav><a href="#usar">Como chamar</a><a href="Atlas.mp4">Ver piloto ↗</a></nav></header>
+<main><div class="viewer">
+<div class="screens"><figure><figcaption>008 · Pulso</figcaption><video id="a" muted playsinline preload="auto"></video></figure><figure><figcaption id="cap">Atlas · Viagem</figcaption><video id="b" muted playsinline preload="auto"></video></figure></div>
+<div id="graph"><canvas width="1200" height="144" id="curve"></canvas><div id="bar"></div><input id="range" aria-label="Quadro em ambos os filmes" type="range" min="0" max="479" step="1" value="0"></div>
+<div class="legend"><span>Pulso</span><span id="comp">Atlas</span><small>Movimento aparente</small></div>
+<div class="tools"><div class="buttons"><button id="play">Reproduzir</button><button id="prev">−1</button><button id="next">+1</button><button id="rate">1×</button></div><output id="tc"></output></div>
+</div><article>
+<div class="eyebrow">Biblioteca de gestos · 60 fps</div>
+<h1>O que muda e o que fica?</h1>
+<p>A referência fica à esquerda. Troque a versão à direita e arraste a linha do tempo para ver o mesmo instante nas duas.</p>
+<div class="choice" role="group" aria-label="Escolher comparação"><button data-key="atlas">Atlas</button><button data-key="009">009</button><button data-key="010">010</button><button data-key="011">011</button></div>
+<div id="info"><div class="row"><small id="kind"></small><a id="report" href="provas/atlas.jpg">Ver quadros ↗</a></div><h2 id="heading"></h2><p id="desc"></p><div class="stats"><div><b id="val"></b><small id="measure"></small></div><div><b id="n"></b><small>gestos da abertura reconhecidos</small></div></div></div>
+<h3>Rever uma passagem</h3><div id="points"></div>
+<div class="explanation" id="limit"></div></article></main>
+<aside id="usar"><h2>Como chamar</h2><p>Selecione <strong>@Motion Labs</strong> numa nova conversa. No Codex, a skill instalada aparece como <strong>$motion-labs:pulso</strong>.</p>
+<div class="examples">
+<div class="example"><strong>Outra plataforma</strong><button>Copiar</button><p>Use $motion-labs:pulso para lançar um editor de vídeo. O recorte sai da régua e vira o vídeo pronto. Crie um piloto 3D com esse gesto, sem repetir o mapa ou o avião.</p></div>
+<div class="example"><strong>Revisão localizada</strong><button>Copiar</button><p>Use $motion-labs:pulso. Parta da 008 e refine só o vapor entre F423 e F452. Preserve o resto e compare o arquivo final com a base.</p></div>
+<div class="example"><strong>Nova referência</strong><button>Copiar</button><p>Use $motion-labs:pulso. Estude a passagem do vídeo que enviei, separe medições de hipóteses e teste a mecânica em um produto diferente.</p></div>
+</div></aside>
+<footer><small>Vídeos de estudo sem áudio. Atlas é uma demonstração fictícia.</small><a href="catalogo/plugins/motion-labs/skills/pulso/references/movimentos.md">Repertório</a><a href="Manual.md">Guia de uso</a></footer>
+<script src="provas/dados.js"></script><script>
+const $=i=>document.getElementById(i),a=$('a'),b=$('b'),files='catalogo/plugins/motion-labs/skills/pulso/assets/comparar/'
+const common=[[0,'Origem'],[29,'Compressão'],[43,'Rebote'],[84,'Quem salta?'],[143,'Aproximação'],[163,'Contato']]
+const notes={
+ atlas:['Atlas · Viagem','Prova em outro nicho','O agente vira o ponto de partida','O aro, o quique e a transferência para o vidro conduzem ao mapa. A linha cresce no relevo até o bot reaparecer no marcador.',[[251,'Mapa'],[312,'Curva'],[403,'Destino'],[449,'Fecho']],'O desvio mede a distância projetada entre a linha e sua ponta em 162 instantes. As curvas mostram a intensidade do movimento nas duas versões, não a qualidade estética.'],
+ '009':['009 · Salto','Variação substituída','A batida ficou 79 quadros mais cedo','O grupo começa reunido. O bot preto entra pela esquerda e assume a função do ciano. Compare o que acontece na referência em F84 e F163.'],
+ '010':['010 · Eixo','Variação descartada','O rosto ocupa o eixo da câmera','A aproximação frontal tira o agente ciano da ação. Nas nuvens, a composição do gráfico muda. O arquivo passou nos testes de duração e reprodução.'],
+ '011':['011 · Névoa','Acabamento localizado','A textura muda durante meio segundo','A passagem clara ganha movimento entre F423 e F452. A queda, a órbita, o toque, a subida e a chegada à asa conservam a coreografia escolhida.']}
+let initial=true,key='atlas',limit=479,f=0,speed=1,playing=false,token=0
+a.src=files+'008.mp4'
+const buttons=[...document.querySelectorAll('button[data-key]')]
+function graph(){
+ const c=$('curve').getContext('2d');c.clearRect(0,0,1200,144);const seq=[dados['008'].vel,dados[key].vel]
+ const top=Math.max(...seq.flatMap(d=>d.slice(0,limit+1)))
+ for(let j=1;j<4;j++){c.fillStyle='#26344a';c.fillRect(0,j*36,1200,1)}
+ for(const [j,arr]of seq.entries()){
+ c.strokeStyle=['#478bff','#65e4d5'][j];c.lineWidth=j?3:5;c.beginPath()
+ for(let i=0;i<=limit;i++)c.lineTo(1200*i/limit,136-123*arr[i]/top)
+ c.stroke()}
+}
+function show(i){
+ f=Math.min(limit,Math.max(0,i));$('range').value=f;$('bar').style.left=100*f/limit+'%';$('tc').value='F'+String(f).padStart(3,'0')+'  /  '+(f/60).toFixed(2).replace('.',',')+' s'
+ const pts=[...$('points').children];let active=pts.findLastIndex(t=>+t.dataset.f<=f)
+ pts.forEach((e,j)=>e.setAttribute('aria-current',j===active))
+}
+function stop(){playing=false;token++;a.pause();b.pause();$('play').textContent='Reproduzir'}
+function seek(i){initial=false;stop();show(i);for(let v of [a,b])v.currentTime=(f+.035)/60}
+async function start(){
+ if(playing){stop();return}
+ if(f>=limit-1||initial)seek(0)
+ playing=true;$('play').textContent='Pausar';const k=++token
+ for(let j=0;j<180&&[a,b].some(v=>v.seeking||v.readyState<3);j++){await new Promise(r=>requestAnimationFrame(r));if(k!==token)return}
+ for(let v of [a,b]){v.playbackRate=speed;v.play().catch(()=>{if(token===k)stop()})}
+ function tick(){
+  if(k!==token||!playing)return
+  show(Math.floor(b.currentTime*60))
+  let d=b.currentTime-a.currentTime
+  if(!a.seeking&&!b.seeking&&Math.abs(d)>.045)a.currentTime=b.currentTime
+  if(b.ended||f>=limit){seek(limit);return}
+  requestAnimationFrame(tick)
+ }
+ requestAnimationFrame(tick)
+}
+function choose(k){
+ stop();key=k;const [name,kind,heading,desc,custom,msg]=notes[key]
+ buttons.forEach(n=>n.setAttribute('aria-pressed',n.dataset.key===key))
+ $('cap').textContent=name;$('kind').textContent=kind;$('heading').textContent=heading;$('desc').textContent=desc;$('comp').textContent=name
+ $('report').href='provas/'+key+'.jpg'
+ $('limit').textContent=msg||'Teste de escopo nos filmes completos. Foram permitidos apenas os quadros de F423 a F452. Os trechos exibidos aqui são prévias reduzidas. O teste técnico não decide a preferência do autor.'
+ const atlas=k==='atlas'
+ $('val').textContent=atlas?'11,0 px':dados[k].fora
+ $('measure').textContent=atlas?'maior desvio da ponta da rota':'quadros alterados fora da janela'
+ $('n').textContent=(8-dados[k].faltas.length)+' / 8'
+ limit=atlas?479:563;$('range').max=limit
+ b.src=atlas?'provas/atlas-leve.mp4':files+key+'.mp4'
+ $('points').replaceChildren()
+ for(const [i,t]of [...common,...(custom||[[360,'Alta'],[420,'Subida'],[435,'Nuvem'],[500,'Asa']])]){
+  const el=document.createElement('button');el.dataset.f=i;el.innerHTML='<span>F'+String(i).padStart(3,'0')+'</span>'+t
+  el.onclick=()=>seek(i);$('points').appendChild(el)
+ }
+ graph();seek(f)
+}
+$('play').onclick=start;a.onclick=b.onclick=start
+$('range').oninput=e=>seek(+e.target.value)
+$('prev').onclick=()=>seek(f-1);$('next').onclick=()=>seek(f+1)
+$('rate').onclick=()=>{speed=speed===1?.5:speed===.5?.25:1;a.playbackRate=b.playbackRate=speed;$('rate').textContent=String(speed).replace('.',',')+'×'}
+buttons.forEach(n=>n.onclick=()=>choose(n.dataset.key))
+document.onkeydown=e=>{if(e.target.tagName==='INPUT')return;if(e.key===' '){e.preventDefault();start()}if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(f+(e.key==='ArrowLeft'?-1:1))}}
+document.querySelectorAll('.example button').forEach(b=>b.onclick=async()=>{const t=b.nextElementSibling;try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copiado'}catch{let r=document.createRange();r.selectNodeContents(t);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selecionado'}})
+f=410;choose('atlas');initial=true
+</script></body></html>

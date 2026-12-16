@@ -1,0 +1,22 @@
+{
+  "comparacoes_validas": 224,
+  "limiar_px": 0.5,
+  "trechos_lentos_quadro_contagem": [
+    9,
+    48,
+    0
+  ],
+  "ordem_contagem": [
+    "p80_ref",
+    "p80_v02",
+    "p80_v03"
+  ],
+  "mediana_erro_absoluto_orla02_e_orla03_px": [
+    6.297499999999999,
+    2.505
+  ],
+  "correlacao_y_foco_por_plano": [
+    -0.997782652693833,
+    -0.9920590636759689
+  ]
+}

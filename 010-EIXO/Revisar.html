@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>Labs / 010 • Revisão</title>
+<style>
+@font-face{font-family:Inter;src:url(projeto/arte/inter400.ttf)}@font-face{font-family:Inter;font-weight:650;src:url(projeto/arte/inter640.ttf)}
+@font-face{font-family:Display;font-weight:800;src:url(projeto/arte/inter-tight800.ttf)}
+:root{--soft:#9caac0;--hair:#283142;--blue:#2758ff;--card:#131a27;--video:min(44.4vh,43vw,640px)}
+*{box-sizing:border-box}body{margin:0;color:#f1f5ff;font:15px/1.42 Inter,system-ui;background:#090d15}button,select{font:inherit;letter-spacing:-.025em;color:inherit;cursor:pointer;background:var(--card);border:1px solid var(--hair);padding:.58em .92em;border-radius:10px}a{color:inherit;text-decoration:none}a:hover{color:#94b8ff}button:hover,select:hover{background:#202d49}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #83cfff;outline-offset:3px}[hidden]{display:none!important}
+header,main,footer{margin:auto;width:min(93vw,1240px)}
+header,.identity,.links,.bar,.transport,.row,.side,nav button,.marks,.segments,footer{display:flex;align-items:center;gap:10px}
+header,footer,.row{justify-content:space-between}
+header{padding:18px 0 16px;border-bottom:1px solid var(--hair)}.identity{gap:20px}header b{font:800 34px/.95 Display;letter-spacing:-.06em}.edition{padding-left:18px;border-left:1px solid var(--hair);font-weight:650;letter-spacing:-.03em}.links{font-size:14px;gap:23px}.links a:last-child{background:#f1f5ff;color:#071027;font-weight:650;border-radius:9px;padding:9px 14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,.89fr);gap:clamp(22px,4vw,68px);padding-block:24px}
+.stage{display:grid;place-items:center;overflow:hidden;border-radius:18px;background:radial-gradient(ellipse at 50% 35%,#172955,#101624 55%,#0d121d);position:relative}
+#screen{position:relative;width:var(--video);max-width:100%;aspect-ratio:9/16;overflow:hidden;box-shadow:0 8px 55px #03071180;background:#05070f}
+video,#screen img,#divider,#split{position:absolute;inset:0;display:block;width:100%;height:100%}video{cursor:pointer;object-fit:contain}
+#divider{background:white;width:2px;pointer-events:none;filter:drop-shadow(0 0 3px #03102e)}#divider:after{content:'‹   ›';color:#091a3c;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;font-weight:650;border-radius:100%;width:34px;height:34px;background:#fff}
+#split{opacity:0;margin:0;cursor:ew-resize;touch-action:none}
+.side{align-items:stretch;flex-direction:column;gap:16px;min-width:0;justify-content:flex-start}
+.segments{align-self:stretch;border-bottom:1px solid var(--hair);gap:20px}
+.segments button{border:none;background:none;border-radius:0;padding:9px 3px 14px;color:var(--soft);font-weight:650;font-size:15px;border-bottom:3px solid transparent}
+.segments [aria-pressed=true]{border-color:#5984ff;color:white}
+h1{font:800 clamp(27px,2.6vw,42px)/1.1 Display;letter-spacing:-.04em;margin:9px 0}
+small{font-size:13px;color:var(--soft)}#label{font-size:12px;color:#89afff;letter-spacing:.11em;text-transform:uppercase;font-weight:650}
+#note{color:#b5c0d3;margin:0;max-width:50ch;min-height:3em;font-size:14px}
+#time{font-variant-numeric:tabular-nums;font-size:14px;font-weight:650}#range{width:100%;margin:11px 0;accent-color:#4678ff;cursor:pointer}
+.transport{gap:7px;flex-wrap:wrap}.transport button,.transport select{min-height:42px;font-size:14px}.transport .step{font-size:22px;line-height:1;padding:0;width:36px}
+#play,.marks button[aria-pressed=true]{background:var(--blue);border-color:#4766ff;color:#fff}
+#play{min-width:113px;font-weight:650}#loop{margin-left:auto}#loop[aria-pressed=true]{background:#183981;border-color:#5895ff}
+nav{overflow-y:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-height:clamp(212px,calc(79vh - 338px),675px);scrollbar-color:#35415a transparent;padding:1px 5px 1px 1px;overscroll-behavior:contain}
+nav button{font:650 14px/1.25 Inter;letter-spacing:-.02em;padding:6px;text-align:left;min-width:0;background:#101722;border:1px solid #202a3c}nav img{width:37px;height:57px;object-fit:cover;border-radius:5px;background:#091226}
+nav small{display:block;margin-bottom:3px;font-size:12px;font-weight:400;font-variant-numeric:tabular-nums}
+nav button[aria-current=true]{border-color:#4875fa;background:#132952}nav button[aria-current=true] small{color:#acd6ff}
+.marks{gap:6px;flex-wrap:wrap}.marks button{font-size:13px;font-variant-numeric:tabular-nums}
+#compare img{width:100%;border-radius:9px;margin:6px 0 0;display:block;aspect-ratio:16/9}
+#guide{font-size:13px;color:#bdcbe9;margin-top:8px}
+body[data-mode=compare] nav{max-height:clamp(180px,calc(79vh - 395px),645px)}
+footer{border-top:1px solid var(--hair);font-size:13px;color:var(--soft);padding:13px 0 25px;flex-wrap:wrap}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1fr) minmax(355px,1fr);gap:18px}.transport button,.transport select{padding:8px;font-size:13px}#play{min-width:91px}nav{grid-template-columns:1fr}nav img{width:30px;height:44px}}
+@media(max-width:750px){:root{--video:min(100%,31svh)}header{padding:12px 0;gap:8px}.identity,.links{gap:11px}.identity b{font-size:26px}.links a{font-size:12px}.edition{font-size:13px;padding-left:10px}.links a:last-child{padding:7px 11px}.links a:first-child,.links a[href="Labs-Final.mp4"]{display:none}main{display:flex;flex-direction:column;gap:12px;padding:12px 0}.side{gap:10px}.segments{justify-content:space-between;gap:2px}.segments button{padding:5px 1px 9px;font-size:14px}h1{font-size:26px;margin:3px 0}#label{font-size:10px}#note{font-size:13px;min-height:0}nav{grid-template-columns:repeat(2,minmax(0,1fr));max-height:280px}nav button{font-size:12px;gap:6px}#range{margin:7px 0 10px}#loop{margin-left:0}.transport{gap:5px}#play{min-width:86px}.transport .step{width:31px}#time{font-size:12px}.row small{font-size:12px}}
+@media(max-width:440px){.edition{display:none}.links{flex-wrap:wrap;justify-content:flex-end}}
+</style></head>
+<body data-mode="movie">
+<header><div class="identity"><b>Labs</b><span class="edition">010 &nbsp; / &nbsp; Vertical</span></div><div class="links"><a href="Acervo.html">Acervo</a><a href="Labs-Abertura.mp4">Abertura</a><a class="dupla" href="Labs-Comparar.mp4">Lado a lado</a><a href="Labs-Final.mp4">Final</a><a href="Labs-Eixo.mp4">MP4 ↗</a></div></header>
+<main>
+<section class="stage" aria-label="Prévia vertical"><div id="screen">
+<video id="v" src="Labs-Eixo.mp4" preload="auto" muted playsinline aria-label="Reproduzir ou pausar"></video>
+<img hidden id="photo" alt="Imagem final da 010"><img hidden id="map" alt="Profundidade da geometria 3D"><span hidden id="divider"></span><input hidden id="split" aria-label="Divisão da profundidade" type="range" min="0" max="100" value="50">
+</div></section>
+<section class="side">
+<div class="segments"><button id="movie" aria-pressed="true">Filme</button><button id="depth" aria-pressed="false">Profundidade</button><button id="compareBtn" aria-pressed="false">Comparar com a 009</button></div>
+<div><div id="label"></div><h1></h1><p id="note"></p></div>
+<div id="controls">
+<div class="row"><output id="time"></output><small>33,50 s &nbsp; / &nbsp; 60 fps</small></div>
+<input id="range" type="range" min="0" max="2009" step="1" value="0" aria-label="Quadro no filme">
+<div class="transport"><button id="play">Reproduzir</button><button id="prev" class="step" aria-label="Quadro anterior">‹</button><button id="next" class="step" aria-label="Quadro seguinte">›</button>
+<select id="speed" aria-label="Velocidade"><option value="1">1×</option><option value=".5">0,5×</option><option value=".25">0,25×</option></select>
+<button id="loop" aria-pressed="false">Repetir cena</button></div>
+</div>
+<div id="inspect" hidden>
+<div class="marks" aria-label="Amostras da cena"></div>
+<div id="guide"></div>
+
+</div>
+<div class="row"><small>22 cenas</small><a href="Acervo.html"><small>18 marcas e 50 capas ↗</small></a></div>
+<nav aria-label="Cenas"></nav>
+</section>
+</main>
+<footer><span>1080 × 1920 &nbsp; · &nbsp; Sem áudio &nbsp; · &nbsp; Espaço pausa ou retoma. As setas percorrem os quadros.</span><a href="LEIA-ME.md">Projeto, fontes e créditos ↗</a></footer>
+<script src="controle/planos.js"></script>
+<script src="controle/revisao.js"></script>
+</body></html>

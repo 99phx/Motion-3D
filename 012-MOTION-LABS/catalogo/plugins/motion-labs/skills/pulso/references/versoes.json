@@ -1,0 +1,26 @@
+{
+  "008": {
+    "arquivo": "008-PULSO/Labs-Pulso.mp4",
+    "sha256": "21af9c395edaf6327fa8bc66272cddab9bfb3e2693da74c8c594b545ee6f1bb5",
+    "decisao": "escolha de Paulo para a coreografia",
+    "amostra": "3253380421909febfab15907feafbe0478db0834690e73b47c9f09ad8c13e13a"
+  },
+  "009": {
+    "arquivo": "009-SALTO/Labs-Salto.mp4",
+    "sha256": "db629c533751f04ac2d94deddd10ec8093e550328e164d4674b2103a597ddeb1",
+    "decisao": "experiência substituída",
+    "amostra": "6a830cf6ffb0c96f5590ee79afcf14461f9bb939723c40ea0350970ffcf68c98"
+  },
+  "010": {
+    "arquivo": "010-EIXO/Labs-Eixo.mp4",
+    "sha256": "9947dc12ac76a89e7ea5e3e5e9c000763524928b2036af1663275b741db6fb10",
+    "decisao": "rejeitada para a abertura e o gráfico",
+    "amostra": "ec9515ef3e4a0b9adc556338e52479adfc32e2499fae5a0274516b6c1018cc7d"
+  },
+  "011": {
+    "arquivo": "011-SOM/Labs-Pulso-011.mp4",
+    "sha256": "521497bdbe2a451a9907ba89e6c3d04ac014cc81890a9b12b755c5cbc1d1d84e",
+    "decisao": "variante de névoa da 008, sem promoção automática",
+    "amostra": "e2e7bca1501bf70ebbc92d7f86df13a6d675ee3d5644d8ea10bcf1df2060683b"
+  }
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "nome": "Salto",
+    "atual": 0,
+    "base": 0
+  },
+  {
+    "nome": "Salto",
+    "atual": 11,
+    "base": 11
+  },
+  {
+    "nome": "Salto",
+    "atual": 26,
+    "base": 26
+  },
+  {
+    "nome": "Aproximação",
+    "atual": 46,
+    "base": 46
+  },
+  {
+    "nome": "Aproximação",
+    "atual": 66,
+    "base": 66
+  },
+  {
+    "nome": "Colisão no vidro",
+    "atual": 79,
+    "base": 79
+  },
+  {
+    "nome": "Colisão no vidro",
+    "atual": 84,
+    "base": 84
+  },
+  {
+    "nome": "Colisão no vidro",
+    "atual": 87,
+    "base": 87
+  },
+  {
+    "nome": "Colisão no vidro",
+    "atual": 96,
+    "base": 96
+  },
+  {
+    "nome": "Colisão no vidro",
+    "atual": 110,
+    "base": 110
+  },
+  {
+    "nome": "Ativação",
+    "atual": 132,
+    "base": 132
+  },
+  {
+    "nome": "Ativação",
+    "atual": 166,
+    "base": 166
+  },
+  {
+    "nome": "Giro do gráfico",
+    "atual": 204,
+    "base": 204
+  },
+  {
+    "nome": "Giro do gráfico",
+    "atual": 251,
+    "base": 251
+  },
+  {
+    "nome": "Giro do gráfico",
+    "atual": 324,
+    "base": 324
+  },
+  {
+    "nome": "Disparo e nuvens",
+    "atual": 360,
+    "base": 360
+  },
+  {
+    "nome": "Disparo e nuvens",
+    "atual": 383,
+    "base": 383
+  },
+  {
+    "nome": "Disparo e nuvens",
+    "atual": 412,
+    "base": 412
+  },
+  {
+    "nome": "Disparo e nuvens",
+    "atual": 434,
+    "base": 434
+  },
+  {
+    "nome": "Avião",
+    "atual": 471,
+    "base": 471
+  },
+  {
+    "nome": "Impacto",
+    "atual": 500,
+    "base": 500
+  },
+  {
+    "nome": "Impacto",
+    "atual": 518,
+    "base": 518
+  },
+  {
+    "nome": "Janela",
+    "atual": 627,
+    "base": 627
+  },
+  {
+    "nome": "Passageiro",
+    "atual": 651,
+    "base": 651
+  },
+  {
+    "nome": "Passageiro",
+    "atual": 690,
+    "base": 690
+  },
+  {
+    "nome": "Passageiro",
+    "atual": 708,
+    "base": 708
+  },
+  {
+    "nome": "Inscrever-se",
+    "atual": 751,
+    "base": 751
+  },
+  {
+    "nome": "Inscrever-se",
+    "atual": 780,
+    "base": 780
+  },
+  {
+    "nome": "Inscrever-se",
+    "atual": 810,
+    "base": 810
+  },
+  {
+    "nome": "Clique",
+    "atual": 839,
+    "base": 839
+  },
+  {
+    "nome": "Clique",
+    "atual": 848,
+    "base": 848
+  },
+  {
+    "nome": "Clique",
+    "atual": 863,
+    "base": 863
+  },
+  {
+    "nome": "Portal",
+    "atual": 895,
+    "base": 895
+  },
+  {
+    "nome": "Portal",
+    "atual": 920,
+    "base": 920
+  },
+  {
+    "nome": "Portal",
+    "atual": 936,
+    "base": 936
+  },
+  {
+    "nome": "Avenida",
+    "atual": 968,
+    "base": 968
+  },
+  {
+    "nome": "Avenida",
+    "atual": 1001,
+    "base": 1001
+  },
+  {
+    "nome": "Avenida",
+    "atual": 1049,
+    "base": 1049
+  },
+  {
+    "nome": "Marcas em relevo",
+    "atual": 1119,
+    "base": 1119
+  },
+  {
+    "nome": "Marcas em relevo",
+    "atual": 1135,
+    "base": 1135
+  },
+  {
+    "nome": "Marcas em relevo",
+    "atual": 1151,
+    "base": 1151
+  },
+  {
+    "nome": "Marcas em relevo",
+    "atual": 1202,
+    "base": 1202
+  },
+  {
+    "nome": "Entrada nos anéis",
+    "atual": 1276,
+    "base": 1276
+  },
+  {
+    "nome": "Entrada nos anéis",
+    "atual": 1294,
+    "base": 1294
+  },
+  {
+    "nome": "Entrada nos anéis",
+    "atual": 1307,
+    "base": 1307
+  },
+  {
+    "nome": "Túnel",
+    "atual": 1363,
+    "base": 1363
+  },
+  {
+    "nome": "Túnel",
+    "atual": 1409,
+    "base": 1409
+  },
+  {
+    "nome": "Túnel",
+    "atual": 1490,
+    "base": 1490
+  },
+  {
+    "nome": "Túnel",
+    "atual": 1544,
+    "base": 1544
+  },
+  {
+    "nome": "Mudança de escala",
+    "atual": 1575,
+    "base": 1575
+  },
+  {
+    "nome": "Mudança de escala",
+    "atual": 1604,
+    "base": 1604
+  },
+  {
+    "nome": "Mudança de escala",
+    "atual": 1627,
+    "base": 1627
+  },
+  {
+    "nome": "Órbita",
+    "atual": 1666,
+    "base": 1666
+  },
+  {
+    "nome": "Órbita",
+    "atual": 1698,
+    "base": 1698
+  },
+  {
+    "nome": "Órbita",
+    "atual": 1735,
+    "base": 1735
+  },
+  {
+    "nome": "Estrela",
+    "atual": 1761,
+    "base": 1761
+  },
+  {
+    "nome": "Estrela",
+    "atual": 1786,
+    "base": 1786
+  },
+  {
+    "nome": "Estrela",
+    "atual": 1802,
+    "base": 1802
+  },
+  {
+    "nome": "Pixel Glow",
+    "atual": 1826,
+    "base": 1826
+  },
+  {
+    "nome": "Pixel Glow",
+    "atual": 1849,
+    "base": 1849
+  },
+  {
+    "nome": "Pixel Glow",
+    "atual": 1864,
+    "base": 1864
+  },
+  {
+    "nome": "Labs",
+    "atual": 1920,
+    "base": 1920
+  },
+  {
+    "nome": "Labs",
+    "atual": 1995,
+    "base": 1995
+  }
+]

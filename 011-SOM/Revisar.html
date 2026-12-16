@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Labs · Pulso 011</title>
+<style>
+@font-face{font-family:Inter;src:url(projeto/arte/inter400.ttf)}@font-face{font-family:Inter;src:url(projeto/arte/inter640.ttf);font-weight:650}@font-face{font-family:Display;src:url(projeto/arte/inter-tight800.ttf);font-weight:800}
+*{box-sizing:border-box}body{margin:0;background:#090e17;color:#f4f8ff;font:15px/1.5 Inter,system-ui;color-scheme:dark}header,main,footer{width:min(92%,1180px);margin:auto}header,footer,.row,.menu,.legend,header div,.actions{display:flex;align-items:center;gap:12px}header,footer,.row{justify-content:space-between}header{border-bottom:1px solid #233043;padding:14px 0}b{font:800 35px/1 Display;letter-spacing:-1px}em{font-style:normal;font-size:13px;color:#b7c6db;margin:3px 0 0 6px}a,button{font:650 14px Inter,system-ui;text-decoration:none;color:inherit}a:hover{color:#83baff}header a:last-child{background:#e6efff;color:#0a162a;border-radius:8px;padding:10px 16px}main{display:grid;grid-template-columns: minmax(0,.96fr) minmax(410px,1fr);gap:5%;padding:23px 0}section{min-width:0}.film{background:radial-gradient(ellipse,#1b283e,#0d1421);display:grid;place-items:center;border-radius:19px;overflow:hidden}video{width:min(100%,44vh);aspect-ratio:9/16;cursor:pointer;box-shadow:0 0 48px #02050d}button{background:#151f30;border:1px solid #29374a;color:#ccd8ee;cursor:pointer;padding:10px 14px;border-radius:9px}button:hover{background:#24334d}button[aria-pressed=true],#play{color:white;background:#2255f3;border-color:#4078ff}#play{min-width:114px}.menu{gap:5px}.menu button{flex:1;padding-inline:3px}h1{font:800 clamp(30px,2.6vw,42px)/1.03 Display;letter-spacing:-.035em;margin:9px 0}small,.legend,footer{color:#a3b4cb;font-size:13px}.detail{min-height:152px;padding:23px 0 4px}p{margin:7px 0 15px;color:#c1cbdd;font-size:14px;max-width:57ch}#stamp{font-variant-numeric:tabular-nums;color:#83b8ff;font-weight:650}.legend{gap:24px;font-size:12px}.legend span:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#75adff;margin-right:6px}.legend span+span:before{background:#44e5ce}#timeline{position:relative;margin:9px 0 16px;border-radius:10px;background:#101929;overflow:hidden}canvas{width:100%;height:104px;display:block}input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize}#timeline:focus-within{outline:2px solid #88adff}#marker{position:absolute;top:0;bottom:0;left:0;width:2px;background:#fff;box-shadow:0 0 13px #71caff;pointer-events:none}#time{font-size:13px;font-weight:650;font-variant-numeric:tabular-nums}.actions{gap:6px}.navhead{margin:26px 0 11px}nav{display:grid;grid-template-columns:1fr 1fr;gap:7px;overflow:auto;max-height:clamp(170px,32vh,364px);scrollbar-width:thin}nav button{display:flex;align-items:center;gap:12px;text-align:left;font-size:13px;font-weight:650;background:#111a2a;border-radius:8px;padding:12px}nav button[aria-current=true]{border-color:#5988ff;color:#fff;background:#14284c}nav span{font-size:12px;font-variant-numeric:tabular-nums;color:#94a9c6}footer{padding:16px 0 23px;border-top:1px solid #233043;flex-wrap:wrap}footer a{font-size:13px}
+@media(max-width:890px){main{gap:3%;grid-template-columns:minmax(0,1fr) minmax(336px,1fr)}nav{grid-template-columns:1fr}.detail{min-height:175px}.actions button{padding-inline:9px}}@media(max-width:720px){header{padding:12px 0}header a,button{font-size:12px}b{font-size:29px}em{font-size:12px;margin-left:0}header div{gap:9px}header a:last-child{padding:9px 12px}main{display:flex;flex-direction:column;gap:17px;padding:14px 0}video{width:min(100%,28svh)}.detail{min-height:0;padding:12px 0 2px}canvas{height:69px}#time{font-size:12px}h1{font-size:27px}p{font-size:13px}.navhead{margin-top:20px}nav{grid-template-columns:1fr 1fr;max-height:225px}nav button{padding:9px 8px;gap:6px;font-size:12px}footer{font-size:12px}#play{min-width:88px}.menu{gap:4px}}@media(max-width:365px){em{display:none}nav{grid-template-columns:1fr}}
+</style></head>
+<body><header><div><b>Labs</b><em>Pulso / 011</em></div><div><a href="Labs-Pulso-011.mp4">Sem som</a><a href="Labs-Pulso-Som.mp4">Filme ↗</a></div></header>
+<main><section class="film"><video playsinline preload="auto" id="v" src="Labs-Pulso-Som.mp4"></video><audio id="fx" preload="auto" src="audio/Efeitos.wav"></audio><audio id="mus" preload="auto" src="audio/Musica.wav"></audio></section>
+<section><div class="menu" role="group" aria-label="O que ouvir"><button data-sound="mix" aria-pressed="true">Mixagem</button><button data-sound="fx">Efeitos</button><button data-sound="mus">Música</button><button data-sound="off">Mudo</button></div>
+<div class="detail"><small id="stamp"></small><h1 id="title"></h1><p id="note"></p></div>
+<div class="legend"><span>Efeitos</span><span>Música</span></div>
+<div id="timeline"><canvas id="wave" width="1608" height="284"></canvas><div id="marker"></div><input type="range" min="0" max="2009" value="0" aria-label="Navegar pelo som" id="seek"></div>
+<div class="row"><div class="actions"><button id="play">Reproduzir</button><button id="prev" aria-label="Quadro anterior">−1</button><button id="next" aria-label="Quadro seguinte">+1</button></div><output id="time"></output></div>
+<div class="row navhead"><small>19 passagens</small><a href="controle/posicoes.csv">Mapa de som ↗</a></div><nav></nav></section></main>
+<footer><div>33,5 s &nbsp; · &nbsp; 60 fps &nbsp; · &nbsp; Estéreo 48 kHz</div><div><a href="audio/Mix.wav">Mix WAV</a> &nbsp; / &nbsp; <a href="audio/Efeitos.wav">Efeitos</a> &nbsp; / &nbsp; <a href="audio/Musica.wav">Trilha</a> &nbsp; / &nbsp; <a href="sessao/fontes.csv">Fontes</a></div></footer>
+<script src="sessao/dados.js"></script><script>
+const $=id=>document.getElementById(id),v=$('v'),fx=$('fx'),mu=$('mus'),nav=document.querySelector('nav'),modes=[...document.querySelectorAll('[data-sound]')];
+let current=-1,mode='mix',pos=0
+const stamp=i=>(i/60).toFixed(2).replace('.',',')+' s'
+function draw(){
+ const c=$('wave').getContext('2d');c.clearRect(0,0,1608,284)
+ for(const [i,name]of ['Efeitos','Musica'].entries()){
+  const live=mode==='mix'||mode===['fx','mus'][i]
+  c.fillStyle=live?['#77afff','#43e1c7'][i]:'#364c6c'
+  for(let j=0;j<402;j++){
+   const a=Math.max(...ondas[name].slice(5*j,5*j+5))*.72
+   c.fillRect(4*j,i*142+71-a,3,1+2*a)
+  }
+ }
+}
+function update(f){
+ pos=Math.max(0,Math.min(2009,f));$('time').value=stamp(pos)+'  /  33,50 s';$('seek').value=pos;$('marker').style.left=100*pos/2009+'%';
+ const at=cenas.findLastIndex(c=>c[0]<=pos)
+ if(current===at)return
+ current=at;const [start,name,note]=cenas[at];$('stamp').textContent='F'+String(start).padStart(4,'0')+'   /   '+stamp(start);$('title').textContent=name;$('note').textContent=note
+ Array.from(nav.children).forEach((b,i)=>b.setAttribute('aria-current',i===at))
+ const b=nav.children[at].getBoundingClientRect(),r=nav.getBoundingClientRect()
+ if(b.top<r.top||b.bottom>r.bottom)nav.scrollTop+=b.top-r.top-r.height*.33
+}
+function select(name){
+ mode=name;v.muted=name!=='mix'
+ for(const a of [fx,mu]){
+   a.muted=name!==a.id
+ }
+ modes.forEach(b=>b.setAttribute('aria-pressed',name===b.dataset.sound));draw()
+}
+function jump(f){
+ v.pause();fx.pause();mu.pause();update(f);v.currentTime=(pos+.02)/60;for(const a of [fx,mu])a.currentTime=v.currentTime
+}
+function tick(t,meta){
+ if(v.paused)return
+ if(!v.seeking)update(Math.round(meta.mediaTime*60))
+ for(const a of [fx,mu]){
+   if(a.readyState<3||a.seeking||v.seeking||a.paused)continue
+   const d=v.currentTime-a.currentTime
+   if(Math.abs(d)>.095)a.currentTime=v.currentTime
+   else{
+     const rate=Math.abs(d)<.004?1:1+Math.max(-.1,Math.min(.1,d*5))
+     if(Math.abs(a.playbackRate-rate)>.004||rate===1&&a.playbackRate!==1)a.playbackRate=rate
+   }
+ }
+ rid=v.requestVideoFrameCallback(tick)
+}
+function play(){
+ if(!v.paused){v.pause();return}
+ if(pos===2009)jump(0)
+ select(mode)
+ for(const a of [fx,mu]){
+   a.playbackRate=1
+   if(Math.abs(a.currentTime-v.currentTime)>.005)a.currentTime=v.currentTime
+   a.play().catch(()=>{})
+ }
+ v.play()
+}
+for(const [i,name]of cenas){
+ const b=document.createElement('button'),t=document.createElement('span');t.textContent=stamp(i);b.append(t,document.createTextNode(name));b.onclick=()=>jump(i);nav.appendChild(b)
+}
+let rid=0
+v.onplay=()=>{$('play').textContent='Pausar';if(rid)v.cancelVideoFrameCallback(rid);rid=v.requestVideoFrameCallback(tick)}
+v.onpause=()=>{fx.pause();mu.pause();$('play').textContent='Reproduzir'}
+v.onended=()=>update(2009)
+modes.forEach(b=>b.onclick=()=>select(b.dataset.sound))
+$('seek').oninput=e=>jump(+e.target.value);$('prev').onclick=()=>jump(pos-1);$('next').onclick=()=>jump(pos+1);v.onclick=$('play').onclick=play
+document.onkeydown=e=>{if(e.target.tagName==='INPUT')return;if(e.key===' '){e.preventDefault();play()}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(pos+(e.key==='ArrowRight'?1:-1))}}
+update(0);draw();select('mix')
+</script></body></html>

@@ -1,0 +1,16 @@
+{
+  "arquivo": "Labs-Salto.mp4",
+  "quadros": 2010,
+  "duracao_s": 33.5,
+  "fps": 60,
+  "resolucao": [
+    1080,
+    1920
+  ],
+  "audio": false,
+  "imagens_distintas": 2010,
+  "repeticoes": [],
+  "pares_em_avanco_no_tunel": 43,
+  "amostras_foco": 63,
+  "sha256": "db629c533751f04ac2d94deddd10ec8093e550328e164d4674b2103a597ddeb1"
+}

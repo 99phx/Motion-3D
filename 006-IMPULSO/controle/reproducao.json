@@ -1,0 +1,16 @@
+{
+  "motor": "Chromium local 159.0.8154.6",
+  "duracao_s": 29,
+  "total_player": 1740,
+  "largura": 1920,
+  "altura": 1080,
+  "descartados_na_reproducao": 0,
+  "teste_lento": 0.25,
+  "repetir_entrada": true,
+  "largura_movel_testada": 390,
+  "itens_acervo": 68,
+  "amostras_por_modo": 32,
+  "estudio_marcos": 14,
+  "profundidade": true,
+  "erros_de_pagina": []
+}

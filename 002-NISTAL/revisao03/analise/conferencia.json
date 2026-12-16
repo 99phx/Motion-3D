@@ -1,0 +1,66 @@
+[
+  {
+    "arquivo": "Orla-03-antes.mp4",
+    "resolucao": [
+      1920,
+      540
+    ],
+    "audio": false,
+    "quadros": 228,
+    "quadros_distintos": 228,
+    "duracao": 3.8,
+    "fps": 60,
+    "passo_pts": "256",
+    "base": "1/15360",
+    "menor_diferenca_media": 0.3924093364197531,
+    "sha256": "d6fb1102ddf70ff7ee9a900abcbf0036de589ce7981e151e84149af24ec0f4b9"
+  },
+  {
+    "arquivo": "Orla-03-dupla.mp4",
+    "resolucao": [
+      1920,
+      540
+    ],
+    "audio": false,
+    "quadros": 228,
+    "quadros_distintos": 228,
+    "duracao": 3.8,
+    "fps": 60,
+    "passo_pts": "256",
+    "base": "1/15360",
+    "menor_diferenca_media": 0.5366653806584362,
+    "sha256": "0e54a175de2a531da3a9488a193ce4aed187c2b679a7ae4f10aa681dd11708ca"
+  },
+  {
+    "arquivo": "Orla-03-frente.mp4",
+    "resolucao": [
+      1920,
+      1080
+    ],
+    "audio": false,
+    "quadros": 228,
+    "quadros_distintos": 228,
+    "duracao": 3.8,
+    "fps": 60,
+    "passo_pts": "256",
+    "base": "1/15360",
+    "menor_diferenca_media": 0.8069036136831276,
+    "sha256": "983e575decdef42b1060e1139664ad6d907794c317af0a7079d84352beb5f4e9"
+  },
+  {
+    "arquivo": "Orla-03-lateral.mp4",
+    "resolucao": [
+      1920,
+      1080
+    ],
+    "audio": false,
+    "quadros": 228,
+    "quadros_distintos": 228,
+    "duracao": 3.8,
+    "fps": 60,
+    "passo_pts": "256",
+    "base": "1/15360",
+    "menor_diferenca_media": 0.2099881044238683,
+    "sha256": "0e6c89a8359c06adc54f21d0a0edd97caa49ba30702f8b29fc7e4d14cdd70bbb"
+  }
+]

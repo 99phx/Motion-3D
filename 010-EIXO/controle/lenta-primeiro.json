@@ -1,0 +1,11 @@
+{
+  "ate": 576,
+  "velocidade": 0.5,
+  "descartados": 0,
+  "intervalos_sem_callback": [
+    [
+      1,
+      3
+    ]
+  ]
+}

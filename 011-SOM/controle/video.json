@@ -1,0 +1,13 @@
+{
+  "fps": 60,
+  "quadros": 2010,
+  "duracao": 33.5,
+  "distintos": 2010,
+  "copiados": 1789,
+  "retocados": [
+    423,
+    452
+  ],
+  "diferenca_media_maxima_fora_do_retoque": 0.7088,
+  "sha256": "521497bdbe2a451a9907ba89e6c3d04ac014cc81890a9b12b755c5cbc1d1d84e"
+}
