@@ -1,0 +1,303 @@
+{
+  "id": "desprender",
+  "nome": "A base responde",
+  "fonte": {
+    "publicacao": "anugrahthegoat",
+    "url": "https://x.com/anugrahthegoat/status/2133230679265513812",
+    "obra": "SeamPTCL",
+    "quadros": 901,
+    "fps": 30.0,
+    "formato": [
+      1920,
+      1080
+    ],
+    "sha256": "5a6171b247f4d5f32e65b04973c1dfc05584795b28e4ff01f46eadbb6c45b46c"
+  },
+  "quando": "Uma parte é liberada do suporte. Existe uma força ou ação que o espectador pode localizar.",
+  "recusar": "A peça é um dado que precisa ser lido em repouso, ou a base reage sem contato identificável.",
+  "ancora": "Área de contato, encaixe vazio e direção da força.",
+  "observado": "O quadrado azul tomba. A seta branca se destaca, o contorno azul se propaga e a seta gira até dar o impulso de saída. No início a borda de uma bolha passa do diâmetro de repouso uma vez antes de acolher avisos.",
+  "construcao": [
+    "Separe a peça, o alojamento e a luz de contato. Faça o peso aparecer primeiro no apoio.",
+    "Descole no contato. Dê ao apoio uma única reação de alcance menor ou uma marca negativa persistente.",
+    "A peça acelera e leva o olhar ao próximo estado. Não quique a cena inteira."
+  ],
+  "evitar": "Explosão de brilho em toda entrada, sincronizar todas as camadas com o mesmo elástico ou perder a sombra de contato.",
+  "transpor": [
+    "Quando o tipo sobe da prensa, a marca fica gravada no papel.",
+    "Ao puxar uma muda, o torrão deixa a cavidade no canteiro."
+  ],
+  "pontos": [
+    {
+      "q": 0,
+      "s": 0.0,
+      "observacao": "Anel pequeno."
+    },
+    {
+      "q": 4,
+      "s": 0.133333,
+      "observacao": "Expansão."
+    },
+    {
+      "q": 16,
+      "s": 0.533333,
+      "observacao": "Diâmetro acima do repouso."
+    },
+    {
+      "q": 46,
+      "s": 1.533333,
+      "observacao": "A borda acomoda o conteúdo."
+    },
+    {
+      "q": 90,
+      "s": 3.0,
+      "observacao": "Mensagem na superfície."
+    },
+    {
+      "q": 120,
+      "s": 4.0,
+      "observacao": "Pergunta no escuro."
+    },
+    {
+      "q": 183,
+      "s": 6.1,
+      "observacao": "Palavras em sequência."
+    },
+    {
+      "q": 227,
+      "s": 7.566667,
+      "observacao": "Nome."
+    },
+    {
+      "q": 228,
+      "s": 7.6,
+      "observacao": "Retângulo de cor."
+    },
+    {
+      "q": 245,
+      "s": 8.166667,
+      "observacao": "Página nascendo dentro da área anterior."
+    },
+    {
+      "q": 335,
+      "s": 11.166667,
+      "observacao": "Moldura física do laptop."
+    },
+    {
+      "q": 430,
+      "s": 14.333333,
+      "observacao": "Símbolo e informação lateral."
+    },
+    {
+      "q": 501,
+      "s": 16.7,
+      "observacao": "Interface no escuro."
+    },
+    {
+      "q": 625,
+      "s": 20.833333,
+      "observacao": "Última frase antes da ação."
+    },
+    {
+      "q": 658,
+      "s": 21.933333,
+      "observacao": "Ícone frontal."
+    },
+    {
+      "q": 660,
+      "s": 22.0,
+      "observacao": "Base inclinada."
+    },
+    {
+      "q": 665,
+      "s": 22.166667,
+      "observacao": "Onda atrás da seta."
+    },
+    {
+      "q": 671,
+      "s": 22.366667,
+      "observacao": "Perfil estreito."
+    },
+    {
+      "q": 680,
+      "s": 22.666667,
+      "observacao": "Preparação para a saída."
+    },
+    {
+      "q": 687,
+      "s": 22.9,
+      "observacao": "Seta em disparo."
+    },
+    {
+      "q": 697,
+      "s": 23.233333,
+      "observacao": "A frase assume a leitura."
+    },
+    {
+      "q": 787,
+      "s": 26.233333,
+      "observacao": "Marca montada em partes."
+    },
+    {
+      "q": 832,
+      "s": 27.733333,
+      "observacao": "Assinatura completa."
+    },
+    {
+      "q": 897,
+      "s": 29.9,
+      "observacao": "Só o símbolo."
+    }
+  ],
+  "medidas": [
+    {
+      "titulo": "Retorno localizado",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          0,
+          0.0,
+          38
+        ],
+        [
+          4,
+          0.133333,
+          166
+        ],
+        [
+          8,
+          0.266667,
+          208
+        ],
+        [
+          12,
+          0.4,
+          224
+        ],
+        [
+          16,
+          0.533333,
+          226
+        ],
+        [
+          20,
+          0.666667,
+          224
+        ],
+        [
+          32,
+          1.066667,
+          216
+        ],
+        [
+          46,
+          1.533333,
+          211
+        ],
+        [
+          56,
+          1.866667,
+          212
+        ]
+      ],
+      "limite": "Maior componente azul na área central. O halo afeta o diâmetro.",
+      "funcao": "226 px contra 212 px em q46, cerca de 6,6% acima desse repouso. A informação interna segue sua própria cadência."
+    },
+    {
+      "titulo": "Impulso, antes da saída",
+      "unidade": "px do topo",
+      "marcos": [
+        [
+          671,
+          22.366667,
+          109
+        ],
+        [
+          674,
+          22.466667,
+          111
+        ],
+        [
+          676,
+          22.533333,
+          121
+        ],
+        [
+          680,
+          22.666667,
+          153
+        ],
+        [
+          682,
+          22.733333,
+          144
+        ],
+        [
+          684,
+          22.8,
+          129
+        ],
+        [
+          685,
+          22.833333,
+          107
+        ],
+        [
+          686,
+          22.866667,
+          75
+        ],
+        [
+          687,
+          22.9,
+          35
+        ],
+        [
+          688,
+          22.933333,
+          35
+        ]
+      ],
+      "limite": "Apenas a porção clara após a separação. Evitar q661–668, quando luz e símbolo se confundem.",
+      "funcao": "O topo desce 44 px até q680 e então sobe 118 px em sete intervalos. A velocidade média de subida é cerca de 2,0 alturas de quadro por segundo em módulo."
+    },
+    {
+      "titulo": "Reação da base",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          658,
+          21.933333,
+          104
+        ],
+        [
+          660,
+          22.0,
+          130
+        ],
+        [
+          664,
+          22.133333,
+          240
+        ],
+        [
+          668,
+          22.266667,
+          340
+        ],
+        [
+          671,
+          22.366667,
+          396
+        ],
+        [
+          673,
+          22.433333,
+          411
+        ]
+      ],
+      "limite": "Extremos azuis, incluindo a onda. O enquadramento corta a parte de baixo.",
+      "funcao": "A resposta ocupa quase a largura inteira antes de a seta ir embora. Não usar a escala do ícone como medida da onda."
+    }
+  ]
+}

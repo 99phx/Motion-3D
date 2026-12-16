@@ -1,0 +1,230 @@
+{
+  "id": "perfil",
+  "nome": "Aresta em comum",
+  "fonte": {
+    "publicacao": "itskostia",
+    "url": "https://x.com/itskostia/status/2132788455218319804",
+    "obra": "Trust",
+    "quadros": 2161,
+    "fps": 60.0,
+    "formato": [
+      1920,
+      1080
+    ],
+    "sha256": "5ca4c6b455470275cda47b4adc277e1e44a415fa7620f401e7408fb3a108c69d"
+  },
+  "quando": "Duas matérias ou modos pertencem à mesma coisa. Existe um perfil que pode esconder a mudança.",
+  "recusar": "O usuário precisa ler a frente durante a troca, a forma não tem espessura ou falta um eixo em comum.",
+  "ancora": "Eixo da silhueta e sentido do giro, com altura e iluminação próprias em cada lado.",
+  "observado": "Um símbolo branco se estreita no azul. O plano muda para preto quando a forma está estreita e o volume metálico se abre. Mais adiante o telefone cede o eixo a uma sequência de faces em perspectiva.",
+  "construcao": [
+    "Prepare duas silhuetas com um ponto de registro comum. Reserve espaço negativo para ler o poder de cada material.",
+    "Projete a rotação e a espessura. Encontre o mínimo de área útil, troque a matéria junto ao perfil e conserve o sentido angular.",
+    "Deixe a luz denunciar o material novo. A câmera não precisa executar outro giro."
+  ],
+  "evitar": "Esmagar um PNG em X, desligar o giro no corte, repetir a virada para toda mudança de assunto.",
+  "transpor": [
+    "O furo de uma arruela de desenho técnico coincide com o furo da peça usinada.",
+    "Uma página em perfil revela a espessura do livro encadernado."
+  ],
+  "pontos": [
+    {
+      "q": 0,
+      "s": 0.0,
+      "observacao": "Campo azul."
+    },
+    {
+      "q": 40,
+      "s": 0.666667,
+      "observacao": "Escudo plano central."
+    },
+    {
+      "q": 59,
+      "s": 0.983333,
+      "observacao": "A silhueta afina."
+    },
+    {
+      "q": 60,
+      "s": 1.0,
+      "observacao": "Corte para metal no preto."
+    },
+    {
+      "q": 80,
+      "s": 1.333333,
+      "observacao": "O relevo já se lê."
+    },
+    {
+      "q": 210,
+      "s": 3.5,
+      "observacao": "Linha curta no escuro."
+    },
+    {
+      "q": 300,
+      "s": 5.0,
+      "observacao": "Objetos no mesmo eixo."
+    },
+    {
+      "q": 426,
+      "s": 7.1,
+      "observacao": "Inversão para o branco."
+    },
+    {
+      "q": 584,
+      "s": 9.733333,
+      "observacao": "Uma chave ilustrada."
+    },
+    {
+      "q": 643,
+      "s": 10.716667,
+      "observacao": "Objetos espalhados."
+    },
+    {
+      "q": 717,
+      "s": 11.95,
+      "observacao": "Campo claro com peças."
+    },
+    {
+      "q": 718,
+      "s": 11.966667,
+      "observacao": "Coluna sobre preto."
+    },
+    {
+      "q": 954,
+      "s": 15.9,
+      "observacao": "A imagem da sala entra na coluna."
+    },
+    {
+      "q": 1090,
+      "s": 18.166667,
+      "observacao": "Interface de telefone sobre cena."
+    },
+    {
+      "q": 1200,
+      "s": 20.0,
+      "observacao": "Retrato na projeção."
+    },
+    {
+      "q": 1395,
+      "s": 23.25,
+      "observacao": "Pausa para a frase."
+    },
+    {
+      "q": 1680,
+      "s": 28.0,
+      "observacao": "Uma tela ocupa o centro."
+    },
+    {
+      "q": 1693,
+      "s": 28.216667,
+      "observacao": "Outras faces se abrem."
+    },
+    {
+      "q": 1715,
+      "s": 28.583333,
+      "observacao": "Perspectiva lateral estabelecida."
+    },
+    {
+      "q": 1864,
+      "s": 31.066667,
+      "observacao": "Retorno ao azul."
+    },
+    {
+      "q": 2111,
+      "s": 35.183333,
+      "observacao": "Assinatura."
+    }
+  ],
+  "medidas": [
+    {
+      "titulo": "Perfil e troca",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          40,
+          0.666667,
+          68
+        ],
+        [
+          52,
+          0.866667,
+          66
+        ],
+        [
+          56,
+          0.933333,
+          63
+        ],
+        [
+          59,
+          0.983333,
+          45
+        ],
+        [
+          60,
+          1.0,
+          22
+        ],
+        [
+          64,
+          1.066667,
+          53
+        ],
+        [
+          68,
+          1.133333,
+          78
+        ],
+        [
+          72,
+          1.2,
+          87
+        ],
+        [
+          80,
+          1.333333,
+          93
+        ]
+      ],
+      "limite": "Envelope de luminância acima de 72. Mede a silhueta visível, não o ângulo ou a lente.",
+      "funcao": "q59 e q60 têm centros horizontais separados em 5,5 px. A altura também muda. A virada se resolve em aproximadamente 0,33 s após o corte."
+    },
+    {
+      "titulo": "Uma face vira conjunto",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          1680,
+          28.0,
+          94
+        ],
+        [
+          1687,
+          28.116667,
+          153
+        ],
+        [
+          1693,
+          28.216667,
+          206
+        ],
+        [
+          1705,
+          28.416667,
+          197
+        ],
+        [
+          1715,
+          28.583333,
+          218
+        ],
+        [
+          1729,
+          28.816667,
+          218
+        ]
+      ],
+      "limite": "Extremos claros de todas as faces, sensíveis à oclusão.",
+      "funcao": "O conjunto fica mais largo enquanto a altura visível passa de 200 a 148 px entre q1680 e q1715. A tela inicial perde a liderança uma única vez."
+    }
+  ]
+}

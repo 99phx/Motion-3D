@@ -6,6 +6,13 @@ Estúdio privado de motion 3D da Labs. A skill reúne os movimentos escolhidos, 
 
 **[Skill do projeto](.agents/skills/motion-labs/SKILL.md)** · [Plugin Pulso](012-MOTION-LABS/Manual.md) · [Pacote da aula](014-ULTIMATO/aula/Motion-Labs.zip) · [Filmes e sessões](https://github.com/99phx/AD-Motion-3D/releases/tag/acervo-v1) · [O que foi preservado](PRESERVACAO.md)
 
+## Skill • Motion 3D AD
+
+| Aula | Skill | Material para o aluno | Capa |
+| --- | --- | --- | --- |
+| Revolut | [Estúdio e direção](.agents/skills/motion-ad-revolut/SKILL.md) | [Baixar ZIP](014-ULTIMATO/aula/Motion-AD-Revolut.zip) · [Ativação](014-ULTIMATO/aula/Revolut.md) | [Revolut](014-ULTIMATO/aula/Revolut.png) |
+| Agente de IA | [Motion Labs](.agents/skills/motion-labs/SKILL.md) | [Baixar ZIP](014-ULTIMATO/aula/Motion-Labs.zip) · [Ativação](014-ULTIMATO/aula/Conteudo.md) | [Agente de IA](014-ULTIMATO/aula/Agente-de-IA.png) |
+
 ## Usar em outro computador
 
 Use uma conta com acesso ao repositório privado. No terminal, com Git, GitHub CLI e Python instalados, execute em uma pasta nova.

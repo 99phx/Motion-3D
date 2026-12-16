@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion 3D AD • Revolut"
+  short_description: "Anime produtos, cartões e interfaces em 3D"
+  default_prompt: "Use $motion-ad-revolut para transformar meu produto em um anúncio 3D com projeto editável."

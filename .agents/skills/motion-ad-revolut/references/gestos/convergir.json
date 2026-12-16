@@ -1,0 +1,240 @@
+{
+  "id": "convergir",
+  "nome": "A escolha fica",
+  "fonte": {
+    "publicacao": "_ganimate_",
+    "url": "https://x.com/_ganimate_/status/2126767290100461740",
+    "obra": "Wiive",
+    "quadros": 3059,
+    "fps": 60.0,
+    "formato": [
+      3840,
+      2160
+    ],
+    "sha256": "b9c34f4e952c9d9bde5fc49958b7d6186b18f28f058d7dd5cbd8099f01c7d42c"
+  },
+  "quando": "Há opções reais e uma decisão. É possível manter a opção principal reconhecível enquanto o entorno muda.",
+  "recusar": "Não existe critério de escolha ou é preciso comparar as opções em pé de igualdade por mais tempo.",
+  "ancora": "Detalhe da opção principal e eixo de leitura. A moldura ou os vizinhos absorvem o deslocamento.",
+  "observado": "A conversa é revelada dentro de um aparelho progressivamente. Mais adiante uma opção central ganha vizinhas em momentos distintos e permanece quando elas recolhem. O contexto se move mais do que o ponto de decisão.",
+  "construcao": [
+    "Mostre primeiro o que se escolhe. Identifique um detalhe diferente em cada alternativa.",
+    "Abra o entorno com pequeno atraso de uma borda para a outra. Faça as diferenças caberem no tempo real de leitura.",
+    "Recolha as demais atrás da escolhida ou deixe a moldura contextualizar o resultado. Conserve o ponto de maior contraste na mesma área."
+  ],
+  "evitar": "Três miniaturas equivalentes, carrossel decorativo ou uma câmera que atropela a decisão.",
+  "transpor": [
+    "Três rotas saem do mesmo cais, a escolhida continua até o farol.",
+    "A mancha de cor permanece sob a lente enquanto as duas amostras vizinhas voltam ao estojo."
+  ],
+  "pontos": [
+    {
+      "q": 0,
+      "s": 0.0,
+      "observacao": "Campo claro."
+    },
+    {
+      "q": 190,
+      "s": 3.166667,
+      "observacao": "Detalhe do recibo de leitura."
+    },
+    {
+      "q": 380,
+      "s": 6.333333,
+      "observacao": "Pessoa dentro da conversa."
+    },
+    {
+      "q": 550,
+      "s": 9.166667,
+      "observacao": "Aparelho inteiro."
+    },
+    {
+      "q": 781,
+      "s": 13.016667,
+      "observacao": "Linha tipográfica curta."
+    },
+    {
+      "q": 956,
+      "s": 15.933333,
+      "observacao": "Mensagem isolada."
+    },
+    {
+      "q": 1076,
+      "s": 17.933333,
+      "observacao": "Moldura chega pelas bordas."
+    },
+    {
+      "q": 1092,
+      "s": 18.2,
+      "observacao": "Conversa já no aparelho."
+    },
+    {
+      "q": 1130,
+      "s": 18.833333,
+      "observacao": "Moldura acomodada."
+    },
+    {
+      "q": 1290,
+      "s": 21.5,
+      "observacao": "Entrada de texto."
+    },
+    {
+      "q": 1480,
+      "s": 24.666667,
+      "observacao": "Mensagens sobre a agenda."
+    },
+    {
+      "q": 1730,
+      "s": 28.833333,
+      "observacao": "O mapa entra no aparelho."
+    },
+    {
+      "q": 1870,
+      "s": 31.166667,
+      "observacao": "Pins e título."
+    },
+    {
+      "q": 2009,
+      "s": 33.483333,
+      "observacao": "Uma opção ocupa o meio."
+    },
+    {
+      "q": 2010,
+      "s": 33.5,
+      "observacao": "Abertura à esquerda."
+    },
+    {
+      "q": 2015,
+      "s": 33.583333,
+      "observacao": "Opção na direita."
+    },
+    {
+      "q": 2023,
+      "s": 33.716667,
+      "observacao": "Três alternativas abertas."
+    },
+    {
+      "q": 2054,
+      "s": 34.233333,
+      "observacao": "Escolha legível sozinha."
+    },
+    {
+      "q": 2190,
+      "s": 36.5,
+      "observacao": "Detalhes da reserva."
+    },
+    {
+      "q": 2400,
+      "s": 40.0,
+      "observacao": "As opções estão novamente na conversa."
+    },
+    {
+      "q": 2530,
+      "s": 42.166667,
+      "observacao": "Exemplos nas margens."
+    },
+    {
+      "q": 2690,
+      "s": 44.833333,
+      "observacao": "Frase curta."
+    },
+    {
+      "q": 3002,
+      "s": 50.033333,
+      "observacao": "Marca."
+    }
+  ],
+  "medidas": [
+    {
+      "titulo": "Moldura em volta do conteúdo",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          1076,
+          17.933333,
+          438
+        ],
+        [
+          1080,
+          18.0,
+          376
+        ],
+        [
+          1085,
+          18.083333,
+          334
+        ],
+        [
+          1092,
+          18.2,
+          298
+        ],
+        [
+          1099,
+          18.316667,
+          276
+        ],
+        [
+          1112,
+          18.533333,
+          256
+        ],
+        [
+          1130,
+          18.833333,
+          245
+        ]
+      ],
+      "limite": "Extremos escuros entre y40 e y208 incluindo bordas laterais. Não mede a posição de cada mensagem.",
+      "funcao": "A moldura perde 193 px em 0,90 s. O centro dos extremos em q1076 e q1130 varia menos de 1 px."
+    },
+    {
+      "titulo": "Abertura e recolha",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          2009,
+          33.483333,
+          178
+        ],
+        [
+          2010,
+          33.5,
+          189
+        ],
+        [
+          2015,
+          33.583333,
+          244
+        ],
+        [
+          2023,
+          33.716667,
+          305
+        ],
+        [
+          2037,
+          33.95,
+          286
+        ],
+        [
+          2044,
+          34.066667,
+          287
+        ],
+        [
+          2051,
+          34.183333,
+          197
+        ],
+        [
+          2054,
+          34.233333,
+          190
+        ]
+      ],
+      "limite": "Extremos de detalhes escuros entre y66 e y174. A largura inclui todas as imagens.",
+      "funcao": "Há cerca de 83 ms entre os sinais laterais em q2010 e q2015. O envelope vai de 178 a 305 e volta a 190 px. Não usar como curva de zoom do item central."
+    }
+  ]
+}

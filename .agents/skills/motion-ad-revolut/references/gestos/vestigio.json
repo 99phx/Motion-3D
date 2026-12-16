@@ -1,0 +1,210 @@
+{
+  "id": "vestigio",
+  "nome": "A peça vira evidência",
+  "fonte": {
+    "publicacao": "hinedfxs",
+    "url": "https://x.com/hinedfxs/status/2131077872827986125",
+    "obra": "Nova",
+    "quadros": 840,
+    "fps": 30.0,
+    "formato": [
+      1280,
+      720
+    ],
+    "sha256": "14811abc1d93481c805e764c0e0c96dce0f87525a6d9e8ad59fe4f3fa74ebaef"
+  },
+  "quando": "O insumo precisa continuar reconhecível no resultado. Exige uma marca interna que sobreviva à redução.",
+  "recusar": "A miniatura perderia o detalhe decisivo, ou a operação real mudaria de ordem.",
+  "ancora": "Uma dobra, contorno, padrão, impressão ou trecho identificável do original.",
+  "observado": "A jaqueta ocupa o campo em diagonal. No quadro seguinte reaparece pequena no canto do campo expandido. A frase se acomoda abaixo. Depois do envio, mensagem e peça voltam juntas. A cor de fundo ajuda a separar os estados.",
+  "construcao": [
+    "Escolha um detalhe discriminante. Faça um teste no tamanho final antes de animar.",
+    "Leve a peça até um alvo legível. No contato, mude a disposição do espaço e reapresente o mesmo conteúdo. Um corte breve pode ser melhor que atravessar metade do quadro.",
+    "Conserve a marca interna quando a consequência aparece. Dê tempo para comparar o detalhe."
+  ],
+  "evitar": "Uma ficha genérica de arquivo, um voo longo até um canto ou uma troca por outra imagem semelhante.",
+  "transpor": [
+    "Uma dobra rara da folha de papel reaparece no molde desdobrado.",
+    "O recorte irregular de uma ilha reaparece no carimbo do diário de bordo."
+  ],
+  "pontos": [
+    {
+      "q": 0,
+      "s": 0.0,
+      "observacao": "O enquadramento encontra a entrada da conversa."
+    },
+    {
+      "q": 45,
+      "s": 1.5,
+      "observacao": "A frase ocupa a entrada."
+    },
+    {
+      "q": 116,
+      "s": 3.866667,
+      "observacao": "O tecido cruza a borda inferior."
+    },
+    {
+      "q": 148,
+      "s": 4.933333,
+      "observacao": "Última pose grande antes do anexo."
+    },
+    {
+      "q": 149,
+      "s": 4.966667,
+      "observacao": "Primeiro anexo pequeno. O campo acolhe a peça."
+    },
+    {
+      "q": 185,
+      "s": 6.166667,
+      "observacao": "Composição estabilizada com a frase abaixo."
+    },
+    {
+      "q": 192,
+      "s": 6.4,
+      "observacao": "Novo enquadramento. A mensagem entra por baixo."
+    },
+    {
+      "q": 235,
+      "s": 7.833333,
+      "observacao": "O anexo permanece com a pergunta."
+    },
+    {
+      "q": 274,
+      "s": 9.133333,
+      "observacao": "Três vistas do resultado."
+    },
+    {
+      "q": 300,
+      "s": 10.0,
+      "observacao": "A conversa sobe e acomoda novo pedido."
+    },
+    {
+      "q": 392,
+      "s": 13.066667,
+      "observacao": "O cursor alcança o envio."
+    },
+    {
+      "q": 522,
+      "s": 17.4,
+      "observacao": "Texto de resposta com contexto da peça."
+    },
+    {
+      "q": 540,
+      "s": 18.0,
+      "observacao": "Detalhe da pergunta seguinte."
+    },
+    {
+      "q": 642,
+      "s": 21.4,
+      "observacao": "Campo visto à distância."
+    },
+    {
+      "q": 680,
+      "s": 22.666667,
+      "observacao": "Publicação e gráfico."
+    },
+    {
+      "q": 744,
+      "s": 24.8,
+      "observacao": "Assinatura no campo de cor."
+    }
+  ],
+  "medidas": [
+    {
+      "titulo": "Troca de papel",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          136,
+          4.533333,
+          76
+        ],
+        [
+          144,
+          4.8,
+          71
+        ],
+        [
+          148,
+          4.933333,
+          53
+        ],
+        [
+          149,
+          4.966667,
+          16
+        ],
+        [
+          152,
+          5.066667,
+          22
+        ],
+        [
+          156,
+          5.2,
+          24
+        ],
+        [
+          160,
+          5.333333,
+          25
+        ]
+      ],
+      "limite": "Maior região escura quente na área do tecido. A caixa inclui partes contíguas e não mede escala 3D.",
+      "funcao": "Troca discreta entre q148 e q149. A miniatura ainda se abre por cerca de 0,23 s. Não interpolar o salto como percurso."
+    },
+    {
+      "titulo": "A mensagem sobe",
+      "unidade": "px do topo",
+      "marcos": [
+        [
+          192,
+          6.4,
+          169
+        ],
+        [
+          193,
+          6.433333,
+          126
+        ],
+        [
+          196,
+          6.533333,
+          100
+        ],
+        [
+          200,
+          6.666667,
+          92
+        ],
+        [
+          204,
+          6.8,
+          92
+        ],
+        [
+          208,
+          6.933333,
+          90
+        ],
+        [
+          212,
+          7.066667,
+          88
+        ],
+        [
+          216,
+          7.2,
+          81
+        ],
+        [
+          220,
+          7.333333,
+          66
+        ]
+      ],
+      "limite": "Borda superior do maior campo rosa. O desfoque afeta o início.",
+      "funcao": "Já percorre 69 dos 77 px da primeira subida até q196. Depois cede mais espaço para a resposta."
+    }
+  ]
+}

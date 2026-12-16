@@ -1,0 +1,260 @@
+{
+  "id": "encaixe",
+  "nome": "Espaço para a consequência",
+  "fonte": {
+    "publicacao": "gvofeyii",
+    "url": "https://x.com/gvofeyii/status/2132748829417939356",
+    "obra": "Whop Invest",
+    "quadros": 936,
+    "fps": 25.0,
+    "formato": [
+      3840,
+      2160
+    ],
+    "sha256": "fabf3da76b46348d6e7111b83983b1734db822fa5dc3b06b7cf9edaa1ff93ce2"
+  },
+  "quando": "Há uma lacuna com significado. Um termo, valor ou controle pode ceder espaço ao efeito concreto da ação.",
+  "recusar": "Uma interface observada não tem essa animação ou o texto precisa permanecer integralmente visível.",
+  "ancora": "Linha de base, par de margens ou ponto preciso do contato. A consequência aparece onde estava a causa.",
+  "observado": "O clique colore a área do sinal de mais. Uma pequena loja emerge do próprio controle, que inclina. Em outra passagem o verbo central cede a vez a um comprovante. Quando uma linha é escolhida, ela vira o cabeçalho do detalhe.",
+  "construcao": [
+    "Projete primeiro o objeto final. Abra só o espaço dele, reservando as laterais e a linha de leitura.",
+    "Acione um contraste curto no ponto da decisão. Dê o próximo gesto à consequência enquanto o suporte se acomoda.",
+    "Reordene a frase ou a composição em torno do resultado. Acento de cor acompanha a ação que mudou."
+  ],
+  "evitar": "Apontar com uma seta solta, empilhar palavra, ícone e explicação, ou inventar o que o aplicativo fez.",
+  "transpor": [
+    "Em “sem atraso”, o miolo da palavra pode ceder lugar a dois ponteiros que acabam alinhados.",
+    "Duas partes de um molde se afastam no tamanho exato da emenda e voltam costuradas."
+  ],
+  "pontos": [
+    {
+      "q": 0,
+      "s": 0.0,
+      "observacao": "Abertura escura."
+    },
+    {
+      "q": 80,
+      "s": 3.2,
+      "observacao": "Textura de arquivo."
+    },
+    {
+      "q": 149,
+      "s": 5.96,
+      "observacao": "Verbo em destaque."
+    },
+    {
+      "q": 167,
+      "s": 6.68,
+      "observacao": "A composição se prepara para o controle."
+    },
+    {
+      "q": 183,
+      "s": 7.32,
+      "observacao": "Cursor e indicação do controle."
+    },
+    {
+      "q": 193,
+      "s": 7.72,
+      "observacao": "Primeiro laranja do clique."
+    },
+    {
+      "q": 196,
+      "s": 7.84,
+      "observacao": "Primeiro volume da loja."
+    },
+    {
+      "q": 207,
+      "s": 8.28,
+      "observacao": "A base inclina sob a loja."
+    },
+    {
+      "q": 222,
+      "s": 8.88,
+      "observacao": "A peça atravessa o enquadramento."
+    },
+    {
+      "q": 249,
+      "s": 9.96,
+      "observacao": "A frase retorna."
+    },
+    {
+      "q": 252,
+      "s": 10.08,
+      "observacao": "Espaço se abre."
+    },
+    {
+      "q": 253,
+      "s": 10.12,
+      "observacao": "Comprovante no vão."
+    },
+    {
+      "q": 273,
+      "s": 10.92,
+      "observacao": "Acúmulo."
+    },
+    {
+      "q": 336,
+      "s": 13.44,
+      "observacao": "Um total concentra a leitura."
+    },
+    {
+      "q": 391,
+      "s": 15.64,
+      "observacao": "Novo verbo."
+    },
+    {
+      "q": 456,
+      "s": 18.24,
+      "observacao": "O cursor encontra a ação."
+    },
+    {
+      "q": 548,
+      "s": 21.92,
+      "observacao": "Uma linha selecionada."
+    },
+    {
+      "q": 555,
+      "s": 22.2,
+      "observacao": "Só resta o ativo."
+    },
+    {
+      "q": 573,
+      "s": 22.92,
+      "observacao": "O cabeçalho libera o gráfico."
+    },
+    {
+      "q": 648,
+      "s": 25.92,
+      "observacao": "Frase em dois pesos de cor."
+    },
+    {
+      "q": 700,
+      "s": 28.0,
+      "observacao": "Fundo claro."
+    },
+    {
+      "q": 743,
+      "s": 29.72,
+      "observacao": "Símbolos dentro da palavra."
+    },
+    {
+      "q": 790,
+      "s": 31.6,
+      "observacao": "Cor ocupa o campo."
+    },
+    {
+      "q": 841,
+      "s": 33.64,
+      "observacao": "Marca."
+    },
+    {
+      "q": 922,
+      "s": 36.88,
+      "observacao": "Símbolo isolado."
+    }
+  ],
+  "medidas": [
+    {
+      "titulo": "O clique tem resposta",
+      "unidade": "px de laranja",
+      "marcos": [
+        [
+          192,
+          7.68,
+          0
+        ],
+        [
+          193,
+          7.72,
+          6986
+        ],
+        [
+          194,
+          7.76,
+          6430
+        ],
+        [
+          195,
+          7.8,
+          7532
+        ],
+        [
+          196,
+          7.84,
+          7056
+        ],
+        [
+          198,
+          7.92,
+          5962
+        ],
+        [
+          200,
+          8.0,
+          457
+        ],
+        [
+          203,
+          8.12,
+          542
+        ],
+        [
+          206,
+          8.24,
+          663
+        ],
+        [
+          211,
+          8.44,
+          667
+        ]
+      ],
+      "limite": "Máscara cromática à direita de x160. Depois do clique inclui o teto da loja. Não representa a área de um único objeto.",
+      "funcao": "Do primeiro acento à loja decorrem três intervalos a 25 fps, ou 120 ms. A cor passa do botão ao teto."
+    },
+    {
+      "titulo": "Da lista ao detalhe",
+      "unidade": "px de largura",
+      "marcos": [
+        [
+          554,
+          22.16,
+          382
+        ],
+        [
+          555,
+          22.2,
+          320
+        ],
+        [
+          557,
+          22.28,
+          317
+        ],
+        [
+          561,
+          22.44,
+          311
+        ],
+        [
+          566,
+          22.64,
+          290
+        ],
+        [
+          571,
+          22.84,
+          190
+        ],
+        [
+          573,
+          22.92,
+          136
+        ]
+      ],
+      "limite": "Envelope de pixels claros para x>65 e y>43. q554 ainda inclui a lista. A máscara pode incluir elementos do gráfico.",
+      "funcao": "O corte isola a linha escolhida, que ganha altura na composição ao abrir espaço para a curva. Compare q555, q566 e q573."
+    }
+  ]
+}
