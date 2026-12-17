@@ -1,17 +1,17 @@
 {
  "name":"motion-labs",
- "version":"1.0.2",
- "description":"Linguagem de movimento da Labs com cenas 3D editáveis, referências e testes de regressão.",
+ "version":"1.1.0",
+ "description":"Direção de produto com render em alta, movimento contínuo, materiais e testes de revisão.",
  "author":{"name":"Paulo Labs"},
  "skills":"./skills/",
  "interface":{
    "displayName":"Motion Labs",
    "shortDescription":"Criar e revisar motion 3D com o repertório da Labs",
-   "longDescription":"Usa exemplos reais de movimento, separa versões escolhidas de testes e confere o que mudou no render. Inclui uma cena de viagem e um módulo de curvas para outros nichos.",
+   "longDescription":"Aplica a direção do conceito Revolut R4 e os estudos da LABS a cada produto. Inclui 24 curvas, uma bancada de metal, uma cena de viagem e testes de movimento.",
    "developerName":"Paulo Labs",
    "category":"Design",
    "brandColor":"#2355EB",
    "capabilities":["Interactive","Write"],
-   "defaultPrompt":["Crie um piloto 3D em outro nicho mantendo a linguagem da Pulso.","Revise esta versão e confira se algo mudou fora do trecho pedido."]
+   "defaultPrompt":["Crie um anúncio 3D em alta com uma passagem contínua entre a ação e o resultado.","Revise esta versão e confira se algo mudou fora do trecho pedido."]
  }
 }

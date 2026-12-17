@@ -1,4 +1,5 @@
 """Auditoria local da cópia de distribuição e dos arquivos prioritários."""
+import html,re,tempfile
 import argparse, hashlib, json, subprocess, sys, zipfile
 from pathlib import Path
 
@@ -45,10 +46,16 @@ def check():
         for name in [*skill_index,"arquivos.json"]:
             need(z.read("motion-labs/"+name)==(SKILL/name).read_bytes(),name)
         for name in ["ATIVAR.html","ATIVAR.txt"]:
-            need(z.read(name)==(KIT/"pacote"/name).read_bytes(),name)
-    for name in ["references/paleta.md","scripts/paleta.py"]:
+            need(z.read(name)==(ROOT/"012-MOTION-LABS/distribuicao"/name).read_bytes(),name)
+        ativacao=re.search(r'<textarea id="ativacao"[^>]*>(.*?)</textarea>',z.read("ATIVAR.html").decode(),re.S)
+        need(ativacao and html.unescape(ativacao.group(1)).strip()==z.read("ATIVAR.txt").decode().strip(),"Ativação divergente")
+        nomes={"ATIVAR.html","ATIVAR.txt","motion-labs/arquivos.json",*("motion-labs/"+n for n in skill_index)}
+        need(len(nomes)==len(z.namelist()) and set(z.namelist())==nomes,"Objeto ausente ou extra no ZIP")
+    adicionais=[n for n in skill_index if n.startswith(("assets/producao/","assets/atlas/"))]
+    need(read(PLUGIN.parents[1]/".codex-plugin/plugin.json")["version"]=="1.1.0","Versão incorreta")
+    for name in ["references/paleta.md","scripts/paleta.py","scripts/gesto.py","references/acabamento.md",*adicionais]:
         need((SKILL/name).read_bytes()==(PLUGIN/name).read_bytes(),name)
-    print("OK • pacotes do Ultimato, Revolut, skill atual e paleta do plugin",flush=True)
+    print("OK • pacotes do Ultimato, Revolut, ativação, render e curvas da versão atual",flush=True)
     videos={e["caminho"]:e for e in read(ROOT/"acervo.json")["arquivos"]}
     for kit in (SKILL,PLUGIN):
         db=read(kit/"references/versoes.json")
@@ -79,7 +86,26 @@ def check():
     print("OK • 250 quadros de comparação e três kits de estudo",flush=True)
     if args.testes:
         for kit in (SKILL,PLUGIN):
+            run([kit/"scripts/labs.py","status"])
             run([kit/"scripts/testar.py"])
+            testes=sorted((kit/"assets/atlas").glob("*.test.mjs"))
+            need(len(testes)>=3,"Testes de movimento ausentes")
+            subprocess.run(["node","--test",*map(str,testes)],check=True)
+        with tempfile.TemporaryDirectory() as pasta:
+            work=Path(pasta)
+            with zipfile.ZipFile(ROOT/"012-MOTION-LABS/distribuicao/Motion-Labs.zip") as z:
+                z.extractall(work/"pacote")
+            instalar=work/"pacote/motion-labs/scripts/instalar.py"
+            projeto=work/"projeto"
+            projeto.mkdir()
+            for i in range(2):
+                run([instalar,"--projeto",projeto])
+            anterior=work/"antigo/.agents/skills"
+            with zipfile.ZipFile(KIT/"aula/Motion-Labs.zip") as z:
+                z.extractall(anterior,[n for n in z.namelist() if n.startswith("motion-labs/")])
+            run([instalar,"--projeto",work/"antigo","--atualizar"])
+            need(sha(anterior/"motion-labs/SKILL.md")==sha(SKILL/"SKILL.md"),"Migração incompleta")
+            need(len(list((work/"antigo").glob(".motion-labs-reserva-*/anterior/SKILL.md")))==1,"Backup ausente")
     if args.midias:
         run([ROOT/"ferramentas/restaurar.py","tudo","--verificar"])
     print("Integridade técnica conferida.")

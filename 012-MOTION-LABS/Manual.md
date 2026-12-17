@@ -1,14 +1,24 @@
-# Motion Labs · 1.0.2
+# Motion Labs · 1.1.0
 
 [Comparar movimentos](Guia.html) · [Ver o piloto Atlas](Atlas.mp4) · [Abrir os padrões de movimento](catalogo/plugins/motion-labs/skills/pulso/references/movimentos.md) · [Instruções da skill](catalogo/plugins/motion-labs/skills/pulso/SKILL.md)
 
 O plugin local guarda os gestos, as razões das escolhas e o código que permite testá-los em outra conversa. A skill do plugin se chama **Pulso**. Na instalação de Paulo, a skill anterior motion também aponta para ela quando o pedido é de motion 3D da Labs.
 
+## Começar com a versão 1.1.0
+
+Para alunos, baixe [Motion-Labs.zip](distribuicao/Motion-Labs.zip), extraia em uma pasta nova e abra `ATIVAR.html`. O comando também está em [ATIVAR.txt](distribuicao/ATIVAR.txt). No Codex a versão do projeto se chama `$motion-labs`. O catálogo completo oferece o plugin Pulso.
+
+Quem já instalou a skill no projeto pode executar, da pasta recém-extraída, `python3 motion-labs/scripts/instalar.py --projeto "CAMINHO_DO_PROJETO" --atualizar`. O instalador reconhece as cópias originais 1.0.1 e 1.0.2, guarda a anterior na raiz do projeto e preserva personalizações.
+
+O [guia de acabamento](catalogo/plugins/motion-labs/skills/pulso/references/acabamento.md) explica como transferir o ritmo do filme-conceito Revolut R4 e o acabamento da LABS. Inclui 24 curvas em código, controle do ponto de contato, continuidade de câmera e inspeção de trajetória por CSV. [Produção e comandos](catalogo/plugins/motion-labs/skills/pulso/references/operar.md) traz o primeiro teste e a revisão.
+
+O modo livre inicia em Full HD a 60 fps. O primeiro render já usa o perfil alto. O projeto traz uma bancada de material que você substitui pelo seu produto. O exemplo Atlas continua vertical. As revisões conservam o formato da fonte.
+
 ## Como chamar
 
 Em uma nova conversa, escolha **Motion Labs** no seletor de plugins. No Codex, a skill qualificada é `$motion-labs:pulso`. Exemplo de pedido para uma peça nova:
 
-> Use $motion-labs:pulso. Quero um anúncio vertical de 12 segundos de um editor de vídeo. O recorte sai da régua e vira a prévia final. Transfira a continuidade, o peso e a iluminação da Pulso para essa passagem. Valide o trecho mais difícil e entregue o filme e o editável.
+> Use $motion-labs:pulso. Quero um anúncio vertical de 12 segundos de um editor de vídeo. O recorte sai da régua e vira a prévia final. Faça a mesma borda guiar o olhar durante a troca. Valide o trecho mais difícil e entregue o filme e o editável.
 
 Exemplo de refinamento:
 
@@ -46,7 +56,7 @@ O pacote reúne o catálogo local, scripts, curvas, quatro prévias mudas, fonte
 
 A instalação local foi feita pelo Codex CLI e a descoberta foi verificada com a lista de skills de uma sessão nova. O catálogo fica em `~/.codex/local-marketplaces/labs-local`. Isso permite continuar usando a skill mesmo se a pasta dos vídeos mudar. Os MP4 integrais, os editáveis completos de Pulso e os brutos da Artlist permanecem no acervo local. Para achar uma edição integral movida, aponte LABS_ACERVO para a pasta que contém 008-PULSO. Nada foi publicado.
 
-Para reinstalar em outra máquina com o Codex CLI, extraia o arquivo, abra a pasta do kit e execute apenas se o catálogo ainda não estiver registrado:
+Para instalar o plugin do repositório completo em outra máquina, abra a pasta `012-MOTION-LABS` e execute os comandos abaixo se o catálogo ainda não estiver registrado. O ZIP dos alunos usa a instalação de projeto descrita acima.
 
 ~~~sh
 codex plugin marketplace add ./catalogo

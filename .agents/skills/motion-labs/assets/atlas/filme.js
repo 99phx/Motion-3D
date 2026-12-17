@@ -1,18 +1,23 @@
+import {amostragem} from './qualidade.js'
 import {T,ctx,W,H} from './base.js'
 import {build} from './abertura.js'
 const c=document.querySelector('canvas').getContext('2d',{alpha:false}),tmp=ctx(W,H)
 const rd=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'})
 rd.setSize(W,H);rd.setClearColor(0,0)
 await Promise.all([...document.fonts].map(f=>f.load()))
+window.msaa=rd.getContext().getParameter(rd.getContext().SAMPLES)
 const paint=await build(rd)
 window.frame=(i,quality=0,z=false)=>{
  window.profundo=z
- const n=quality&&!z?5:1
+ const tipo=i<33?'macro':i>=148&&i<=200?'mergulho':i>=406?'fecho':i>=245&&i<403?'rapido':'leitura'
+ const tempos=amostragem(i,tipo,quality&&!z),n=tempos.length
  for(let j=0;j<n;j++){
-  tmp.save();paint(tmp,i+((j+.5)/n-.5)*.57);tmp.restore()
+  tmp.save();paint(tmp,Math.max(0,tempos[j]));tmp.restore()
   c.globalAlpha=1/(j+1);c.drawImage(tmp.canvas,0,0)
  }
  c.globalAlpha=1
+ if(rd.getContext().isContextLost())throw Error('WebGL 2 perdeu o contexto')
+ return n
 }
 window.pronto=true
 if(!location.search.includes('render')){

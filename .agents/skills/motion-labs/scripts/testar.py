@@ -22,6 +22,22 @@ def pose(p):
  return testar(seq)
 with tempfile.TemporaryDirectory(prefix='teste-pulso-')as name:
  temp=Path(name);src={}
+ from gesto import medir
+ p=temp/'produto'
+ invoke(0,'novo',p,'--pedido','Anúncio de uma câmera')
+ contrato=json.loads((p/'contrato.json').read_text())
+ assert contrato['formato']=={'largura':1920,'altura':1080,'fps':'60'}
+ assert contrato['qualidade']['perfil']=='alta' and contrato['qualidade']['crf']==13
+ for arq in ['qualidade.js','fluidez.mjs','tempo-clean.mjs','produto.js','config.js','render.cjs','lib/LICENSE']:
+  assert (p/'cena'/arq).is_file()
+ invoke(1,'novo',p,'--pedido','Preservar')
+ invoke(1,'novo',temp/'impar','--pedido','Formato inválido','--formato','721:1280:60:600')
+ f=temp/'gesto.csv'
+ f.write_text('quadro,ponta_x,ponta_y,alvo_x,alvo_y\n0,0,0,4,3\n1,4,3,4,3\n2,3,3,4,3\n4,9,8,4,3\n')
+ r=medir(f)
+ assert r['percurso_visivel_px']==6 and r['inversoes_x']==[2] and r['quadros_sem_ponto']==1
+ assert r['maximo_a_direita_px']==5 and medir(f,(0,1))['distancia_final_ao_alvo_px']==0
+ print('OK • perfil alto, projeto livre e análise de trajetória',flush=True)
  for k in info:
   dest=temp/('revisao-'+str(700+int(k))+'.mp4')
   shutil.copyfile(samples/(k+'.mp4'),dest);src[k]=dest
@@ -53,7 +69,7 @@ with tempfile.TemporaryDirectory(prefix='teste-pulso-')as name:
  invoke(2,'avaliar',n,'parado',bad)
  assert json.loads((n/'ensaios/parado/resultado.json').read_text())['congelamentos']
  allowed=temp/'pausa-intencional'
- invoke(0,'novo',allowed,'--pedido','Pausa declarada','--pausa','24:35')
+ invoke(0,'novo',allowed,'--pedido','Pausa declarada','--formato','270:480:60:36','--pausa','24:35')
  invoke(0,'avaliar',allowed,'retencao',bad)
  invoke(0,'avaliar',n,'suave',good)
  assert invoke(0,'base',n).strip()=='null'

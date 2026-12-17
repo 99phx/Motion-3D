@@ -8,6 +8,9 @@ from video import analisar,probe,sha
 SKILL=Path(__file__).resolve().parents[1]
 ATLAS=SKILL/'assets/atlas'
 def ler(p):return json.loads(Path(p).read_text(encoding='utf8'))
+BIBLIOTECA=('curva.js','movimento.js','fluidez.mjs','tempo-clean.mjs','qualidade.js','browser.cjs','render.cjs','package.json',
+            'lib/three.module.min.js','lib/three.core.min.js','lib/RoundedBoxGeometry.js','lib/LICENSE')
+PRODUCAO=SKILL/'assets/producao'
 DB=ler(SKILL/'references/versoes.json')
 def gravar(path,data):
  with Path(path).open('x',encoding='utf8')as handle:json.dump(data,handle,ensure_ascii=False,indent=2);handle.write('\n')
@@ -75,13 +78,16 @@ def definir(a):
   if a.cena:src=pasta(a.cena)
   if src and (src==p or src in p.parents or not src.is_dir()):raise ValueError('A cópia deve ficar fora da origem.')
  else:
+  c['qualidade']={'perfil':'alta','movimento':'Revolut R4','msaa':4,'amostras':[5,7,12,15,16,20],'crf':13,'cor':'bt709'}
   c['audio']=a.audio or 'livre'
   if m=='atlas':
+   if a.formato and a.formato!='1080:1920:60:480':raise ValueError('Atlas é vertical e tem 480 quadros a 60 fps. Para outro formato, use o modelo livre.')
    src=ATLAS;c.update(formato={'largura':1080,'altura':1920,'quadros':480,'fps':'60'},pontos=[0,29,43,76,112,143,163,167,202,239,262,291,314,373,403,418,449,474])
   elif a.formato:
    w,h,fps,n=a.formato.split(':')
-   if min(int(w),int(h),Fraction(fps),int(n))<=0:raise ValueError('Formato inválido')
+   if min(int(w),int(h),Fraction(fps),int(n))<=0 or int(w)%2 or int(h)%2:raise ValueError('Use dimensões pares, quadros e cadência positivos')
    c.update(formato={'largura':int(w),'altura':int(h),'fps':str(Fraction(fps)),'quadros':int(n)})
+  else:c['formato']={'largura':1920,'altura':1080,'fps':'60'}
  c['abertura_pulso']=a.preservar_abertura
  if a.preservar_abertura:
   c['pontos']=sorted(set(c['pontos']+[0,29,43,95,124,143,154,163]))
@@ -92,19 +98,30 @@ def definir(a):
  if src:
   shutil.copytree(src,p/'cena',ignore=shutil.ignore_patterns('node_modules','__pycache__','.git','.env*','.DS_Store','*.tmp'),symlinks=True)
  elif a.acao=='novo':
-  (p/'cena').mkdir()
-  for n in ('curva.js','movimento.js'):shutil.copy2(ATLAS/n,p/'cena'/n)
+  cena=p/'cena'
+  cena.mkdir()
+  (cena/'lib').mkdir()
+  for n in BIBLIOTECA:shutil.copy2(ATLAS/n,cena/n)
+  for n in ('index.html','filme.js','produto.js'):shutil.copy2(PRODUCAO/n,cena/n)
+  fmt={'quadros':180,**c['formato']}
+  (cena/'config.js').write_text('export default '+json.dumps(fmt,indent=2)+'\n',encoding='utf8')
+  print('Cena de calibração. Crie a ação do seu anúncio em produto.js e ajuste a duração em config.js.')
+ if a.acao=='novo':print('Cor alta • MSAA 4× • amostragem temporal por trecho • CRF 13 • Rec.709')
  print('Projeto',str(p),'• base',c['base']['origem']if c['base']else m)
 def rodar(a):
  if a.acao=='status':
   root=raiz()
-  print('Motion Labs 1.0.2 • Ultimato')
+  print('Motion Labs 1.1.0 • Ultimato')
   for rel in ['references/movimentos.md','assets/atlas/movimento.js','assets/atlas/curva.js','assets/atlas/index.html','assets/atlas/arte/inter400.ttf','assets/atlas/lib/three.module.min.js','scripts/video.py','scripts/pulso.py']:
    if not (SKILL/rel).is_file():raise ValueError('Arquivo ausente: '+rel)
   for k,v in DB.items():
    if sha(SKILL/'assets/comparar'/(k+'.mp4'))!=v['amostra']:raise ValueError('Amostra incorreta: '+k)
   print('Kit completo • quatro prévias conferidas • os filmes integrais são opcionais')
   if root:print('Acervo adicional fornecido:',root)
+  for path in [*(ATLAS/n for n in BIBLIOTECA),*(PRODUCAO/n for n in ('index.html','filme.js','produto.js')),SKILL/'references/acabamento.md']:
+   if not path.is_file():raise ValueError('Arquivo ausente: '+str(path))
+  print('Novos anúncios • perfil alto • movimento Revolut R4 • livre 1920×1080 a 60 fps por padrão')
+  print('Confira o primeiro quadro, navegador e encoder no projeto com node cena/render.cjs --verificar')
   print('Kit',SKILL)
   print('Ferramentas',{x:bool(shutil.which(x))for x in ['node','ffmpeg','ffprobe']}, {x:bool(importlib.util.find_spec(x))for x in ['numpy','cv2']})
   return 0
@@ -175,5 +192,5 @@ def main():
  return rodar(p.parse_args())
 if __name__=='__main__':
  try:sys.exit(main())
- except (KeyError,ValueError,OSError,ImportError,subprocess.CalledProcessError)as e:
+ except (KeyError,ValueError,ZeroDivisionError,OSError,ImportError,subprocess.CalledProcessError)as e:
   print('Revisar:',e,file=sys.stderr);sys.exit(1)

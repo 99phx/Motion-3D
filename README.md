@@ -4,18 +4,22 @@ Estúdio privado de motion 3D da Labs. A skill reúne os movimentos escolhidos, 
 
 ![Pulso 011. Quadros renderizados da cópia recuperada.](ferramentas/labs.jpg)
 
-**[Skill do projeto](.agents/skills/motion-labs/SKILL.md)** · [Plugin Pulso](012-MOTION-LABS/Manual.md) · [Pacote da aula](014-ULTIMATO/aula/Motion-Labs.zip) · [Filmes e sessões](https://github.com/99phx/AD-Motion-3D/releases/tag/acervo-v1) · [O que foi preservado](PRESERVACAO.md)
+**[Skill do projeto](.agents/skills/motion-labs/SKILL.md)** · [Plugin Pulso](012-MOTION-LABS/Manual.md) · [Baixar Motion Labs 1.1.0](012-MOTION-LABS/distribuicao/Motion-Labs.zip) · [Filmes e sessões](https://github.com/99phx/AD-Motion-3D/releases/tag/acervo-v1) · [O que foi preservado](PRESERVACAO.md)
 
-## Versão 1.0.2
+## Versão 1.1.0
 
-Baixe a [skill atual em ZIP](012-MOTION-LABS/distribuicao/Motion-Labs.zip) ou use a que acompanha o clone. O [guia de contraste](.agents/skills/motion-labs/references/paleta.md) registra como controlar a luz entre planos e medir fundos azuis. O plugin Pulso segue a mesma orientação. Os pacotes das aulas abaixo conservam as cópias preparadas para os alunos.
+Baixe a [skill atual em ZIP](012-MOTION-LABS/distribuicao/Motion-Labs.zip) ou use a que acompanha o clone. Extraia o ZIP e abra `ATIVAR.html` ou use o [texto de ativação](012-MOTION-LABS/distribuicao/ATIVAR.txt).
+
+A [direção de produto](.agents/skills/motion-labs/references/acabamento.md) reúne o ritmo do filme-conceito Revolut R4, o acabamento da LABS e 24 curvas executáveis. [Crie um projeto](.agents/skills/motion-labs/references/operar.md) com bancada 3D editável, render em alta desde o piloto e medição de trajetória. O modo livre usa 1920 × 1080 a 60 fps por padrão. As revisões mantêm o formato da base.
+
+O [guia de contraste](.agents/skills/motion-labs/references/paleta.md) registra como controlar a luz entre planos e medir fundos azuis. O plugin Pulso segue a mesma orientação. Os pacotes das aulas abaixo conservam as cópias preparadas para os alunos.
 
 ## Skill • Motion 3D AD
 
 | Aula | Skill | Material para o aluno | Capa |
 | --- | --- | --- | --- |
 | Revolut | [Estúdio e direção](.agents/skills/motion-ad-revolut/SKILL.md) | [Baixar ZIP](014-ULTIMATO/aula/Motion-AD-Revolut.zip) · [Ativação](014-ULTIMATO/aula/Revolut.md) | [Revolut](014-ULTIMATO/aula/Revolut.png) |
-| Agente de IA | [Motion Labs](.agents/skills/motion-labs/SKILL.md) | [Baixar ZIP](014-ULTIMATO/aula/Motion-Labs.zip) · [Ativação](014-ULTIMATO/aula/Conteudo.md) | [Agente de IA](014-ULTIMATO/aula/Agente-de-IA.png) |
+| Agente de IA | [Motion Labs 1.1.0](.agents/skills/motion-labs/SKILL.md) | [Baixar ZIP](012-MOTION-LABS/distribuicao/Motion-Labs.zip) · [Ativação](012-MOTION-LABS/distribuicao/ATIVAR.txt) | [Agente de IA](014-ULTIMATO/aula/Agente-de-IA.png) |
 
 ## Usar em outro computador
 
@@ -30,7 +34,7 @@ python3 .agents/skills/motion-labs/scripts/labs.py status
 
 Abra o clone no Codex e chame **`$motion-labs`**. Se o agente só lê arquivos, indique o [SKILL.md](.agents/skills/motion-labs/SKILL.md). A ativação e as quatro prévias vêm no clone. O GitHub guarda o acervo. A renderização é executada no ambiente do agente ou do editor.
 
-> Use $motion-labs para criar um anúncio vertical de 12 segundos de uma plataforma de design. Faça o gesto do usuário gerar a próxima cena. Transfira a continuidade e o peso da Pulso para outra ideia. Mostre um piloto da passagem mais difícil, o mapa de profundidade e depois o editável.
+> Use $motion-labs para criar um anúncio vertical de 12 segundos de uma plataforma de design. Faça o gesto do usuário gerar a próxima cena. Leve o detalhe escolhido até a imagem resultante. Confira a passagem mais difícil em alta e entregue o filme e o editável.
 
 Para usar em outro projeto, aponte para uma pasta já existente. O instalador preserva uma instalação diferente que já esteja ali.
 
@@ -72,14 +76,18 @@ npm ci --ignore-scripts
 npx playwright install chromium
 python3 ferramentas/conferir.py --testes
 node .agents/skills/motion-labs/assets/atlas/render.cjs .trabalho/atlas 29,163,350
-node .agents/skills/motion-labs/assets/atlas/render.cjs .trabalho/profundidade 163 z
+python3 .agents/skills/motion-labs/scripts/labs.py novo .trabalho/produto --pedido "Mostrar como o giro de um seletor muda a luz"
+node .trabalho/produto/cena/render.cjs --verificar
+node .trabalho/produto/cena/render.cjs .trabalho/piloto.mp4 42:102
 ```
 
-Escolha novas pastas de saída a cada ensaio. Para validar a instalação do ZIP em um projeto vazio, rode `python3 014-ULTIMATO/controle/teste.py` com o Codex CLI disponível. Para conferir o acervo inteiro após baixá-lo, rode `python3 ferramentas/conferir.py --midias`.
+Escolha novas pastas de saída a cada ensaio. O teste acima também instala o ZIP atual em um projeto temporário e verifica a atualização com backup. Para validar o material histórico da aula, rode `python3 014-ULTIMATO/controle/teste.py` com o Codex CLI disponível. Para conferir o acervo inteiro após baixá-lo, rode `python3 ferramentas/conferir.py --midias`.
+
+Para reconstruir a distribuição atual depois de editar os arquivos da skill, mantenha a lista de caminhos em `.agents/skills/motion-labs/arquivos.json`, rode `python3 ferramentas/empacotar.py` e repita `python3 ferramentas/conferir.py --testes`. Confira o conteúdo do ZIP antes da publicação.
 
 ## Direção e exemplos
 
-**008 · Pulso** é a referência de movimento. A abertura sai do aro e transfere a ação para o agente ciano. A **011** ajusta a névoa nos quadros 423 a 452. A **009** e a **010** guardam experiências descartadas. [Decisão e evidências](.agents/skills/motion-labs/references/escolha.md) · [Curvas e pesos](.agents/skills/motion-labs/references/movimentos.md) · [Como produzir e conferir](.agents/skills/motion-labs/references/operar.md).
+Para a sequência de agentes, **008 · Pulso** é a referência de movimento. A abertura sai do aro e transfere a ação para o agente ciano. A **011** ajusta a névoa nos quadros 423 a 452. A **009** e a **010** guardam experiências descartadas. [Decisão e evidências](.agents/skills/motion-labs/references/escolha.md) · [Curvas e pesos](.agents/skills/motion-labs/references/movimentos.md) · [Como produzir e conferir](.agents/skills/motion-labs/references/operar.md).
 
 | Exemplo | O que estudar |
 |---|---|
@@ -93,4 +101,4 @@ Escolha novas pastas de saída a cada ensaio. Para validar a instalação do ZIP
 
 ## Aula do Ultimato
 
-Distribua apenas o [ZIP da aula](014-ULTIMATO/aula/Motion-Labs.zip), o [texto de ativação](014-ULTIMATO/aula/Ativar-Motion-Labs.txt) e o [material da aula](014-ULTIMATO/aula/Conteudo.md). A [capa da vitrine](014-ULTIMATO/aula/Labs-Vitrine.png) e a [cena editável](014-ULTIMATO/cena) também ficam salvas. O aluno pode usar o kit sem acesso a este repositório. Mantenha privados os arquivos de produção, as referências externas e os efeitos licenciados.
+Para a versão histórica da aula, use o [ZIP da aula](014-ULTIMATO/aula/Motion-Labs.zip), o [texto de ativação](014-ULTIMATO/aula/Ativar-Motion-Labs.txt) e o [material da aula](014-ULTIMATO/aula/Conteudo.md). A [capa da vitrine](014-ULTIMATO/aula/Labs-Vitrine.png) e a [cena editável](014-ULTIMATO/cena) também ficam salvas. O aluno pode usar o kit sem acesso a este repositório. Mantenha privados os arquivos de produção, as referências externas e os efeitos licenciados.

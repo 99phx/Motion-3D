@@ -1,18 +1,26 @@
 ---
 name: pulso
-description: "Criar, adaptar ou refinar anúncios animados, motion 3D e movimentos de produto no estilo de Paulo Labs. Use para preservar uma versão escolhida, estudar a Pulso, levar gestos da Labs a outro nicho ou comparar renders. Para decupagem de fala, mídia estática e tarefas sem motion, dispense este fluxo."
+description: "Criar anúncios animados de produto, motion 3D e interfaces com render em alta, movimento contínuo e acabamento de materiais. Usar para criar uma peça original, estudar referências como o conceito Revolut R4, transferir gestos entre nichos ou revisar um render preservando a versão escolhida."
 ---
 
 # Motion Labs
 
 Dirija o gesto que comunica o produto. Em revisões, recupere primeiro o que o autor quis preservar. Responda no idioma do pedido e entregue o material pronto dentro do escopo. Esta skill é autocontida. Resolve os caminhos abaixo a partir da pasta deste SKILL.md. Execute helpers no projeto de trabalho e mantenha o pacote instalado intacto.
 
+## Padrão para anúncios novos
+
+Mesmo em “crie um anúncio do meu produto”, comece em **cor alta** e aplique [direção de produto, curvas e render](references/acabamento.md) antes do primeiro piloto. Use a precisão de movimento e ritmo do filme-conceito **Revolut R4** e o estudo **LABS Arco** para textura e contato. Escolha o mecanismo da marca do pedido. Preserve o formato indicado, a direção escolhida e o escopo das revisões.
+
+- Ligue uma ação visível ao resultado. Conduza o olhar pelo mesmo detalhe através da passagem. Mantenha posição e velocidade na emenda, antecipe a direção e reserve a mola à reação física. Estabilize o conteúdo durante a leitura. Use as curvas executáveis em `fluidez.mjs` e `tempo-clean.mjs` conforme a propriedade.
+- Modele espessura, chanfro e relevo. Revele a matéria pela luz e pelo foco na ação. Teste o contato e a transição mais difícil na qualidade de entrega antes de avançar.
+- No modo livre, use Full HD a 60 fps se o pedido deixar o formato em aberto. O perfil alto é o padrão de render, inclusive no trecho de teste. Deixe 4K e mapa de profundidade para finalização solicitada. Substitua a cena de calibração em `produto.js` pelo produto real. O teste do motor e a aprovação criativa são etapas distintas.
+
 ## Decisão inicial
 
 - Consulte o último pedido, o arquivo fonte, o render e as decisões do projeto. Dê precedência à escolha explícita do autor. Data do arquivo, nome “final”, aprovação de revisor e resultado de teste não elegem uma referência.
 - Para a sequência de agentes Labs, Paulo escolheu recuperar a **008 · Pulso**. A 011 conserva essa base com retoque de névoa e uma opção com som. A 009 e a 010 documentam mudanças abandonadas na abertura e na subida. Veja [o motivo, os trechos e os limites da decisão](references/escolha.md). Um pedido novo pode mudar a direção.
 - Para executar, leia [produção e comandos](references/operar.md). Rode `python3 scripts/labs.py status` com o caminho da skill. Em edição, crie uma revisão com a base identificada, os intervalos e, se relevante, a área alterável. Preserve as demais imagens, o tempo e as pistas. Faça uma cópia antes de editar. Para "como antes" procure o render citado e seu gesto, inclusive em outro projeto. Se a origem estiver de fato ambígua, mostre a diferença com quadros concretos.
-- Para peça nova, escolha o que o público deve entender, o objeto condutor e a consequência. Selecione os gestos úteis do [repertório com curvas e pontos de contato](references/movimentos.md). **Livre** fornece os módulos de movimento. **Atlas** é um exemplo editável de transferência para viagem, com órbita e relevo. Um pedido de outro setor precisa transformar a ação, a interface, o material e o resultado. Não transforme uma troca de legendas no filme novo.
+- Para peça nova, escolha o que o público deve entender, o objeto condutor e a consequência. Selecione os gestos úteis do [repertório com curvas e pontos de contato](references/movimentos.md). **Livre** inclui uma bancada de material, câmera, curvas e render editáveis. **Atlas** é um exemplo editável de transferência para viagem, com órbita e relevo. Um pedido de outro setor precisa transformar a ação, a interface, o material e o resultado. Não transforme uma troca de legendas no filme novo.
 - Ao escolher a paleta ou revisar a legibilidade, compare os planos vizinhos. Faça o acento corresponder à ação. Use [contraste e continuidade](references/paleta.md) para separar luz, interface e identidade, com medição opcional dos fundos azuis.
 - Ao analisar uma nova referência, recupere as fontes autorizadas. Separe o que mediu no render do que inferiu sobre a câmera. Salve [a ficha e o veredito](references/aprender.md) no projeto. Em áudio, leia [som](references/som.md).
 

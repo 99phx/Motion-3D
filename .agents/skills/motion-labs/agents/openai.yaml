@@ -1,4 +1,4 @@
 interface:
   display_name: "Motion Labs"
-  short_description: "Criar anúncios em 3D e revisar movimentos de produto"
-  default_prompt: "Use $motion-labs para criar um anúncio original do meu produto com um gesto contínuo entre a demonstração e a marca."
+  short_description: "Criar anúncios 3D em alta com movimento contínuo"
+  default_prompt: "Use $motion-labs para criar um anúncio original do meu produto em alta qualidade. Mostre a ação, conduza o olhar até o resultado e revise o render."
